@@ -3,6 +3,7 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import Breadcrumb from "@/app/components/Breadcrumb";
 import RelatedLinkList from "@/app/components/RelatedLinkList";
+import { pestAreas } from "@/app/data/pestAreas";
 import { DEFAULT_OG_IMAGE } from "@/app/lib/og";
 import { AffBanner, AffText } from "@/app/components/AffLink";
 
@@ -817,6 +818,16 @@ export default function ShiroariPage() {
             ))}
           </div>
         </div>
+      </section>
+
+      {/* 2026-11-30 県・市の公的機関の記載を整理したシロアリのページ（app/data/pestAreas.ts の termite） */}
+      <section className="max-w-4xl mx-auto px-4 pb-12">
+        <RelatedLinkList
+          title="県・市の公的機関の記載を整理したページ（相談先・住宅の制度・消費者トラブル）"
+          links={pestAreas
+            .filter((x) => x.pestSlug === "termite")
+            .map((x) => ({ href: `/pest/termite/${x.areaSlug}`, label: `${x.areaName}のシロアリ駆除` }))}
+        />
       </section>
 
       {/* FAQ */}

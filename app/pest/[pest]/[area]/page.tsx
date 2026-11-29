@@ -43,6 +43,15 @@ const AREA_PAGES = new Set([
   "tochigi", "tokyo", "yokohama",
 ]);
 
+// シロアリ（termite）のデータ駆動ページ（2026-11-30 新設）は、防護服の貸出や捕獲の許可が主題ではないため、
+// 自治体の表の列名・見出しをシロアリ向けに差し替える。
+const TERMITE_LABELS = {
+  policy: "自治体・公的機関による駆除・相談",
+  subsidy: "費用の補助",
+  lending: "住宅・空き家の制度での扱い",
+  note: "消費者トラブルの注意",
+};
+
 function isExistingStaticPath(pest: string, area: string) {
   return (EXISTING_STATIC_PATHS[pest] ?? []).includes(area);
 }
@@ -143,6 +152,7 @@ export default async function PestAreaPage({ params }: Props) {
   const municipal = p.municipalSupport ?? [];
   const hasMunicipal = municipal.length > 0;
   const related = allPestAreaLinks();
+  const isTermite = p.pestSlug === "termite";
 
   // 順位づけはしない。partnerTier 順（affiliated → candidate → other）で並べるだけ。
   const companies = p.companySlugs
@@ -182,21 +192,27 @@ export default async function PestAreaPage({ params }: Props) {
             <h1 className="ph-title">
               {p.areaName}の{p.pestName}駆除
               <br className="hidden md:block" />
-              {hasMunicipal
+              {isTermite
+                ? "県・市の記載と相談先"
+                : hasMunicipal
                 ? "自治体の対応・費用の助成・対応業者"
                 : p.pestSlug === "nezumi"
                   ? "法令・相談窓口・対応業者"
                   : "捕獲の許可・相談窓口・対応業者"}
             </h1>
             <p className="ph-lead">
-              {hasMunicipal
+              {isTermite
+                ? `自治体がシロアリを駆除するかどうか、住宅の制度でシロアリ対策がどう扱われるか、どこに相談できるかを、${p.areaName}に関わる公的機関のページの記載から整理しています。`
+                : hasMunicipal
                 ? `自治体が駆除するかどうか、費用の助成や防護服の貸出があるかどうかは自治体ごとに分かれます。各自治体の公式ページの記載をまとめたうえで、${p.pestName}対応の記載がある業者を比較できるようにしています。`
                 : `法令と自治体窓口の情報をまとめたうえで、${p.pestName}対応の記載がある業者を比較できるようにしています。`}
             </p>
             <div className="ph-badges">
+              {companies.length > 0 && (
               <span className="ph-badge">
                 掲載業者 {companies.length}社
               </span>
+              )}
               {hasMunicipal && (
                 <span className="ph-badge">
                   掲載自治体 {municipal.length}件
@@ -211,7 +227,14 @@ export default async function PestAreaPage({ params }: Props) {
 
         <div className="mx-auto max-w-4xl px-4 py-8 md:py-12">
           <div className="notice">
-            {hasMunicipal ? (
+            {isTermite ? (
+              <>
+                本ページは、{p.areaName}
+                に関わる県・市などの公的機関のページと、e-Gov法令検索の条文をもとに編集部が整理したものです（確認日：
+                {confirmed}
+                ）。記述は各ページの記載の範囲にとどめ、記載がない項目は「記載なし」としています。制度は年度ごとに変わることがあるため、実際の扱いは必ず各窓口にご確認ください。{`出典はいずれも${p.confirmedDate}確認です。`}
+              </>
+            ) : hasMunicipal ? (
               <>
                 本ページは、{p.areaName}
                 内の各自治体および各社の公式サイトの公開情報をもとに編集部が整理したものです（確認日：
@@ -268,7 +291,7 @@ export default async function PestAreaPage({ params }: Props) {
           {hasMunicipal && (
             <section id="municipal" className="scroll-mt-20 mb-12">
               <h2 className="h2-sec">
-                自治体の対応（助成・防護服の貸出）
+                {isTermite ? "県・市など公的機関の記載" : "自治体の対応（助成・防護服の貸出）"}
               </h2>
               {p.supportSummary && (
                 <p className="text-slate-700 leading-loose mb-6">
@@ -284,13 +307,13 @@ export default async function PestAreaPage({ params }: Props) {
                     <tr className="bg-slate-800 text-white">
                       <th className="border border-slate-300">自治体</th>
                       <th className="border border-slate-300">
-                        自治体による駆除
+                        {isTermite ? TERMITE_LABELS.policy : "自治体による駆除"}
                       </th>
-                      <th className="border border-slate-300">費用の助成</th>
+                      <th className="border border-slate-300">{isTermite ? TERMITE_LABELS.subsidy : "費用の助成"}</th>
                       <th className="border border-slate-300">
-                        防護服・器具の貸出
+                        {isTermite ? TERMITE_LABELS.lending : "防護服・器具の貸出"}
                       </th>
-                      <th className="border border-slate-300">条件</th>
+                      <th className="border border-slate-300">{isTermite ? TERMITE_LABELS.note : "条件"}</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -347,10 +370,14 @@ export default async function PestAreaPage({ params }: Props) {
             <h2 className="h2-sec">
               {p.pestSlug === "nezumi"
                 ? "ネズミの捕獲と法令（家ネズミ3種は鳥獣保護管理法の対象外）"
-                : `${p.pestName}の捕獲には許可が必要です`}
+                : isTermite
+                  ? "建築の法令とシロアリ対策（全国共通）"
+                  : `${p.pestName}の捕獲には許可が必要です`}
             </h2>
             <p className="text-slate-700 leading-loose mb-6">
-              {p.pestSlug === "nezumi"
+              {isTermite
+                ? "シロアリは鳥獣保護管理法の対象ではなく、駆除に許可は要りません。建物の側では、建築基準法施行令が地面に近い木部のしろあり対策を定めています。以下は条文をそのまま引用したものです（全国共通の規定で、地域ごとの違いはありません）。"
+                : p.pestSlug === "nezumi"
                 ? "家の中や周りで見かけるドブネズミ・クマネズミ・ハツカネズミ（いえねずみ類3種）は、鳥獣保護管理法の対象外とされています。以下は、公的機関のページに記載されている内容をそのまま引用したものです。"
                 : `${p.pestName}を含む野生鳥獣は、鳥獣保護管理法により原則として捕獲が禁止されています。以下は、公的機関のページに記載されている内容をそのまま引用したものです。`}
             </p>
@@ -390,7 +417,7 @@ export default async function PestAreaPage({ params }: Props) {
           {p.govContacts.length > 0 && (
           <section id="gov" className="scroll-mt-20 mb-12">
             <h2 className="h2-sec">
-              {p.areaName}・区市の相談窓口
+              {isTermite ? `${p.areaName}に関わる相談窓口` : `${p.areaName}・区市の相談窓口`}
             </h2>
             <div className="space-y-4">
               {p.govContacts.map((g) => (
@@ -446,7 +473,8 @@ export default async function PestAreaPage({ params }: Props) {
           </section>
           )}
 
-          {/* 業者比較 */}
+          {/* 業者比較（2026-11-30 対応地域を公式で確かめていないページは companySlugs を空にし、節ごと出さない） */}
+          {companies.length > 0 && (
           <section id="companies" className="scroll-mt-20 mb-12" data-no-reveal>
             <h2 className="h2-sec">
               {p.pestName}対応の記載がある業者
@@ -514,6 +542,7 @@ export default async function PestAreaPage({ params }: Props) {
               駆除の相場を示すものではありません。実際の費用は現地調査後の見積もりでご確認ください。
             </p>
           </section>
+          )}
 
           {/* 確認項目 */}
           {p.checkPoints.length > 0 && (
@@ -567,7 +596,7 @@ export default async function PestAreaPage({ params }: Props) {
                 className="rounded-2xl border border-slate-200 p-5 hover:shadow-md hover:border-amber-300 transition"
               >
                 <p className="font-bold text-slate-800">
-                  {p.pestName}駆除の基礎知識
+                  {p.pestName}駆除の基礎知識{isTermite ? "（工法・料金相場・業者の比較）" : ""}
                 </p>
                 <p className="text-xs text-slate-500 mt-1">{pestPagePath}</p>
               </Link>

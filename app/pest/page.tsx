@@ -122,7 +122,7 @@ export default function PestIndexPage() {
                     {p.areaName}の{p.pestName}駆除
                   </p>
                   <p className="text-xs text-slate-500 mt-1">
-                    捕獲の許可・相談窓口・対応業者
+                    {p.pestSlug === "termite" ? "県・市の記載・相談先" : "捕獲の許可・相談窓口・対応業者"}
                   </p>
                 </Link>
               ))}
