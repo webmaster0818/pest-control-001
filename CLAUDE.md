@@ -415,3 +415,9 @@ ssh saburo: ssh saburo.hasegawa@100.82.52.10
 - テンプレート（app/pest/[pest]/[area]/page.tsx）：termite のときだけ h1 副題・表の列名（自治体・公的機関による駆除・相談／費用の補助／住宅・空き家の制度での扱い／消費者トラブルの注意）・法令節の見出し（建築基準法施行令49条2項）・注記を差し替え。companySlugs が空なら業者表の節と「掲載業者N社」バッジを出さない（対応地域を公式で確かめていない業者は載せない方針）。
 - /pest 一覧の副題を termite 用に、/shiroari に県・市ページへのリンク（pestAreas の termite から自動）。sitemap 605→610。
 - 学び：シロアリは市の公式に専用ページがほぼ無い。使えたのは①消費生活センターの点検商法の注意・相談データ ②空き家の補助・空き家ガイドでの扱い ③保健所の「駆除しない」明記＋業者一覧 ④県の生物目録 ⑤県の研究機関の報告。WebSearch は allowed_domains に自治体ドメインを入れて「シロアリ」1語で引くと拾える。
+
+---
+## 作業ログ 2026-11-30 (jiro-2 kwexp 深夜4時の回) — シロアリ×県・市 5ページ
+- 深夜2時の回と同じ型で app/data/pestAreas.ts に termite を5件追加：/pest/termite/toyama-city・nagano・shizuoka・sakai・akita-city（4d80b6c）。areaSlug は既存の他害虫ページと同じ slug（toyama-city・nagano・shizuoka・sakai・akita-city）。sitemap 610→615。本番 04:30 反映（push から約5分）。
+- precheck は out を x/index.html 形式に変換し、canonical 以外の内部 href と sitemap の loc に末尾スラッシュを付けたミラーで 615p 全OK（mk_mirror.py はこの機体に見当たらず、同等の変換をその場で実施）。heading-lint 新5ページ該当なし。
+- skip（固有の事実2つ未満）：和歌山市・長野市・愛知県・静岡市・福島県・鹿児島市・群馬県。鹿児島県の住まいのシロアリ対策ページ（ah12/…/theme8/23.html ほか）は 11/30 時点で 404。
