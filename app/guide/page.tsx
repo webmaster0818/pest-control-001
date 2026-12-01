@@ -7,11 +7,11 @@ import { guideArticles } from "@/app/data/guideArticles";
 
 export const metadata: Metadata = {
   alternates: { canonical: "https://gaichu-pro.com/guide" },
-  title: "害虫駆除業者の選び方｜確認すべき5つのポイントと悪質な業者の見分け方",
-  description: "害虫駆除業者を選ぶ際に確認すべき5つのポイントと、悪質な業者の見分け方をご説明します。",
+  title: "害虫駆除の比較ポイント｜業者を比べる6項目と悪質な業者の見分け方",
+  description: "害虫駆除の業者を比較するときに見る6項目（業態・対応害虫・見積もりの総額・保証・登録や資格・支払い）を、厚生労働省・国民生活センター・業界団体の公式情報をもとにまとめました。悪質な業者の見分け方も解説します。",
   openGraph: {
-    title: "害虫駆除業者の選び方｜確認すべき5つのポイントと悪質な業者の見分け方",
-    description: "害虫駆除業者を選ぶ際に確認すべき5つのポイントと、悪質な業者の見分け方をご説明します。",
+    title: "害虫駆除の比較ポイント｜業者を比べる6項目と悪質な業者の見分け方",
+    description: "害虫駆除の業者を比較するときに見る6項目（業態・対応害虫・見積もりの総額・保証・登録や資格・支払い）を、厚生労働省・国民生活センター・業界団体の公式情報をもとにまとめました。悪質な業者の見分け方も解説します。",
     url: "https://gaichu-pro.com/guide",
     images: [DEFAULT_OG_IMAGE],
   },
@@ -20,12 +20,12 @@ export const metadata: Metadata = {
 export default function GuidePage() {
   return (
     <div className="min-h-screen bg-base-200">
-      <Breadcrumb items={[{ label: "害虫・害獣駆除プロ比較ナビ", href: "/" }, { label: "害虫駆除業者の選び方" }]} />
+      <Breadcrumb items={[{ label: "害虫・害獣駆除プロ比較ナビ", href: "/" }, { label: "害虫駆除の比較ポイント" }]} />
       {/* ヒーローセクション */}
       <section className="hero min-h-[50vh] bg-white relative overflow-hidden">
         <Image
           src="/images/hero-pest-control.jpg"
-          alt="害虫駆除業者の選び方"
+          alt="害虫駆除の比較ポイントと業者の選び方"
           fill
           className="object-contain"
           priority
@@ -36,11 +36,31 @@ export default function GuidePage() {
       <section className="py-8 px-4 bg-white">
         <div className="max-w-3xl mx-auto text-center">
           <h1 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
-            害虫駆除業者の選び方
+            害虫駆除の比較ポイントと業者の選び方
           </h1>
           <p className="text-lg text-gray-700">
-            業者選びで確認すべき5つのポイントと、悪質な業者の見分け方をご説明します
+            業者を比べるときに見る6項目と、悪質な業者の見分け方をご説明します
           </p>
+        </div>
+      </section>
+
+      {/* 冒頭の答え：比較の6項目 */}
+      <section className="py-8 px-4 bg-white">
+        <div className="max-w-3xl mx-auto">
+          <div className="rounded-2xl border-2 border-primary bg-base-100 p-6">
+            <h2 className="text-xl font-bold mb-3">害虫駆除の業者は、この6項目を同じ条件でそろえて比較します</h2>
+            <ol className="list-decimal pl-6 space-y-2 text-gray-800">
+              <li><strong>業態</strong>：自社で施工する会社か、加盟店・提携業者を紹介する窓口か。紹介型では、現場に来るのは加盟店のスタッフです。</li>
+              <li><strong>対応する害虫・害獣</strong>：依頼したい害虫・害獣を対象にしているか。</li>
+              <li><strong>見積もりの総額</strong>：広告の「○円〜」ではなく、現地調査のうえで出た見積もりの総額で比べます。国民生活センターは、作業後に広告等と異なる高額な請求を受けた事例が多いとして、複数社から見積もりを取って比較・検討するよう呼びかけています。</li>
+              <li><strong>保証</strong>：保証の期間だけでなく、対象（害虫の種類・場所）と再発時の対応。</li>
+              <li><strong>登録・資格</strong>：建築物ねずみ昆虫等防除業の登録（都道府県知事）、業界団体の会員名簿・資格者名簿に載っているか。</li>
+              <li><strong>支払い</strong>：作業後すぐに、その場での支払いを求められないか。</li>
+            </ol>
+            <p className="mt-4 text-sm text-gray-700">
+              各社の料金・対応害獣・保証は<Link href="/agents" className="underline">駆除業者の一覧</Link>、各社が公式に示している料金は<Link href="/price-index" className="underline">料金インデックス</Link>、主な業者を並べた比較表は<Link href="/" className="underline">トップページ</Link>で確認できます。
+            </p>
+          </div>
         </div>
       </section>
 
@@ -71,7 +91,7 @@ export default function GuidePage() {
               {
                 number: '01',
                 title: '実績と信頼性',
-                description: '施工実績数、創業年数、口コミ評価などを確認してください。実績が豊富な業者は、技術力も高い傾向があります。'
+                description: '施工実績数、創業年数、口コミ評価などを確認してください。'
               },
               {
                 number: '02',
@@ -119,7 +139,7 @@ export default function GuidePage() {
               <div className="card-body">
                 <h3 className="card-title text-xl">日本ペストコントロール協会</h3>
                 <p className="text-base-content/70">
-                  害虫駆除業界の代表的な団体です。加盟業者は一定の技術水準を満たしています。
+                  公益社団法人です。協会のサイトで会員名簿（全国の事業者一覧）と、優良事業所・資格認証者の名簿を公開しています。
                 </p>
               </div>
             </div>
@@ -127,7 +147,7 @@ export default function GuidePage() {
               <div className="card-body">
                 <h3 className="card-title text-xl">日本しろあり対策協会</h3>
                 <p className="text-base-content/70">
-                  シロアリ駆除を専門とする認定団体です。シロアリ駆除では特に重要な資格です。
+                  公益社団法人です。シロアリの防除施工を行う技術者の資格「しろあり防除施工士」を設けており、登録施工業者会員名簿を公開しています。
                 </p>
               </div>
             </div>
@@ -135,7 +155,7 @@ export default function GuidePage() {
               <div className="card-body">
                 <h3 className="card-title text-xl">建築物ねずみ昆虫等防除業</h3>
                 <p className="text-base-content/70">
-                  都道府県知事の登録を受けた業者です。公的な認可を受けていることの証明になります。
+                  建築物衛生法にもとづき、営業所ごとに都道府県知事の登録を受けた事業者です。登録は任意で、登録を受けていない事業者は登録業者である旨やこれに類似する表示ができません（厚生労働省）。
                 </p>
               </div>
             </div>
@@ -214,7 +234,7 @@ export default function GuidePage() {
             {[
               {
                 title: '飛び込み営業',
-                description: '事前の連絡なく訪問し、「今すぐ駆除が必要」と不安を煽る業者です。正規の業者は、基本的に飛び込み営業を行いません。',
+                description: '事前の連絡なく訪問し、「今すぐ駆除が必要」と不安を煽る業者です。',
                 icon: ''
               },
               {
@@ -229,7 +249,7 @@ export default function GuidePage() {
               },
               {
                 title: '極端に安い料金',
-                description: '相場よりも大幅に安い料金を提示する業者です。追加料金により、最終的に高額になるケースが多くあります。',
+                description: '広告で極端に安い料金を示す業者です。国民生活センターは、作業後に広告等で示された料金と異なる高額な請求を受けた事例が多くみられるとして注意を呼びかけています。',
                 icon: ''
               },
               {
@@ -321,6 +341,23 @@ export default function GuidePage() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* 請求に納得できないとき・出典 */}
+      <section className="py-12 px-4 bg-white">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-2xl font-bold mb-4">請求額に納得できないとき</h2>
+          <p className="text-base-content/80 mb-3">
+            国民生活センターは、料金や作業内容に納得できない場合はその場での支払いを避けること、広告の金額と大きく異なる場合などは特定商取引法の訪問販売としてクーリング・オフができる場合があることを案内しています。少しでもおかしいと思ったら、最寄りの消費生活センター（消費者ホットライン188）に相談できます。
+          </p>
+          <h2 className="text-xl font-bold mt-8 mb-3">出典と確認日</h2>
+          <ul className="space-y-2 text-xs text-slate-600 break-all">
+            <li>厚生労働省「建築物における衛生的環境の確保に関する事業の登録について」：<a href="https://www.mhlw.go.jp/bunya/kenkou/seikatsu-eisei11/03.html" target="_blank" rel="nofollow noopener" className="underline">https://www.mhlw.go.jp/bunya/kenkou/seikatsu-eisei11/03.html</a>（確認日：2026年12月1日）</li>
+            <li>国民生活センター「【広告の格安料金に要注意！】作業後に高額請求する害虫駆除トラブル」（2025年3月4日公表）：<a href="https://www.kokusen.go.jp/news/data/n-20250304_1.html" target="_blank" rel="nofollow noopener" className="underline">https://www.kokusen.go.jp/news/data/n-20250304_1.html</a>（確認日：2026年12月1日）</li>
+            <li>公益社団法人日本ペストコントロール協会：<a href="https://www.pestcontrol.or.jp/" target="_blank" rel="nofollow noopener" className="underline">https://www.pestcontrol.or.jp/</a>（確認日：2026年12月1日）</li>
+            <li>公益社団法人日本しろあり対策協会「しろあり防除施工士」：<a href="https://www.hakutaikyo.or.jp/jigyou/sekoushi" target="_blank" rel="nofollow noopener" className="underline">https://www.hakutaikyo.or.jp/jigyou/sekoushi</a>・会員名簿：<a href="https://www.hakutaikyo.or.jp/meibo" target="_blank" rel="nofollow noopener" className="underline">https://www.hakutaikyo.or.jp/meibo</a>（確認日：2026年12月1日）</li>
+          </ul>
         </div>
       </section>
 
