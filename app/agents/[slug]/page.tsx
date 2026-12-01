@@ -92,7 +92,7 @@ export default async function AgentPage({ params }: Props) {
             <div className="ph-copy">
               <p className="eyebrow">{rvTitle ? "害獣・害虫駆除業者の口コミ・評判" : "害獣・害虫駆除業者の調査"}</p>
               <h1 className="ph-title">
-                {rvTitle ? `${a.name}の口コミ・評判` : `${a.name}の料金・サービス内容`}
+                {rvTitle ? `${a.h1Name ?? a.name}の口コミ・評判` : `${a.h1Name ?? a.name}の料金・サービス内容`}
                 <br className="hidden md:block" />
                 <span className="ph-title-sub">{rvTitle ? "料金・サービス内容・メリットとデメリット" : "対応範囲・保証・メリットとデメリット"}</span>
               </h1>

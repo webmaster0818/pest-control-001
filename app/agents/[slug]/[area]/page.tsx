@@ -14,6 +14,11 @@ import { DEFAULT_OG_IMAGE } from "@/app/lib/og";
 
 const SITE = "https://gaichu-pro.com";
 
+// 料金・口コミ・会社情報の全体はブランド本体ページ（/agents/{slug}）に集め、
+// エリア別ページは「その地域の拠点・対応市区町村・受付時間」に役割を絞るブランド。
+// 2026-12-01：害獣BUZZ の自社カニバリ対策（本体と地域ページが同じ「害獣buzz 料金」で競合）。
+const HUB_SPLIT_BRANDS = new Set(["buzz"]);
+
 type Props = { params: Promise<{ slug: string; area: string }> };
 
 export function generateStaticParams() {
@@ -25,7 +30,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const b = getBrandArea(slug, area);
   if (!b) return {};
   const url = `${SITE}/agents/${slug}/${area}`; // 末尾スラッシュ付きは本番で308になるため無しで自己参照
-  const title = `${b.brandName} ${b.areaName}の対応エリア・拠点｜料金・保証・受付時間`;
+  const title = HUB_SPLIT_BRANDS.has(slug)
+    ? `${b.brandName} ${b.areaName}の拠点・対応市区町村・受付時間｜エリア別情報`
+    : `${b.brandName} ${b.areaName}の対応エリア・拠点｜料金・保証・受付時間`;
   // 説明文は160字以内に収める。長い場合は言い回しを詰め、それでも長ければ運営会社の括弧書きを外す（本文には記載あり）。
   const tail = `の${b.areaName}における拠点・対応市区町村・料金表記・保証・受付時間を、公式サイトの記載をもとに編集部が整理しました。${b.confirmedDate}時点の公式表記です。`;
   const tailShort = `の${b.areaName}の拠点・対応市区町村・料金表記・保証・受付時間を、公式サイトの記載をもとに編集部が整理しています。${b.confirmedDate}時点の公式表記です。`;
@@ -113,6 +120,19 @@ export default async function BrandAreaPage({ params }: Props) {
             の公式サイトの公開情報をもとに編集部が整理したものです（確認日：{confirmed}
             ）。料金・対応可否・住所は公式サイトの表記をそのまま掲載しており、編集部による推測は加えていません。最新の内容は公式サイトでご確認ください。
           </div>
+
+          {HUB_SPLIT_BRANDS.has(b.brandSlug) && (
+            <div className="mt-5 mb-10 rounded-lg border border-amber-300 bg-amber-50 p-4">
+              <p className="text-slate-700 text-sm leading-relaxed">
+                このページは{b.brandName}の{b.areaName}の拠点・対応市区町村・受付時間をまとめた地域別のページです。料金の考え方・保証・口コミの傾向・会社情報の全体は、本体ページにまとめています。
+              </p>
+              <p className="mt-2">
+                <Link href={`/agents/${b.brandSlug}`} className="font-bold text-blue-700 underline">
+                  {agent ? agent.name : b.brandName}の料金・口コミ・会社情報の全体はこちら
+                </Link>
+              </p>
+            </div>
+          )}
 
           {/* 冒頭の要約 */}
           <section id="summary" className="scroll-mt-20 mb-12">
