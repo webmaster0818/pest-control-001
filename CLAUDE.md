@@ -469,3 +469,9 @@ ssh saburo: ssh saburo.hasegawa@100.82.52.10
 - araiguma/funabashi は 11/20 に即答済み→確認日 12/2・要綱 第9条（設置/使用無料・エサ代申請者）を冒頭へ、重複2段落を統合。他3ページは区市公式を 12/2 curl で確認して即答2段落に。title・料金・掲載業者は不変
 - /hachi：冒頭要約に「ハチに絞った比較・比較全体は /guide」1文。/area/kumamoto：熊本県 自然保護課/地域振興局（捕獲許可）・熊本市 環境政策課（アライグマ 634件/83頭 2026.4.30時点）の節を追加
 - 前後ビルドで変わったのは6ページのみ。外部リンク 11,146→11,149（kumamoto の出典3件）。ASP 5,196→5,196・ページごとに一致。affiliate-inventory gaichu 9案件・本数一致。precheck 630p 全OK（mirror）。copy-audit NG 語 変更6ページで0
+
+---
+## 作業ログ 2026-12-03 0:00 受け皿強化 (jiro-2) — /agents/mushi-protec・house-protect・e-buster・hachi-buster
+- 10日ルール明け（11/22 変更）。各公式を 12/3 curl で確認：mushi-protec（セーフリー4件の内訳・「良い口コミなし」の食い違いを是正・実績表記・再発時FAQ）、house-protect（掲載実績 2,517件・3支社3営業所・資格FAQ）、e-buster（再発防止/薬剤の行・FAQ3件）、hachi-buster（追加料金が付きにくい条件・手配の仕組み・FAQ2件）。料金の金額は足していない
+- house-protect の拠点は /about/ の HTML コメント内に別の一覧がある（福岡・熊本・長崎など）。表示されている一覧だけを使う
+- precheck 630p 全OK（mirror）・ASP 計測リンク 4ページとも本番と一致
