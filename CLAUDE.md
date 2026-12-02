@@ -462,3 +462,10 @@ ssh saburo: ssh saburo.hasegawa@100.82.52.10
 - wakayama：掲載10市町を 12/2 curl で再確認し、冒頭の案内文を即答に（駆除する市町なし・補助はかつらぎ町/串本町・橋本市は補助なし・防護服貸出4市町・公共の場所は海南市/みなべ町）。金額は表へ。海南市の出典は移転（yuugaiseibutsu→yaseidoubutu・本文同一）
 - kumamoto：合志市の引用「可能性が高いです」を地の文に（12/1 16:00 回の残り）
 - 前後ビルドで変わったのは2ページのみ。外部リンク 12,649→12,649。ASP 3,426→3,426。precheck 630p 全OK（mirror）。push 09:21→本番 09:41 反映・copy-audit NG 0（41p＋対象2p）。sitemap 再送信済み
+
+---
+## 作業ログ 2026-12-02 16:00 遅れ挽回 (jiro-2) — 船橋・練馬・渋谷の害獣冒頭／/hachi→/guide／/area/kumamoto 害獣の相談先（bdf6e57）
+- GSC 11/2〜11/29：araiguma/funabashi 64表示・9.7位（「アライグマ 船橋」20・8.7位）。araiguma・hakubishin・itachi の4〜20位・10表示以上・7日内未変更で冒頭が案内文だった上位3つ＝hakubishin/nerima 64・17.7位、hakubishin/funabashi 35・14.1位、araiguma/shibuya 30・16.8位（kawaguchi・hakubishin/hachioji・edogawa は冒頭で答え済み）
+- araiguma/funabashi は 11/20 に即答済み→確認日 12/2・要綱 第9条（設置/使用無料・エサ代申請者）を冒頭へ、重複2段落を統合。他3ページは区市公式を 12/2 curl で確認して即答2段落に。title・料金・掲載業者は不変
+- /hachi：冒頭要約に「ハチに絞った比較・比較全体は /guide」1文。/area/kumamoto：熊本県 自然保護課/地域振興局（捕獲許可）・熊本市 環境政策課（アライグマ 634件/83頭 2026.4.30時点）の節を追加
+- 前後ビルドで変わったのは6ページのみ。外部リンク 11,146→11,149（kumamoto の出典3件）。ASP 5,196→5,196・ページごとに一致。affiliate-inventory gaichu 9案件・本数一致。precheck 630p 全OK（mirror）。copy-audit NG 語 変更6ページで0
