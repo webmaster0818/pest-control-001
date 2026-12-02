@@ -75,6 +75,17 @@ export interface BrandArea {
   sources: string[];
   /** 公式サイト上で確認できなかった項目。ページ下部に正直に出す。 */
   notFound?: string[];
+  /** ページ固有の title（無ければテンプレートの既定 title）。 */
+  titleOverride?: string;
+  /** ページ固有の description（160字以内。無ければテンプレートの既定文）。 */
+  descriptionOverride?: string;
+  /** ページ冒頭の即答（検索語への答え）。無ければ出さない。各項目は出典URLつき。 */
+  quickAnswer?: {
+    heading: string;
+    confirmedDate: string;
+    items: { label: string; text: string; source: string }[];
+    links?: { href: string; label: string }[];
+  };
 }
 
 export const brandAreas: BrandArea[] = [
@@ -4194,6 +4205,45 @@ export const brandAreas: BrandArea[] = [
     notFound: [
       "公式サイトに市区町村単位の対応エリア一覧の掲載はありませんでした。",
     ],
+    // 2026-12-02（12:00 ②okina）：「害獣駆除 大阪市」「害獣プロテック 料金」への即答。公式・大阪市公式を 2026-12-02 確認。
+    titleOverride: "害獣プロテック 大阪（関西支社）の料金表記・拠点・受付時間｜大阪市の害獣の相談窓口",
+    descriptionOverride:
+      "害獣プロテックの大阪の拠点は関西支社（豊中市）。公式に駆除料金の金額掲示はなく、相談・現地調査・見積もり・出張費は0円です。大阪市のアライグマ捕獲檻の貸出や、ハクビシン・イタチ等の捕獲許可の申請先も大阪市の公式ページで確認して整理しました。",
+    quickAnswer: {
+      heading: "大阪市で害獣にお困りの場合の相談先と害獣プロテックの対応",
+      confirmedDate: "2026-12-02",
+      items: [
+        {
+          label: "大阪の拠点",
+          text: "害獣プロテックの大阪の拠点は関西支社（〒561-0834 大阪府豊中市庄内栄町2-1-2）です。公式の会社概要では管轄エリアを「大阪府、京都府、兵庫県、奈良県、滋賀県、和歌山県」としています。",
+          source: "https://gaiju-kujo.co.jp/company/",
+        },
+        {
+          label: "大阪市の対応",
+          text: "公式の関西ページの対応エリアは府県単位（大阪府など7府県）の表記で、大阪市や区ごとの対応一覧は掲載されていません。大阪市内の住所で依頼できるかは、電話（0120-962-581・24時間365日受付）で確認してください。",
+          source: "https://gaiju-kujo.co.jp/kansai/",
+        },
+        {
+          label: "料金",
+          text: "公式サイト（関西ページを含む）に駆除料金の金額の掲示はありません。「ご相談、現地調査&お見積り、出張費用すべて0円です。」と記載されており、料金は現地調査後の見積もりで決まります。",
+          source: "https://gaiju-kujo.co.jp/kansai/",
+        },
+        {
+          label: "大阪市のアライグマ",
+          text: "大阪市は、アライグマの生活環境被害に困っている市民に、外部委託業者を通じて捕獲檻を貸し出しています（「捕獲檻の貸出は1台、貸出期間は原則2週間です。」）。農地・事業所や、被害がなく路上で見かけただけの場合は対象外です。申し込みは住んでいる区の保健福祉センター生活環境業務担当です。",
+          source: "https://www.city.osaka.lg.jp/kenko/page/0000687502.html",
+        },
+        {
+          label: "ハクビシン・イタチ等",
+          text: "大阪市内で有害鳥獣を捕獲するには許可が必要で、申請先は大阪市動物管理センター分室（06-6978-7710）です。対象鳥獣にイタチ・アライグマ・ハクビシン等が含まれ、申請は捕獲を実施する本人（業者に頼む場合は依頼書を添付）が窓口で行います（郵送不可・手数料は無料）。",
+          source: "https://www.city.osaka.lg.jp/kenko/page/0000316758.html",
+        },
+      ],
+      links: [
+        { href: "/pest/araiguma/osaka", label: "大阪府のアライグマ駆除（自治体の窓口・制度）" },
+        { href: "/area/osaka", label: "大阪府の害虫・害獣駆除業者比較" },
+      ],
+    },
   },
   {
     brandSlug: "protec",

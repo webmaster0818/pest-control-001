@@ -30,13 +30,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const b = getBrandArea(slug, area);
   if (!b) return {};
   const url = `${SITE}/agents/${slug}/${area}`; // 末尾スラッシュ付きは本番で308になるため無しで自己参照
-  const title = HUB_SPLIT_BRANDS.has(slug)
+  const title = b.titleOverride ?? (HUB_SPLIT_BRANDS.has(slug)
     ? `${b.brandName} ${b.areaName}の拠点・対応市区町村・受付時間｜エリア別情報`
-    : `${b.brandName} ${b.areaName}の対応エリア・拠点｜料金・保証・受付時間`;
+    : `${b.brandName} ${b.areaName}の対応エリア・拠点｜料金・保証・受付時間`);
   // 説明文は160字以内に収める。長い場合は言い回しを詰め、それでも長ければ運営会社の括弧書きを外す（本文には記載あり）。
   const tail = `の${b.areaName}における拠点・対応市区町村・料金表記・保証・受付時間を、公式サイトの記載をもとに編集部が整理しました。${b.confirmedDate}時点の公式表記です。`;
   const tailShort = `の${b.areaName}の拠点・対応市区町村・料金表記・保証・受付時間を、公式サイトの記載をもとに編集部が整理しています。${b.confirmedDate}時点の公式表記です。`;
   const description =
+    b.descriptionOverride ??
     [
       `${b.brandName}（${b.operator.name}）${tail}`,
       `${b.brandName}（${b.operator.name}）${tailShort}`,
@@ -120,6 +121,39 @@ export default async function BrandAreaPage({ params }: Props) {
             の公式サイトの公開情報をもとに編集部が整理したものです（確認日：{confirmed}
             ）。料金・対応可否・住所は公式サイトの表記をそのまま掲載しており、編集部による推測は加えていません。最新の内容は公式サイトでご確認ください。
           </div>
+
+          {/* ページ固有の即答（brandAreas の quickAnswer があるページだけ。2026-12-02 /agents/protec/osaka） */}
+          {b.quickAnswer && (
+            <section id="quick-answer" className="scroll-mt-20 mt-5 mb-10 rounded-lg border border-amber-300 bg-amber-50 p-5">
+              <h2 className="font-bold text-slate-800 mb-3">{b.quickAnswer.heading}</h2>
+              <dl className="space-y-3 text-sm text-slate-700 leading-relaxed">
+                {b.quickAnswer.items.map((it) => (
+                  <div key={it.label}>
+                    <dt className="font-bold text-slate-800">{it.label}</dt>
+                    <dd>
+                      {it.text}
+                      <span className="block text-xs text-slate-500 break-all">
+                        出典：
+                        <a href={it.source} target="_blank" rel="nofollow noopener" className="text-blue-600 hover:underline">
+                          {it.source}
+                        </a>
+                      </span>
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+              <p className="mt-3 text-xs text-slate-500">確認日：{formatDate(b.quickAnswer.confirmedDate)}</p>
+              {b.quickAnswer.links && b.quickAnswer.links.length > 0 && (
+                <ul className="mt-3 space-y-1 text-sm">
+                  {b.quickAnswer.links.map((l) => (
+                    <li key={l.href}>
+                      <Link href={l.href} className="font-bold text-blue-700 underline">{l.label}</Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </section>
+          )}
 
           {HUB_SPLIT_BRANDS.has(b.brandSlug) && (
             <div className="mt-5 mb-10 rounded-lg border border-amber-300 bg-amber-50 p-4">
