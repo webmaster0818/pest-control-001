@@ -72,6 +72,26 @@ export default function KumamotoPage() {
         </div>
       </section>
 
+      {/* 熊本の害獣駆除の要点（公的機関の記載） */}
+      <section className="py-8 px-4 bg-white">
+        <div className="max-w-3xl mx-auto">
+          <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4 text-center">
+            熊本の害獣駆除：相談先と捕獲の手続き
+          </h2>
+          <div className="bg-base-100 border border-gray-300 rounded p-5 text-gray-800 space-y-3">
+            <p>
+              熊本県は、鳥獣保護管理法により野生鳥獣の捕獲は原則として禁止されているとしています。そのうえで、生活環境や農林水産物などに被害がある場合は、有害鳥獣捕獲の許可を受けて捕獲できるとしています。許可の申請先は、熊本市内（複数の市町村にまたがる申請を含む）は熊本県 自然保護課（096-333-2274）、熊本市以外の市町村は管轄の地域振興局で、電子申請もできます。
+            </p>
+            <p>
+              熊本市は、アライグマと思われる動物を見かけた場合は近づかず、可能なら写真や動画を撮って環境政策課（096-328-2427）へ連絡するよう案内しています。市内では平成22年以降634件の確認があり、そのうち83頭を捕獲しています（2026年4月30日時点）。天井裏からの追い出し・侵入口の封鎖・清掃や消毒を依頼する場合は、下の比較表で対応エリアと受付を確かめ、複数社の見積もりを比べてください。動物ごとの法令と相談先は<Link href="/pest/araiguma/kumamoto" className="underline">熊本県のアライグマ</Link>・<Link href="/pest/hakubishin/kumamoto" className="underline">ハクビシン</Link>・<Link href="/pest/itachi/kumamoto" className="underline">イタチ</Link>のページにまとめています。
+            </p>
+            <p className="text-xs text-gray-600">
+              出典：<a href="https://www.pref.kumamoto.jp/soshiki/52/2505.html" target="_blank" rel="nofollow noopener" className="underline">熊本県「野生鳥獣の捕獲について」</a>・<a href="https://www.pref.kumamoto.jp/soshiki/52/202229.html" target="_blank" rel="nofollow noopener" className="underline">熊本県「【電子申請】鳥獣捕獲許可申請について」</a>・<a href="https://www.city.kumamoto.jp/kankyo/kiji00317153/index.html" target="_blank" rel="nofollow noopener" className="underline">熊本市「アライグマ（特定外来生物）対策について」（最終更新日 2026年6月9日）</a>（2026年12月2日確認）
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* おすすめ業者比較表 */}
       <section className="py-16 px-4 bg-base-100">
         <div className="max-w-7xl mx-auto">
