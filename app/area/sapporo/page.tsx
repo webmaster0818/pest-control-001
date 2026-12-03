@@ -35,7 +35,7 @@ export default function SapporoPage() {
 
   const consultations = [
     { name: "札幌市 各区保健センター（健康・子ども課）", description: "ねずみ・害虫の対処方法や駆除方法などのアドバイス。空き家・空き地等に巣があるハチの相談", contact: "中央 011-205-3356／北 011-757-1183／東 011-711-3213／白石 011-862-1883／厚別 011-895-5921／豊平 011-822-2478／清田 011-889-2408／南 011-581-5213／西 011-621-4247／手稲 011-688-8598", hours: "", url: "https://www.callcenter.city.sapporo.jp/sapporo/cc/web/knowledge821.html" },
-    { name: "札幌市保健福祉局保健所生活環境課", description: "衛生害虫（ハチ・住まいの虫たち等）の情報、対処方法のアドバイス", contact: "011-622-5165", hours: "", url: "https://www.city.sapporo.jp/hokenjo/f3seikatu/f80mushi/index.html" },
+    { name: "札幌市保健福祉局保健所生活環境課", description: "衛生害虫（ハチ・住まいの虫たち等）の情報、対処方法のアドバイス", contact: "011-622-5165", hours: "", url: "https://www.city.sapporo.jp/kenkoufukushi/eisei-doubutsu/sumai/f80mushi/index.html" },
     { name: "一般社団法人北海道ペストコントロール協会", description: "札幌市が案内する消毒業者団体。業者の紹介", contact: "011-826-5737", hours: "平日9時00分～17時00分（土曜日・日曜日・祝日は休み）", url: "https://www.callcenter.city.sapporo.jp/sapporo/cc/web/knowledge1518.html" },
   ];
 
