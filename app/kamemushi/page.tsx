@@ -136,7 +136,7 @@ export default function KamemushiPage() {
             </p>
             <p className="text-xs text-gray-600">
               出典：<a href="https://www.kokusen.go.jp/news/data/n-20250304_1.html" target="_blank" rel="nofollow noopener" className="underline mr-2">国民生活センター</a>
-              <a href="https://www.city.sapporo.jp/hokenjo/f3seikatu/f80mushi/2_juukyo/kamemusi.html" target="_blank" rel="nofollow noopener" className="underline mr-2">札幌市</a>
+              <a href="https://www.city.sapporo.jp/s048/7283.html" target="_blank" rel="nofollow noopener" className="underline mr-2">札幌市</a>
               <a href="https://www.city.sakai.lg.jp/kenko/kenko/sodan/gaichu/mijika/kamemusi.html" target="_blank" rel="nofollow noopener" className="underline">堺市</a>（2026年10月26日確認）、<a href="https://kitanihonshoudoku.co.jp/service/stink-bug-control/" target="_blank" rel="nofollow noopener" className="underline">北日本消毒「富山県、石川県のカメムシ駆除」</a>・比較9社の公式サイト（2026年11月15日確認）。料金の確かめ方は<a href="#kamemushi-faq" className="underline">よくある質問</a>にまとめています。
             </p>
           </div>
@@ -1123,7 +1123,7 @@ export default function KamemushiPage() {
             ))}
           </div>
           <p className="text-xs text-gray-600 mt-4">
-            出典：<a href="https://www.city.sapporo.jp/hokenjo/f3seikatu/f80mushi/2_juukyo/kamemusi.html" target="_blank" rel="nofollow noopener" className="underline mr-2">札幌市「カメムシ」</a>
+            出典：<a href="https://www.city.sapporo.jp/s048/7283.html" target="_blank" rel="nofollow noopener" className="underline mr-2">札幌市「カメムシ」</a>
             <a href="https://www.city.sakai.lg.jp/kenko/kenko/sodan/gaichu/mijika/kamemusi.html" target="_blank" rel="nofollow noopener" className="underline mr-2">堺市「カメムシ」</a>
             <a href="https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/21kamemusi" target="_blank" rel="nofollow noopener" className="underline">東京都保健医療局「カメムシ」（PDF）</a>（{SRC_DATE}）
           </p>
@@ -1194,7 +1194,7 @@ export default function KamemushiPage() {
           </div>
           <p className="text-xs text-gray-600 mt-4">
             出典：<a href="https://www.kokusen.go.jp/news/data/n-20250304_1.html" target="_blank" rel="nofollow noopener" className="underline mr-2">国民生活センター</a>
-            <a href="https://www.city.sapporo.jp/hokenjo/f3seikatu/f80mushi/2_juukyo/kamemusi.html" target="_blank" rel="nofollow noopener" className="underline mr-2">札幌市「カメムシ」</a>
+            <a href="https://www.city.sapporo.jp/s048/7283.html" target="_blank" rel="nofollow noopener" className="underline mr-2">札幌市「カメムシ」</a>
             <a href="https://www.city.sakai.lg.jp/kenko/kenko/sodan/gaichu/mijika/kamemusi.html" target="_blank" rel="nofollow noopener" className="underline">堺市「カメムシ」</a>（{SRC_DATE}）
           </p>
         </div>

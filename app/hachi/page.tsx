@@ -1071,7 +1071,7 @@ export default function HachiPage() {
               <h3 className="font-bold">すぐに病院で治療を受けるべき場合</h3>
               <p className="text-sm">札幌市保健所は、「一度に多くのハチに刺された」場合や、刺された直後に「呼吸困難、顔面蒼白、全身のじんましん、吐き気、激しい悪寒などのショック症状」があらわれた場合は、すぐに病院で治療を受けるよう案内しています。</p>
               <p className="text-xs mt-2">
-                出典：<a href="https://www.city.sapporo.jp/hokenjo/f3seikatu/f80mushi/hati/hati2.html" target="_blank" rel="nofollow noopener" className="underline">札幌市「ハチに刺されたら」</a>（2026年11月2日確認）
+                出典：<a href="https://www.city.sapporo.jp/s048/7327.html" target="_blank" rel="nofollow noopener" className="underline">札幌市「ハチに刺されたら」</a>（2026年11月2日確認）
               </p>
             </div>
           </div>
