@@ -2,7 +2,7 @@
 # 第12弾の地域データ（gen_pest_batch12.py から exec で読み込む）。2026-11-07 確認。
 
 # ================= 北区 =================
-KT = "https://www.city.kita.tokyo.jp/kankyo/jutaku/kankyo/higai.html"
+KT = "https://www.city.kita.lg.jp/living/animal/1018222/1010053.html"
 KTORG = "北区「アライグマ・ハクビシンの被害を防ぐために」"
 KITA = {
     "short": "北区",
