@@ -24,13 +24,7 @@ export const affiliateCodes: Record<string, AffCode> = {
     textHtml: "<img src=\"http://www.rentracks.jp/adx/p.gifx?idx=0.72174.389650.10748.15360&dna=174907\" border=\"0\" height=\"1\" width=\"1\"><a href=\"http://www.rentracks.jp/adx/r.html?idx=0.72174.389650.10748.15360&dna=174907\" rel=\"nofollow noopener\" target=\"_blank\">害獣セーフガード</a>",
     textLabel: "害獣セーフガード",
   },
-  "kujo-oh": {
-    asp: "rentracks",
-    name: "害獣害虫駆除王",
-    bannerHtml: "<img src=\"http://www.rentracks.jp/adx/p.gifx?idx=0.72174.389650.9072.12900&dna=151440\" border=\"0\" height=\"1\" width=\"1\"><a href=\"http://www.rentracks.jp/adx/r.html?idx=0.72174.389650.9072.12900&dna=151440\" rel=\"nofollow noopener\" target=\"_blank\"><img src=\"http://www.image-rentracks.com/12900/300_300_high.jpg\" width=\"300\" height=\"300\" border=\"0\"></a>",
-    textHtml: "<img src=\"http://www.rentracks.jp/adx/p.gifx?idx=0.72174.389650.9072.12900&dna=150974\" border=\"0\" height=\"1\" width=\"1\"><a href=\"http://www.rentracks.jp/adx/r.html?idx=0.72174.389650.9072.12900&dna=150974\" rel=\"nofollow noopener\" target=\"_blank\">害獣害虫駆除王</a>",
-    textLabel: "害獣害虫駆除王",
-  },
+  // "kujo-oh"（害獣害虫駆除王・レントラックス）は 2026-11-27 で提携停止のため 2026-12-10 にコードを削除（tomomi-2 1580416071259922645）。業者ページ・口コミは残す
   "hachi-buster": {
     asp: "rentracks",
     name: "蜂バスター",
