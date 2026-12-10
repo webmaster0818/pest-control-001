@@ -52,11 +52,12 @@ export const affiliateCodes: Record<string, AffCode> = {
     textHtml: "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BEIPA+AGABG2+4QDW+5YRHE\" rel=\"nofollow\">【ハウスプロテクト害獣駆除】</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www14.a8.net/0.gif?a8mat=4BEIPA+AGABG2+4QDW+5YRHE\" alt=\"\">",
     textLabel: "【ハウスプロテクト害獣駆除】",
   },
+  // 2026-12-10 felmat のサイト ID を M138224G（コウモリ退治エキスパートナビ用）→ H1382302（gaichu-pro.com 用・138230）に差し替え（tomomi-2 1580452045398351966）
   "protec": {
     asp: "felmat",
     name: "害獣プロテック",
-    bannerHtml: "<a href=\"https://t.felmat.net/fmcl?ak=D90758.1.41412268.M138224G\" target=\"_blank\" rel=\"nofollow noopener\"><img src=\"https://t.felmat.net/fmimg/D90758.41412268.M138224G\" width=\"300\" height=\"250\" alt=\"\" border=\"0\" /></a>",
-    textHtml: "<a href=\"https://t.felmat.net/fmcl?ak=D90758.1.Y1343144.M138224G\" target=\"_blank\" rel=\"nofollow noopener\">ネズミ、イタチ、ハクビシンなどの害獣駆除の問い合わせ獲得プロモーション【害獣プロテック】</a><img src=\"https://t.felmat.net/fmimp/D90758.Y1343144.M138224G\" width=\"1\" height=\"1\" alt=\"\" style=\"border:none;\" />",
+    bannerHtml: "<a href=\"https://t.felmat.net/fmcl?ak=D90758.1.41412268.H1382302\" target=\"_blank\" rel=\"nofollow noopener\"><img src=\"https://t.felmat.net/fmimg/D90758.41412268.H1382302\" width=\"300\" height=\"250\" alt=\"\" border=\"0\" /></a>",
+    textHtml: "<a href=\"https://t.felmat.net/fmcl?ak=D90758.1.Y1343144.H1382302\" target=\"_blank\" rel=\"nofollow noopener\">ネズミ、イタチ、ハクビシンなどの害獣駆除の問い合わせ獲得プロモーション【害獣プロテック】</a><img src=\"https://t.felmat.net/fmimp/D90758.Y1343144.H1382302\" width=\"1\" height=\"1\" alt=\"\" style=\"border:none;\" />",
     textLabel: "ネズミ、イタチ、ハクビシンなどの害獣駆除の問い合わせ獲得プロモーション【害獣プロテック】",
   },
 };
