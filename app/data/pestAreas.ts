@@ -29777,7 +29777,7 @@ export const pestAreas: PestArea[] = [
       },
       {
         name: "安中市",
-        url: "https://www.city.annaka.lg.jp/seikatsu_kankyou/suzumebachi.html",
+        url: "https://www.city.annaka.lg.jp/page/1667.html",
         policy: "「巣には近づかないようにし、危険が及ぶ場合は、専門業者を紹介しますので、駆除を依頼してください。」「詳しくは、環境政策課までお問い合わせください。」",
         subsidy: "「ご自宅の敷地内にできた巣であれば、安中市環境保健自治団体連合会が一部負担金（5,000円程度）にて駆除を行っています。」（市の補助金ではなく、連合会が一部負担金で駆除する形）",
         lending: null,
