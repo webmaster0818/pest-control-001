@@ -1196,6 +1196,7 @@ export default function ShibanmushiPage() {
 <li><a href="https://www.city.saitama.lg.jp/002/002/011/002/p084017.html" target="_blank" rel="nofollow noopener" className="underline">さいたま市「住まいの衛生害虫について」</a>（2026年10月17日確認）</li>
 </ul>
 <p className="text-sm text-gray-600 mt-4">当サイトでは、生態・被害・相談窓口について、官公庁・自治体の公開情報で確認できた内容のみを掲載しています。ご利用前に、各機関の公式サイトにて最新情報をご確認ください。</p>
+<p className="text-sm text-gray-700 mt-4">ほかの小さな虫については、<Link href="/chatatemushi" className="text-amber-700 underline">チャタテムシ駆除の方法</Link>と<Link href="/katsuobushimushi" className="text-amber-700 underline">カツオブシムシ駆除の方法</Link>をご確認ください。</p>
         </div>
       </section>
 

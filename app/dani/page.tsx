@@ -163,6 +163,7 @@ export default function DaniPage() {
                 <h3 className="text-2xl font-bold text-black">ムシプロテック（ダニ駆除）</h3>
               </div>
               <p className="text-sm mb-3"><Link href="/agents/mushi-protec" className="text-amber-700 underline">ムシプロテックの口コミ・評判と公式の料金表記はこちら</Link></p>
+              <p className="text-sm mb-3"><Link href="/nomi" className="text-amber-700 underline">ノミ駆除の方法（室内・ペット・庭の手順）はこちら</Link></p>
               <CompanyVisual id="mushi-protec" name="ムシプロテック" size="wide" />
             </div>
 

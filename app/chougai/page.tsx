@@ -1289,6 +1289,9 @@ export default function ChougaiPage() {
       <section className="py-16 px-4">
         <div className="max-w-5xl mx-auto">
           <h2 className="heading-primary text-center">業者に依頼する前に確認すること</h2>
+          <p className="mb-6 text-gray-800">
+            戸袋の巣や街路樹のねぐらなど、ムクドリの対策は<Link href="/mukudori" className="text-amber-700 underline">ムクドリ対策と駆除の決まり</Link>で自治体の案内をもとに整理しています。
+          </p>
           <div className="card bg-white shadow-xl">
             <div className="card-body space-y-4 text-gray-800">
               <div>

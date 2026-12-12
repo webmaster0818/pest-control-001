@@ -693,6 +693,7 @@ export default function GokiburiPage() {
                 <h3 className="text-2xl font-bold text-black">害虫駆除110番（ゴキブリ駆除）</h3>
               </div>
               <CompanyVisual id="/images/companies/gaichu110.png" name="害虫駆除110番" size="wide" />
+              <p className="text-sm mt-3"><Link href="/agents/gaichu-kujo-110ban" className="text-amber-700 underline">害虫駆除110番の口コミ・評判と公式の料金表記はこちら</Link></p>
             </div>
 
             <div className="mb-6">
