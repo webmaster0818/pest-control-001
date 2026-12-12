@@ -687,8 +687,8 @@ export const pestAreas: PestArea[] = [
       },
       {
         name: "飯塚市",
-        url: "https://www.city.iizuka.lg.jp/norinfurikoshi/nourinn/tyoujuutorikumi.html",
-        text: "農作物の鳥獣被害防止対策のページで、有害鳥獣（イノシシ・シカ・アライグマ・アナグマ等）の捕獲について案内しています。窓口は農林振興課です。あわせて「令和6年度福岡県アライグマ防除講習会」を市ページで告知しています（https://www.city.iizuka.lg.jp/event/araigumakosyu.html ）。生活被害（家屋侵入）を主題にしたページは今回確認できませんでした。",
+        url: "https://www.city.iizuka.lg.jp/site/shinsei/1639.html",
+        text: "農作物の鳥獣被害防止対策のページで、有害鳥獣（イノシシ・シカ・アライグマ・アナグマ等）の捕獲について案内しています。窓口は農林振興課です。生活被害（家屋侵入）を主題にしたページは今回確認できませんでした。",
         confirmedDate: "2026-09-25",
       },
     ],
@@ -1898,8 +1898,8 @@ export const pestAreas: PestArea[] = [
       },
       {
         name: "市川市",
-        url: "https://www.city.ichikawa.lg.jp/env09/0000436390.html",
-        text: "ハクビシン：「市では、ハクビシンの捕獲や駆除を行っておりません。」紹介先として市川市ビル管理事業協同組合です（047-328-5928、受付は月〜金10時〜15時／相談は無料、駆除等にかかる費用は有料）。アライグマ：「ご自身が所有・管理をする土地でアライグマによる生活被害がある場合、ワナを設置してアライグマの捕獲を行っております。」「複数回同じ場所で目撃する、寝床や住処を特定できている場合には、効果的な場所に捕獲用檻（箱ワナ）を仕掛けることができますので、自然環境課（047-712-6307）までご連絡ください。」",
+        url: "https://www.city.ichikawa.lg.jp/page/2884.html",
+        text: "ハクビシン：「市では、ハクビシンの捕獲や駆除を行っておりません。」紹介先として市川市ビル管理事業協同組合です（047-328-5928、受付は月〜金10時〜15時／相談は無料、駆除等にかかる費用は有料）。アライグマ：「ご自身が所有・管理をする土地でアライグマによる生活被害がある場合、ワナを設置してアライグマの捕獲を行っております。」「複数回同じ場所で目撃する、寝床や住処を特定できている場合には、効果的な場所に捕獲用檻（箱ワナ）を仕掛けることができますので、自然環境課（047-712-6307）までご連絡ください。」（アライグマ：https://www.city.ichikawa.lg.jp/page/7019.html ）",
         confirmedDate: "2026-09-25",
       },
       {
@@ -2033,8 +2033,8 @@ export const pestAreas: PestArea[] = [
       },
       {
         name: "飯塚市",
-        url: "https://www.city.iizuka.lg.jp/norinfurikoshi/nourinn/tyoujuutorikumi.html",
-        text: "農作物の鳥獣被害防止対策のページで、有害鳥獣（イノシシ・シカ・アライグマ・アナグマ等）の捕獲について案内しています。窓口は農林振興課です。あわせて「令和6年度福岡県アライグマ防除講習会」を市ページで告知しています（https://www.city.iizuka.lg.jp/event/araigumakosyu.html ）。生活被害（家屋侵入）を主題にしたページは今回確認できませんでした。",
+        url: "https://www.city.iizuka.lg.jp/site/shinsei/1639.html",
+        text: "農作物の鳥獣被害防止対策のページで、有害鳥獣（イノシシ・シカ・アライグマ・アナグマ等）の捕獲について案内しています。窓口は農林振興課です。生活被害（家屋侵入）を主題にしたページは今回確認できませんでした。",
         confirmedDate: "2026-09-25",
       },
     ],
@@ -3445,8 +3445,8 @@ export const pestAreas: PestArea[] = [
       },
       {
         name: "飯塚市",
-        url: "https://www.city.iizuka.lg.jp/norinfurikoshi/nourinn/tyoujuutorikumi.html",
-        text: "農作物の鳥獣被害防止対策のページで、有害鳥獣（イノシシ・シカ・アライグマ・アナグマ等）の捕獲について案内しています。窓口は農林振興課です。あわせて「令和6年度福岡県アライグマ防除講習会」を市ページで告知しています（https://www.city.iizuka.lg.jp/event/araigumakosyu.html ）。生活被害（家屋侵入）を主題にしたページは今回確認できませんでした。",
+        url: "https://www.city.iizuka.lg.jp/site/shinsei/1639.html",
+        text: "農作物の鳥獣被害防止対策のページで、有害鳥獣（イノシシ・シカ・アライグマ・アナグマ等）の捕獲について案内しています。窓口は農林振興課です。生活被害（家屋侵入）を主題にしたページは今回確認できませんでした。",
         confirmedDate: "2026-09-25",
       },
     ],
@@ -5163,8 +5163,8 @@ export const pestAreas: PestArea[] = [
       },
       {
         name: "飯塚市",
-        url: "https://www.city.iizuka.lg.jp/norinfurikoshi/nourinn/tyoujuutorikumi.html",
-        text: "農作物の鳥獣被害防止対策のページで、有害鳥獣（イノシシ・シカ・アライグマ・アナグマ等）の捕獲について案内しています。窓口は農林振興課です。あわせて「令和6年度福岡県アライグマ防除講習会」を市ページで告知しています（https://www.city.iizuka.lg.jp/event/araigumakosyu.html ）。生活被害（家屋侵入）を主題にしたページは今回確認できませんでした。",
+        url: "https://www.city.iizuka.lg.jp/site/shinsei/1639.html",
+        text: "農作物の鳥獣被害防止対策のページで、有害鳥獣（イノシシ・シカ・アライグマ・アナグマ等）の捕獲について案内しています。窓口は農林振興課です。生活被害（家屋侵入）を主題にしたページは今回確認できませんでした。",
         confirmedDate: "2026-09-25",
       },
     ],
@@ -6348,8 +6348,8 @@ export const pestAreas: PestArea[] = [
       },
       {
         name: "飯塚市",
-        url: "https://www.city.iizuka.lg.jp/norinfurikoshi/nourinn/tyoujuutorikumi.html",
-        text: "農作物の鳥獣被害防止対策のページで、有害鳥獣（イノシシ・シカ・アライグマ・アナグマ等）の捕獲について案内しています。窓口は農林振興課です。あわせて「令和6年度福岡県アライグマ防除講習会」を市ページで告知しています（https://www.city.iizuka.lg.jp/event/araigumakosyu.html ）。生活被害（家屋侵入）を主題にしたページは今回確認できませんでした。",
+        url: "https://www.city.iizuka.lg.jp/site/shinsei/1639.html",
+        text: "農作物の鳥獣被害防止対策のページで、有害鳥獣（イノシシ・シカ・アライグマ・アナグマ等）の捕獲について案内しています。窓口は農林振興課です。生活被害（家屋侵入）を主題にしたページは今回確認できませんでした。",
         confirmedDate: "2026-09-25",
       },
     ],
@@ -7693,8 +7693,8 @@ export const pestAreas: PestArea[] = [
       },
       {
         name: "飯塚市",
-        url: "https://www.city.iizuka.lg.jp/norinfurikoshi/nourinn/tyoujuutorikumi.html",
-        text: "農作物の鳥獣被害防止対策のページで、有害鳥獣（イノシシ・シカ・アライグマ・アナグマ等）の捕獲について案内しています。窓口は農林振興課です。あわせて「令和6年度福岡県アライグマ防除講習会」を市ページで告知しています（https://www.city.iizuka.lg.jp/event/araigumakosyu.html ）。生活被害（家屋侵入）を主題にしたページは今回確認できませんでした。",
+        url: "https://www.city.iizuka.lg.jp/site/shinsei/1639.html",
+        text: "農作物の鳥獣被害防止対策のページで、有害鳥獣（イノシシ・シカ・アライグマ・アナグマ等）の捕獲について案内しています。窓口は農林振興課です。生活被害（家屋侵入）を主題にしたページは今回確認できませんでした。",
         confirmedDate: "2026-09-25",
       },
     ],
@@ -11863,8 +11863,8 @@ export const pestAreas: PestArea[] = [
       },
       {
         name: "市川市",
-        url: "https://www.city.ichikawa.lg.jp/env09/0000436390.html",
-        text: "ハクビシン：「市では、ハクビシンの捕獲や駆除を行っておりません。」紹介先として市川市ビル管理事業協同組合です（047-328-5928、受付は月〜金10時〜15時／相談は無料、駆除等にかかる費用は有料）。アライグマ：「ご自身が所有・管理をする土地でアライグマによる生活被害がある場合、ワナを設置してアライグマの捕獲を行っております。」「複数回同じ場所で目撃する、寝床や住処を特定できている場合には、効果的な場所に捕獲用檻（箱ワナ）を仕掛けることができますので、自然環境課（047-712-6307）までご連絡ください。」",
+        url: "https://www.city.ichikawa.lg.jp/page/2884.html",
+        text: "ハクビシン：「市では、ハクビシンの捕獲や駆除を行っておりません。」紹介先として市川市ビル管理事業協同組合です（047-328-5928、受付は月〜金10時〜15時／相談は無料、駆除等にかかる費用は有料）。アライグマ：「ご自身が所有・管理をする土地でアライグマによる生活被害がある場合、ワナを設置してアライグマの捕獲を行っております。」「複数回同じ場所で目撃する、寝床や住処を特定できている場合には、効果的な場所に捕獲用檻（箱ワナ）を仕掛けることができますので、自然環境課（047-712-6307）までご連絡ください。」（アライグマ：https://www.city.ichikawa.lg.jp/page/7019.html ）",
         confirmedDate: "2026-09-25",
       },
       {
@@ -11998,8 +11998,8 @@ export const pestAreas: PestArea[] = [
       },
       {
         name: "飯塚市",
-        url: "https://www.city.iizuka.lg.jp/norinfurikoshi/nourinn/tyoujuutorikumi.html",
-        text: "農作物の鳥獣被害防止対策のページで、有害鳥獣（イノシシ・シカ・アライグマ・アナグマ等）の捕獲について案内しています。窓口は農林振興課です。あわせて「令和6年度福岡県アライグマ防除講習会」を市ページで告知しています（https://www.city.iizuka.lg.jp/event/araigumakosyu.html ）。生活被害（家屋侵入）を主題にしたページは今回確認できませんでした。",
+        url: "https://www.city.iizuka.lg.jp/site/shinsei/1639.html",
+        text: "農作物の鳥獣被害防止対策のページで、有害鳥獣（イノシシ・シカ・アライグマ・アナグマ等）の捕獲について案内しています。窓口は農林振興課です。生活被害（家屋侵入）を主題にしたページは今回確認できませんでした。",
         confirmedDate: "2026-09-25",
       },
     ],
@@ -15876,8 +15876,8 @@ export const pestAreas: PestArea[] = [
       },
       {
         name: "飯塚市",
-        url: "https://www.city.iizuka.lg.jp/norinfurikoshi/nourinn/tyoujuutorikumi.html",
-        text: "農作物の鳥獣被害防止対策のページで、有害鳥獣（イノシシ・シカ・アライグマ・アナグマ等）の捕獲について案内しています。窓口は農林振興課です。あわせて「令和6年度福岡県アライグマ防除講習会」を市ページで告知しています（https://www.city.iizuka.lg.jp/event/araigumakosyu.html ）。生活被害（家屋侵入）を主題にしたページは今回確認できませんでした。",
+        url: "https://www.city.iizuka.lg.jp/site/shinsei/1639.html",
+        text: "農作物の鳥獣被害防止対策のページで、有害鳥獣（イノシシ・シカ・アライグマ・アナグマ等）の捕獲について案内しています。窓口は農林振興課です。生活被害（家屋侵入）を主題にしたページは今回確認できませんでした。",
         confirmedDate: "2026-09-25",
       },
     ],
@@ -21386,8 +21386,8 @@ export const pestAreas: PestArea[] = [
       },
       {
         name: "飯塚市",
-        url: "https://www.city.iizuka.lg.jp/norinfurikoshi/nourinn/tyoujuutorikumi.html",
-        text: "農作物の鳥獣被害防止対策のページで、有害鳥獣（イノシシ・シカ・アライグマ・アナグマ等）の捕獲について案内しています。窓口は農林振興課です。あわせて「令和6年度福岡県アライグマ防除講習会」を市ページで告知しています（https://www.city.iizuka.lg.jp/event/araigumakosyu.html ）。生活被害（家屋侵入）を主題にしたページは今回確認できませんでした。",
+        url: "https://www.city.iizuka.lg.jp/site/shinsei/1639.html",
+        text: "農作物の鳥獣被害防止対策のページで、有害鳥獣（イノシシ・シカ・アライグマ・アナグマ等）の捕獲について案内しています。窓口は農林振興課です。生活被害（家屋侵入）を主題にしたページは今回確認できませんでした。",
         confirmedDate: "2026-09-25",
       },
     ],
