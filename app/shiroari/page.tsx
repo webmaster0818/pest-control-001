@@ -667,6 +667,19 @@ export default function ShiroariPage() {
         </div>
       </section>
 
+      {/* 2026-12-14 シロアリ110番（felmat 9640）の紹介。公式で確かめた事実のみ（sharing-tech.co.jp/shiroari/・2026-12-14 確認） */}
+      <section className="px-4 pb-4">
+        <div className="max-w-5xl mx-auto rounded-2xl border border-amber-200 bg-amber-50 p-6">
+          <p className="text-xs font-bold text-slate-500 mb-2">【PR】</p>
+          <h3 className="text-lg font-bold text-slate-800 mb-3">加盟店を紹介する窓口：シロアリ110番</h3>
+          <p className="text-sm text-slate-700 leading-relaxed mb-3">
+            シロアリ110番は、シェアリングテクノロジー株式会社が運営する、シロアリ駆除・予防の加盟店を紹介するサービスです。公式サイトの料金は1㎡あたり1,320円（税込）、66㎡以下は一律88,000円（税込）で、現地調査・出張費用・薬剤費用・木部処理・土壌処理が含まれます。受付は24時間365日です。保証は加盟店によるもので、公式サイト内でも「最長10年間」と「5年間」の2通りの表記があるため、期間と範囲は契約前に書面で確認してください（2026年12月14日確認）。
+          </p>
+          <p className="text-xs text-slate-500 mb-3">出典：<a href="https://www.sharing-tech.co.jp/shiroari/price/" target="_blank" rel="nofollow noopener" className="underline">シロアリ110番 料金のご案内</a>・<a href="https://www.sharing-tech.co.jp/shiroari/" target="_blank" rel="nofollow noopener" className="underline">公式サイト</a>（2026年12月14日確認）</p>
+          <p className="text-sm"><Link href="/agents/shiroari-110ban" className="text-amber-700 underline">シロアリ110番の料金・サービス内容の詳細</Link>　／　【PR】<AffText slug="shiroari-110ban" label="シロアリ110番の公式サイト" /></p>
+        </div>
+      </section>
+
       {/* シロアリとは */}
       <section className="py-16 px-4">
         <div className="max-w-5xl mx-auto">

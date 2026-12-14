@@ -68,5 +68,12 @@ export const affiliateCodes: Record<string, AffCode> = {
     textHtml: "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIQI9+FQ7LF6+39GM+5AL2GI\" rel=\"nofollow\">24h365日受付中！【害虫駆除110番】</a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www19.a8.net/0.gif?a8mat=4BIQI9+FQ7LF6+39GM+5AL2GI\" alt=\"\">",
     textLabel: "24h365日受付中！【害虫駆除110番】",
   },
+  // 2026-12-14 felmat 9640 シロアリ110番（サイト ID H1382302）。/agents/shiroari-110ban（12/14 新設）に設置
+  "shiroari-110ban": {
+    asp: "felmat",
+    name: "シロアリ110番",
+    textHtml: "<a href=\"https://t.felmat.net/fmcl?ak=R96405.1.21398502.H1382302\" target=\"_blank\" rel=\"nofollow noopener\">優良シロアリ駆除業者紹介サービス【シロアリ110番】</a><img src=\"https://t.felmat.net/fmimp/R96405.21398502.H1382302\" width=\"1\" height=\"1\" alt=\"\" style=\"border:none;\" />",
+    textLabel: "優良シロアリ駆除業者紹介サービス【シロアリ110番】",
+  },
 };
 export const getAff = (slug: string): AffCode | undefined => affiliateCodes[slug];
