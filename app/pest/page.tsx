@@ -48,6 +48,7 @@ const insects: { href: string; name: string; note: string }[] = [
   { href: "/yasude", name: "ヤスデ", note: "大量発生・壁を登る侵入の対策" },
   { href: "/hae", name: "ハエ・コバエ", note: "生ごみ・排水口などの発生源" },
   { href: "/kumo", name: "クモ", note: "アシダカグモ・セアカゴケグモ" },
+  { href: "/kikuimushi", name: "ヒラタキクイムシ", note: "床・家具の小さな穴と木の粉" },
 ];
 
 export default function PestIndexPage() {
