@@ -49,6 +49,11 @@ const insects: { href: string; name: string; note: string }[] = [
   { href: "/hae", name: "ハエ・コバエ", note: "生ごみ・排水口などの発生源" },
   { href: "/kumo", name: "クモ", note: "アシダカグモ・セアカゴケグモ" },
   { href: "/kikuimushi", name: "ヒラタキクイムシ", note: "床・家具の小さな穴と木の粉" },
+  { href: "/shimi", name: "シミ（紙魚）", note: "本・壁紙・衣類を食べる銀色の虫" },
+  { href: "/choubae", name: "チョウバエ", note: "風呂場・排水口の汚泥からの発生" },
+  { href: "/kokuzoumushi", name: "コクゾウムシ", note: "米びつ・穀物の虫" },
+  { href: "/yusurika", name: "ユスリカ", note: "蚊柱・洗濯物への付着" },
+  { href: "/meiga", name: "ノシメマダラメイガ", note: "米・小麦粉・菓子に出る小さな蛾" },
 ];
 
 export default function PestIndexPage() {
