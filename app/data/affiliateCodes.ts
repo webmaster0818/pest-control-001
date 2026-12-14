@@ -60,5 +60,13 @@ export const affiliateCodes: Record<string, AffCode> = {
     textHtml: "<a href=\"https://t.felmat.net/fmcl?ak=D90758.1.Y1343144.H1382302\" target=\"_blank\" rel=\"nofollow noopener\">ネズミ、イタチ、ハクビシンなどの害獣駆除の問い合わせ獲得プロモーション【害獣プロテック】</a><img src=\"https://t.felmat.net/fmimp/D90758.Y1343144.H1382302\" width=\"1\" height=\"1\" alt=\"\" style=\"border:none;\" />",
     textLabel: "ネズミ、イタチ、ハクビシンなどの害獣駆除の問い合わせ獲得プロモーション【害獣プロテック】",
   },
+  // 2026-12-14 A8 s00000015223032 即時提携（害虫駆除110番・シェアリングテクノロジー）。/agents/gaichu-kujo-110ban に設置
+  "gaichu-kujo-110ban": {
+    asp: "A8",
+    name: "害虫駆除110番",
+    bannerHtml: "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIQI9+FQ7LF6+39GM+5AKN0X\" rel=\"nofollow\"> <img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www23.a8.net/svt/bgt?aid=261214641951&wid=017&eno=01&mid=s00000015223032009000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www19.a8.net/0.gif?a8mat=4BIQI9+FQ7LF6+39GM+5AKN0X\" alt=\"\">",
+    textHtml: "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIQI9+FQ7LF6+39GM+5AL2GI\" rel=\"nofollow\">24h365日受付中！【害虫駆除110番】</a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www19.a8.net/0.gif?a8mat=4BIQI9+FQ7LF6+39GM+5AL2GI\" alt=\"\">",
+    textLabel: "24h365日受付中！【害虫駆除110番】",
+  },
 };
 export const getAff = (slug: string): AffCode | undefined => affiliateCodes[slug];
