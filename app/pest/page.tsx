@@ -28,6 +28,7 @@ const animals: { href: string; name: string; note: string }[] = [
   { href: "/ten", name: "テン", note: "屋根裏への侵入・食害" },
   { href: "/chougai", name: "鳥害（ハト・カラス）", note: "糞害・巣作り・騒音" },
   { href: "/mukudori", name: "ムクドリ", note: "戸袋の巣・街路樹のねぐら・駆除の決まり" },
+  { href: "/mogura", name: "モグラ", note: "捕獲の許可・庭の通り道の遮断" },
 ];
 
 const insects: { href: string; name: string; note: string }[] = [
@@ -44,6 +45,9 @@ const insects: { href: string; name: string; note: string }[] = [
   { href: "/chatatemushi", name: "チャタテムシ", note: "湿気・カビによる大量発生" },
   { href: "/nomi", name: "ノミ", note: "室内・ペット・庭の発生源" },
   { href: "/katsuobushimushi", name: "カツオブシムシ", note: "衣類・じゅうたん・乾物の食害" },
+  { href: "/yasude", name: "ヤスデ", note: "大量発生・壁を登る侵入の対策" },
+  { href: "/hae", name: "ハエ・コバエ", note: "生ごみ・排水口などの発生源" },
+  { href: "/kumo", name: "クモ", note: "アシダカグモ・セアカゴケグモ" },
 ];
 
 export default function PestIndexPage() {
