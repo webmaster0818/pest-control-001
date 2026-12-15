@@ -1290,7 +1290,7 @@ export default function ChougaiPage() {
         <div className="max-w-5xl mx-auto">
           <h2 className="heading-primary text-center">業者に依頼する前に確認すること</h2>
           <p className="mb-6 text-gray-800">
-            戸袋の巣や街路樹のねぐらなど、ムクドリの対策は<Link href="/mukudori" className="text-amber-700 underline">ムクドリ対策と駆除の決まり</Link>で自治体の案内をもとに整理しています。
+            戸袋の巣や街路樹のねぐらなど、ムクドリの対策は<Link href="/mukudori" className="text-amber-700 underline">ムクドリ対策と駆除の決まり</Link>で自治体の案内をもとに整理しています。屋根や換気口の巣は<Link href="/suzume" className="text-amber-700 underline">スズメ対策と巣の撤去の決まり</Link>、庭の果実や野菜の食害は<Link href="/hiyodori" className="text-amber-700 underline">ヒヨドリ対策</Link>に掲載しています。
           </p>
           <div className="card bg-white shadow-xl">
             <div className="card-body space-y-4 text-gray-800">

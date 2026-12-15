@@ -28,7 +28,10 @@ const animals: { href: string; name: string; note: string }[] = [
   { href: "/ten", name: "テン", note: "屋根裏への侵入・食害" },
   { href: "/chougai", name: "鳥害（ハト・カラス）", note: "糞害・巣作り・騒音" },
   { href: "/mukudori", name: "ムクドリ", note: "戸袋の巣・街路樹のねぐら・駆除の決まり" },
+  { href: "/suzume", name: "スズメ", note: "屋根・換気口の巣・20mm以下の網" },
+  { href: "/hiyodori", name: "ヒヨドリ", note: "庭の果実と葉物の食害・庭木の巣" },
   { href: "/mogura", name: "モグラ", note: "捕獲の許可・庭の通り道の遮断" },
+  { href: "/nutria", name: "ヌートリア", note: "水辺の畑の被害・捕獲の許可・侵入防止柵" },
 ];
 
 const insects: { href: string; name: string; note: string }[] = [
@@ -64,6 +67,8 @@ const insects: { href: string; name: string; note: string }[] = [
   { href: "/yokozunasashigame", name: "ヨコヅナサシガメ", note: "桜の幹の集団越冬・刺される場合" },
   { href: "/mizuabu", name: "アメリカミズアブ", note: "トイレ・生ごみ・堆肥に出る幼虫" },
   { href: "/himemakimushi", name: "ヒメマキムシ", note: "カビを食べる1〜2mmの甲虫" },
+  { href: "/kurobanekinokobae", name: "クロバネキノコバエ", note: "朝に大量発生する1〜2mmの黒い虫" },
+  { href: "/kokunusutomodoki", name: "コクヌストモドキ", note: "小麦粉などの粉類に出る赤褐色の甲虫" },
 ];
 
 export default function PestIndexPage() {
