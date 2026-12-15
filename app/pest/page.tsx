@@ -59,6 +59,11 @@ const insects: { href: string; name: string; note: string }[] = [
   { href: "/yamabiru", name: "ヤマビル", note: "山林・里山での吸血の予防と環境整備" },
   { href: "/takaradani", name: "タカラダニ", note: "ベランダ・外壁に出る赤いダニ" },
   { href: "/arigatabachi", name: "アリガタバチ", note: "シバンムシに寄生するアリに似たハチ" },
+  { href: "/yakedomushi", name: "やけど虫", note: "アオバアリガタハネカクシの見分け方と侵入対策" },
+  { href: "/tobimushi", name: "トビムシ", note: "湿った場所に群れる1〜2mmの跳ねる虫" },
+  { href: "/yokozunasashigame", name: "ヨコヅナサシガメ", note: "桜の幹の集団越冬・刺される場合" },
+  { href: "/mizuabu", name: "アメリカミズアブ", note: "トイレ・生ごみ・堆肥に出る幼虫" },
+  { href: "/himemakimushi", name: "ヒメマキムシ", note: "カビを食べる1〜2mmの甲虫" },
 ];
 
 export default function PestIndexPage() {

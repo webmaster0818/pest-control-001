@@ -1203,6 +1203,7 @@ export default function KamemushiPage() {
       {/* 地域別リンク */}
       <section className="py-16 px-4 bg-base-100">
         <div className="max-w-5xl mx-auto">
+          <p className="text-sm text-gray-700 mb-8 text-center">桜の幹などに集まる黒と赤のカメムシの仲間については、<Link href="/yokozunasashigame" className="text-amber-700 underline">ヨコヅナサシガメの見分け方と対処</Link>のページに掲載しています。</p>
           <h2 className="heading-primary text-center">地域別のカメムシ駆除業者</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {areas.map((area) => (
