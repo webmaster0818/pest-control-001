@@ -1,7 +1,8 @@
 // アフィリエイト計測コード（okina 提供 2026-10-17・okina-links-20261017.txt から機械生成）
 // ★ASP から渡されたHTMLをそのまま保持する。href/src・パラメータ・http/https・1x1計測imgを一切変更しないこと。
 // textLabel は提供HTML内のアンカーテキスト。表示文言を変える場合はコンポーネント側で置換する（タグ・属性は不変）。
-export interface AffCode { asp: string; name: string; bannerHtml?: string; textHtml: string; textLabel: string }
+// agentPageOnly: /agents/{slug} の業者ページだけに出す（比較表・一覧・地域ページなど共通部品には出さない）
+export interface AffCode { asp: string; name: string; bannerHtml?: string; textHtml: string; textLabel: string; agentPageOnly?: boolean }
 export const affiliateCodes: Record<string, AffCode> = {
   "house-guard-24": {
     asp: "rentracks",
@@ -75,5 +76,18 @@ export const affiliateCodes: Record<string, AffCode> = {
     textHtml: "<a href=\"https://t.felmat.net/fmcl?ak=R96405.1.21398502.H1382302\" target=\"_blank\" rel=\"nofollow noopener\">優良シロアリ駆除業者紹介サービス【シロアリ110番】</a><img src=\"https://t.felmat.net/fmimp/R96405.21398502.H1382302\" width=\"1\" height=\"1\" alt=\"\" style=\"border:none;\" />",
     textLabel: "優良シロアリ駆除業者紹介サービス【シロアリ110番】",
   },
+  // 2026-12-15 A8 s00000015892028 承認（ねずみ駆除ラッター・websiteId 017）。/agents/ratter に設置
+  "ratter": {
+    asp: "A8",
+    name: "ラッター",
+    agentPageOnly: true, // 共通部品経由だと143ページに出るため、/agents/ratter だけに置く（12/15）
+    bannerHtml: "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIQI9+FM1K6Q+3EMG+4MQNOH\" rel=\"nofollow\"> <img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www29.a8.net/svt/bgt?aid=261214641944&wid=017&eno=01&mid=s00000015892028006000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=4BIQI9+FM1K6Q+3EMG+4MQNOH\" alt=\"\">",
+    textHtml: "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIQI9+FM1K6Q+3EMG+4MPSTE\" rel=\"nofollow\">【ねずみ駆除ラッター】</a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www19.a8.net/0.gif?a8mat=4BIQI9+FM1K6Q+3EMG+4MPSTE\" alt=\"\">",
+    textLabel: "【ねずみ駆除ラッター】",
+  },
 };
-export const getAff = (slug: string): AffCode | undefined => affiliateCodes[slug];
+export const getAff = (slug: string, onAgentPage = false): AffCode | undefined => {
+  const c = affiliateCodes[slug];
+  if (c?.agentPageOnly && !onAgentPage) return undefined;
+  return c;
+};

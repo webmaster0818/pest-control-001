@@ -104,10 +104,10 @@ export default async function AgentPage({ params }: Props) {
               </div>
             </div>
             <aside className="ph-side">
-              {hasAff(a.slug) ? (
+              {hasAff(a.slug, true) ? (
                 <div className="ph-cta">
-                  <AffBanner slug={a.slug} />
-                  <AffText slug={a.slug} variant="button" label={`${a.name}の公式サイトで無料見積もり`} />
+                  <AffBanner slug={a.slug} onAgentPage />
+                  <AffText slug={a.slug} onAgentPage variant="button" label={`${a.name}の公式サイトで無料見積もり`} />
                   <p className="ph-pr">※本ページはプロモーションを含みます</p>
                 </div>
               ) : (
@@ -195,9 +195,9 @@ export default async function AgentPage({ params }: Props) {
               </table>
             </div>
             <p className="text-sm text-slate-500 mt-3">{a.priceNote ?? "※ 料金は変動する場合があります。正確な金額は無料の現地調査・見積もりでご確認ください。"}</p>
-            {hasAff(a.slug) && (
+            {hasAff(a.slug, true) && (
               <p className="text-sm text-slate-700 mt-3">
-                最新の料金・受付状況は公式サイトでご確認ください：<AffText slug={a.slug} label={`${a.name}の公式サイト`} />
+                最新の料金・受付状況は公式サイトでご確認ください：<AffText slug={a.slug} onAgentPage label={`${a.name}の公式サイト`} />
               </p>
             )}
           </section>
@@ -323,10 +323,10 @@ export default async function AgentPage({ params }: Props) {
             <div className="end-cta">
               <p className="font-bold text-lg mb-2">害獣・害虫の被害でお困りの方へ</p>
               <p className="text-slate-300 text-sm mb-4">地域・被害状況に合った駆除業者を比較し、無料見積もりの依頼にお役立てください。</p>
-              {hasAff(a.slug) ? (
+              {hasAff(a.slug, true) ? (
                 <div className="flex flex-col items-center gap-3">
-                  <AffBanner slug={a.slug} />
-                  <AffText slug={a.slug} variant="button" label={`${a.name}の公式サイトで無料見積もり`} />
+                  <AffBanner slug={a.slug} onAgentPage />
+                  <AffText slug={a.slug} onAgentPage variant="button" label={`${a.name}の公式サイトで無料見積もり`} />
                   <Link href="/" className="text-slate-300 text-sm underline">他の駆除業者とも比較する</Link>
                   <p className="text-xs text-slate-400">※本ページはプロモーションを含みます</p>
                 </div>

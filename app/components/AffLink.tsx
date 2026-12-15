@@ -6,8 +6,8 @@ import { getAff } from "@/app/data/affiliateCodes";
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-export function hasAff(slug: string): boolean {
-  return Boolean(getAff(slug));
+export function hasAff(slug: string, onAgentPage = false): boolean {
+  return Boolean(getAff(slug, onAgentPage));
 }
 
 export function hasAffBanner(slug: string): boolean {
@@ -15,8 +15,8 @@ export function hasAffBanner(slug: string): boolean {
 }
 
 /** 画像バナー（バナーが無いブランドは何も出さない） */
-export function AffBanner({ slug, className = "" }: { slug: string; className?: string }) {
-  const c = getAff(slug);
+export function AffBanner({ slug, className = "", onAgentPage = false }: { slug: string; className?: string; onAgentPage?: boolean }) {
+  const c = getAff(slug, onAgentPage);
   if (!c?.bannerHtml) return null;
   return (
     <div className={`aff-banner ${className}`}>
@@ -32,13 +32,15 @@ export function AffText({
   label,
   variant = "inline",
   className = "",
+  onAgentPage = false,
 }: {
   slug: string;
   label?: string;
   variant?: "button" | "tablebtn" | "small" | "inline";
   className?: string;
+  onAgentPage?: boolean;
 }) {
-  const c = getAff(slug);
+  const c = getAff(slug, onAgentPage);
   if (!c) return null;
   const html = label ? c.textHtml.replace(`>${c.textLabel}</a>`, `>${esc(label)}</a>`) : c.textHtml;
   return <span className={`aff-text aff-${variant} ${className}`} dangerouslySetInnerHTML={{ __html: html }} />;
