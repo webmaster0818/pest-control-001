@@ -164,6 +164,7 @@ export default function DaniPage() {
               </div>
               <p className="text-sm mb-3"><Link href="/agents/mushi-protec" className="text-amber-700 underline">ムシプロテックの口コミ・評判と公式の料金表記はこちら</Link></p>
               <p className="text-sm mb-3"><Link href="/nomi" className="text-amber-700 underline">ノミ駆除の方法（室内・ペット・庭の手順）はこちら</Link></p>
+              <p className="text-sm mb-3"><Link href="/takaradani" className="text-amber-700 underline">タカラダニ（ベランダ・外壁の赤いダニ）の対策はこちら</Link></p>
               <CompanyVisual id="mushi-protec" name="ムシプロテック" size="wide" />
             </div>
 

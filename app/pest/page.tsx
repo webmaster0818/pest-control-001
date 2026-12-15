@@ -54,6 +54,11 @@ const insects: { href: string; name: string; note: string }[] = [
   { href: "/kokuzoumushi", name: "コクゾウムシ", note: "米びつ・穀物の虫" },
   { href: "/yusurika", name: "ユスリカ", note: "蚊柱・洗濯物への付着" },
   { href: "/meiga", name: "ノシメマダラメイガ", note: "米・小麦粉・菓子に出る小さな蛾" },
+  { href: "/nukaka", name: "ヌカカ", note: "網戸を通り抜ける1〜2mmの吸血する虫" },
+  { href: "/maimaiga", name: "マイマイガ", note: "大量発生・壁の卵塊の取り除き方" },
+  { href: "/yamabiru", name: "ヤマビル", note: "山林・里山での吸血の予防と環境整備" },
+  { href: "/takaradani", name: "タカラダニ", note: "ベランダ・外壁に出る赤いダニ" },
+  { href: "/arigatabachi", name: "アリガタバチ", note: "シバンムシに寄生するアリに似たハチ" },
 ];
 
 export default function PestIndexPage() {

@@ -1382,6 +1382,7 @@ export default function KemushiPage() {
       {/* 地域別リンク */}
       <section className="py-16 px-4 bg-base-100">
         <div className="max-w-5xl mx-auto">
+          <p className="text-sm text-gray-700 mb-8 text-center">大量に発生して壁に卵塊を産み付ける毛虫については、<Link href="/maimaiga" className="text-amber-700 underline">マイマイガの駆除方法</Link>のページに掲載しています。</p>
           <h2 className="heading-primary text-center">地域別の毛虫駆除業者</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {areas.map((area) => (
