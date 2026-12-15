@@ -197,6 +197,7 @@ export const guideArticles: GuideArticle[] = [
     ],
     related: [
       { href: "/shiroari", label: "シロアリ駆除の基礎知識と業者比較" },
+      { href: "/kikuimushi", label: "ヒラタキクイムシの駆除と対策（木の粉と小さな穴が出たとき）" },
       { href: "/guide", label: "害虫駆除業者の選び方" },
       { href: "/guide/hachinosu-jibun-de", label: "蜂の巣駆除は自分でできる？" },
     ],

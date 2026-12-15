@@ -1314,6 +1314,7 @@ export default function MukadePage() {
                   <li><a href={KAWASAKI_YASUDE_URL} target="_blank" rel="nofollow noopener" className="underline">川崎市「くらしに身近な虫たち」掲載資料「ヤスデ」（PDF）</a>（2026年10月17日確認）</li>
                   <li><a href={TOKYO_RUIBETSU_URL} target="_blank" rel="nofollow noopener" className="underline">東京都保健医療局「類別一覧」</a>（2026年10月17日確認）</li>
                 </ul>
+                <p className="text-sm text-gray-700 mt-4">家の中に入るクモの対策については、<Link href="/kumo" className="text-amber-700 underline">クモ駆除と家に入れない対策</Link>をご確認ください。</p>
               </div>
             </div>
           </div>

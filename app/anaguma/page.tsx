@@ -1150,6 +1150,7 @@ export default function AnagumaPage() {
                 <li><a href="https://www.kankyo.metro.tokyo.lg.jp/nature/animals_plants/raccoon/habit" target="_blank" rel="nofollow noopener" className="underline">東京都環境局「アライグマ・ハクビシンについて」</a>（2026年10月17日確認）</li>
               </ul>
               <p className="text-xs text-gray-600 mt-2">制度や窓口は自治体によって異なります。ご利用前に、お住まいの都道府県・市区町村の公式サイトにて最新情報をご確認ください。</p>
+              <p className="text-sm text-gray-700 mt-4">モグラの捕獲の決まりと庭でできる防除については、<Link href="/mogura" className="text-amber-700 underline">モグラ駆除の決まりと対策</Link>をご確認ください。</p>
             </div>
           </div>
         </div>

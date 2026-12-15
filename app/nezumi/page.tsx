@@ -1219,6 +1219,7 @@ export default function NezumiPage() {
         </div>
       </section>
       <section className="max-w-4xl mx-auto px-4 pb-12">
+        <p className="text-sm text-gray-700 mt-4">モグラの捕獲の決まりと庭でできる防除については、<Link href="/mogura" className="text-amber-700 underline">モグラ駆除の決まりと対策</Link>をご確認ください。</p>
         <RelatedLinkList title="業者ごとの口コミ・評判（料金・保証を公式表記で確認）" links={[{ href: "/agents/house-guard-24", label: "ハウスガード24の口コミ・評判" }, { href: "/agents/kujo-oh", label: "害獣害虫駆除王の口コミ・評判" }, { href: "/agents/gaiju-safe-guard", label: "害獣セーフガードの口コミ・評判" }, { href: "/agents/machikado-gaiju-kujo", label: "街角害獣駆除相談所の口コミ・評判" }, { href: "/agents/mushi-protec", label: "ムシプロテックの口コミ・評判" }]} />
       </section>
     </div>
