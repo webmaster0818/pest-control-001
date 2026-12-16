@@ -22,23 +22,23 @@ export default function AriPage() {
   const beeTypes = [
     {
       name: "イエヒメアリ",
-      danger: "屋内被害",
-      description: "体長2mm前後の小型のアリです。屋内に巣を作り、食品や水回りに群がります。巣が分散しやすく、市販の薬剤だけでは根絶が難しい種類です。",
-      features: ["体長: 約2mm", "発生場所: 屋内（壁内・水回り）", "特徴: 巣が分散し再発しやすい"],
+      danger: "屋内に営巣",
+      description: "淡褐色で、腹部の後半が黒ずんだ小型のアリです。屋内に生息することが多く、畳の下、内装材の下、柱、板、家具などのすき間に巣を作ります。",
+      features: ["体長: 働きアリ約2mm", "発生場所: 屋内（畳・内装材の下、柱や家具のすき間）", "似た種類: ヒメアリ（約1.5mm・体に光沢があり腹部全体が黒色）"],
       color: "badge-warning",
     },
     {
       name: "クロアリ（クロオオアリ等）",
-      danger: "屋外・侵入",
-      description: "最も身近なアリです。屋外に巣を作り、餌を求めて屋内に列をなして侵入します。床下や基礎の隙間から侵入することが多くあります。",
-      features: ["体長: 5〜12mm", "発生場所: 屋外の土中・床下", "特徴: 行列で屋内へ侵入"],
+      danger: "屋外に営巣",
+      description: "クロオオアリは黒色の大型のアリで、住宅地や公園などの開けた場所の地中に巣を作ります。よく似たクロヤマアリ（働きアリ約5mm）も市街地で普通に見られますが、働きアリは屋内にはあまり侵入しません。",
+      features: ["体長: クロオオアリの働きアリ7〜12mm", "発生場所: 屋外の開けた場所の地中", "羽アリの時期: クロオオアリ5〜6月、クロヤマアリ6〜7月"],
       color: "badge-info",
     },
     {
       name: "ヒアリ（特定外来生物）",
       danger: "要注意・有毒",
-      description: "強い毒を持つ外来のアリです。刺されると痛みや腫れが生じ、人によってはアナフィラキシーを起こすことがあります。発見した場合は触らずに、自治体・専門業者へご連絡ください。",
-      features: ["体長: 2.5〜6mm", "発生場所: 港湾・コンテナ周辺等", "特徴: 刺咬被害・特定外来生物"],
+      description: "要緊急対処特定外来生物に指定されている外来のアリです。刺されると強い痛みが生じ、体質等によっては強いアレルギー反応（アナフィラキシーショック）を起こすおそれがあります。疑わしいアリの集団や巣を見つけた場合は刺激せず、環境省のヒアリ相談ダイヤルか最寄りの市区町村へご連絡ください。",
+      features: ["体長: 働きアリ2.5〜6mm程度", "確認場所: 国際貨物が到着する港・空港、コンテナや貨物の中、荷物が運び込まれた倉庫など", "注意: 死骸であっても素手で触らない"],
       color: "badge-error",
     },
   ];
@@ -47,17 +47,17 @@ export default function AriPage() {
     {
       step: "1",
       title: "刺された部位を冷やす",
-      description: "ヒアリ等に刺された場合は、患部を流水で洗って清潔にし、冷やして安静にしてください。患部はかきむしらないでください。",
+      description: "刺された部位を、冷たいタオルや保冷剤などで冷やしながら安静にしてください。",
     },
     {
       step: "2",
       title: "20〜30分は安静にして様子を見る",
-      description: "急激な体調の変化（じんましん・息苦しさ等）が起きないか観察してください。軽い痛み・かゆみのみであれば、経過を観察してください。",
+      description: "体調に変化がなくても、20〜30分程度は安静にして様子を見てください。その間は、なるべく一人にならないようにします。じんましんや体調不良などの異常を感じた場合は、すぐに医療機関を受診してください。",
     },
     {
       step: "3",
-      title: "全身症状が出たらすぐ受診",
-      description: "息苦しさ・めまい・全身のじんましんなど、アナフィラキシーが疑われる症状が出た場合は、ためらわず救急車（119番）を呼んでください。",
+      title: "息苦しさなどの症状が出たら救急車を呼ぶ",
+      description: "息苦しさ、声がれ、激しい動悸、めまい、腹痛などが現れた場合は、救急車（119番）を呼び、アリに刺されたこととアナフィラキシーショックの可能性があることを伝えてください。刺したアリの死骸を持参すると診断に役立ちます。",
     },
   ];
 
@@ -65,27 +65,23 @@ export default function AriPage() {
   const seasonCalendar = [
     {
       season: "春（3〜5月）",
-      activity: "活動開始・巣作り",
-      advice: "越冬したアリが活動を再開する時期です。侵入経路の封鎖やベイト剤の設置を始めるのに適しています。",
-      risk: "中",
+      activity: "クロオオアリの羽アリが出る時期（5〜6月）",
+      advice: "クロオオアリの羽アリは5月から6月に出現します。羽アリはシロアリの羽アリと間違えやすいため、屋内で見かけた場合は種類を確認してください。",
     },
     {
       season: "夏（6〜8月）",
-      activity: "活動ピーク",
-      advice: "餌を求めて屋内への侵入が最も増える時期です。被害が大きい場合は、専門業者へご相談ください。",
-      risk: "高",
+      activity: "羽アリが灯りに集まる時期",
+      advice: "6月下旬〜9月頃の蒸し暑い夕方に羽アリが飛び、家の灯りなどに集まって屋内に入ることがあります。クロヤマアリは6〜7月、トビイロケアリは7〜8月に羽アリが出現します。",
     },
     {
       season: "秋（9〜11月）",
-      activity: "越冬準備",
-      advice: "巣ごと弱らせるベイト剤が効きやすい時期です。翌年の発生の抑制にも有効です。",
-      risk: "中",
+      activity: "キイロシリアゲアリなどの羽アリが出る時期",
+      advice: "羽アリの出現は、キイロシリアゲアリが9〜10月、サクラアリが9〜11月です。キイロシリアゲアリの女王は9月頃に目につきやすく、ヒアリと間違えられることが多いアリです。",
     },
     {
       season: "冬（12〜2月）",
-      activity: "活動低下",
-      advice: "屋外のアリは活動が鈍くなります。屋内に巣があるイエヒメアリ等は、冬でも活動することがあります。",
-      risk: "低",
+      activity: "侵入口と食品の点検",
+      advice: "発生の予防策は、エサとなる食品クズを残さず清掃することと、侵入口となる外壁や木材の腐食部分を補修することです。",
     },
   ];
 
@@ -1135,6 +1131,9 @@ export default function AriPage() {
               </div>
             ))}
           </div>
+          <p className="text-xs text-gray-600 mt-6">
+            出典：<a href="https://www.city.nagoya.jp/kenkofukushi/eisei/1015269/1034848/1015298/1034489/1034408/1015304.html" target="_blank" rel="nofollow noopener" className="underline">名古屋市「アリ類」</a>／<a href="https://www.env.go.jp/nature/intro/2outline/attention/02_general/index.html" target="_blank" rel="nofollow noopener" className="underline">環境省「ヒアリの基礎情報」</a>／<a href="https://www.env.go.jp/nature/intro/2outline/attention/05_contact/index.html" target="_blank" rel="nofollow noopener" className="underline">環境省「ヒアリかな？と思ったら」</a>（2026年12月16日確認）
+          </p>
         </div>
       </section>
 
@@ -1161,9 +1160,12 @@ export default function AriPage() {
             </svg>
             <div>
               <h3 className="font-bold">アナフィラキシーショックの症状</h3>
-              <p className="text-sm">呼吸困難、めまい、全身の発疹、吐き気などの症状が出たら、すぐに救急車（119番）を呼んでください。</p>
+              <p className="text-sm">刺されて20〜30分以内に、息苦しさ、声がれ、激しい動悸やめまい、腹痛などが起こることがあります。進行すると血圧が急に低下して意識を失うこともあるため、すぐに救急車（119番）を呼んでください。ハチ毒アレルギーのある方は特に注意が必要です。</p>
             </div>
           </div>
+          <p className="text-xs text-gray-600 mt-6">
+            出典：<a href="https://www.env.go.jp/nature/intro/2outline/attention/02_general/index.html" target="_blank" rel="nofollow noopener" className="underline">環境省「ヒアリの基礎情報」</a>（2026年12月16日確認）
+          </p>
         </div>
       </section>
 
@@ -1177,16 +1179,16 @@ export default function AriPage() {
                 <h3 className="card-title text-2xl">やってはいけないこと</h3>
                 <ul className="space-y-3 mt-4">
                   <li className="flex items-start gap-2">
-                    <span>見えているアリだけを潰す（巣が残り再発する）</span>
+                    <span>見えているアリだけを駆除する（巣の中に大多数のアリが残る）</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span>殺虫スプレーを撒きすぎて巣を分散させる</span>
+                    <span>ヒアリの疑いがある集団や巣をつつく、踏む、殺虫剤や熱湯をかける</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span>砂糖・食品を出したままにする（誘引の原因）</span>
+                    <span>食品クズを屋内に残す（アリのエサになる）</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span>ヒアリの疑いがある個体を素手で触る</span>
+                    <span>ヒアリの疑いがあるアリを素手で触る（死骸も含む）</span>
                   </li>
                 </ul>
               </div>
@@ -1196,21 +1198,24 @@ export default function AriPage() {
                 <h3 className="card-title text-2xl">すべきこと</h3>
                 <ul className="space-y-3 mt-4">
                   <li className="flex items-start gap-2">
-                    <span>まずアリの種類と侵入経路を確認する</span>
+                    <span>アリの種類を確認する（ヒアリの疑いがあるときは、種類が判明するまで毒エサを置かない）</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span>巣ごと駆除できるベイト剤（毒餌）を活用する</span>
+                    <span>遅効性のベイト剤（毒エサ）を使う（働きアリが巣に持ち帰るため、巣の中のアリにも効果がある）</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span>侵入口の隙間を封鎖し、餌・水場を断つ</span>
+                    <span>食品クズを清掃し、侵入口となる外壁や木材の腐食部分を補修する</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span>被害が続く・特定が難しい場合は専門業者へ相談</span>
+                    <span>被害が続く場合は専門業者へ、ヒアリの疑いがある場合は環境省のヒアリ相談ダイヤルか市区町村へ相談する</span>
                   </li>
                 </ul>
               </div>
             </div>
           </div>
+          <p className="text-xs text-gray-600 mt-6">
+            出典：<a href="https://www.city.kawasaki.jp/350/cmsfiles/contents/0000006/6005/ari.pdf" target="_blank" rel="nofollow noopener" className="underline">川崎市「くらしに身近な虫たち アリ」（PDF）</a>／<a href="https://www.env.go.jp/nature/intro/2outline/attention/05_contact/index.html" target="_blank" rel="nofollow noopener" className="underline">環境省「ヒアリかな？と思ったら」</a>（2026年12月16日確認）
+          </p>
         </div>
       </section>
 
@@ -1250,13 +1255,6 @@ export default function AriPage() {
                 <div className="card-body">
                   <div className="flex justify-between items-center mb-4">
                     <h3 className="card-title text-xl">{season.season}</h3>
-                    <div className={`badge ${
-                      season.risk === "高" ? "badge-error" :
-                      season.risk === "中" ? "badge-warning" :
-                      "badge-success"
-                    } badge-lg`}>
-                      危険度: {season.risk}
-                    </div>
                   </div>
                   <p className="font-bold text-primary mb-2">{season.activity}</p>
                   <p className="text-gray-700">{season.advice}</p>
@@ -1264,6 +1262,9 @@ export default function AriPage() {
               </div>
             ))}
           </div>
+          <p className="text-xs text-gray-600 mt-6">
+            出典：<a href="https://www.city.nagoya.jp/kenkofukushi/eisei/1015269/1034848/1015298/1034489/1034408/1015304.html" target="_blank" rel="nofollow noopener" className="underline">名古屋市「アリ類」</a>／<a href="https://www.city.kawasaki.jp/350/cmsfiles/contents/0000006/6005/ari.pdf" target="_blank" rel="nofollow noopener" className="underline">川崎市「くらしに身近な虫たち アリ」（PDF）</a>／<a href="https://www.env.go.jp/nature/intro/2outline/attention/02_general/index.html" target="_blank" rel="nofollow noopener" className="underline">環境省「ヒアリの基礎情報」</a>（2026年12月16日確認）
+          </p>
         </div>
       </section>
 
@@ -1300,7 +1301,7 @@ export default function AriPage() {
               >
                 <div className="card-body items-center text-center">
                   <h3 className="card-title text-xl">{area.name}でアリ駆除</h3>
-                  <p className="text-gray-700 text-sm">即日対応可能な業者情報</p>
+                  <p className="text-gray-700 text-sm">対応業者の情報</p>
                   <div className="card-actions mt-4">
                     <button className="btn btn-primary btn-sm">詳しく見る →</button>
                   </div>
