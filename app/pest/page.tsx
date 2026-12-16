@@ -30,8 +30,10 @@ const animals: { href: string; name: string; note: string }[] = [
   { href: "/mukudori", name: "ムクドリ", note: "戸袋の巣・街路樹のねぐら・駆除の決まり" },
   { href: "/suzume", name: "スズメ", note: "屋根・換気口の巣・20mm以下の網" },
   { href: "/hiyodori", name: "ヒヨドリ", note: "庭の果実と葉物の食害・庭木の巣" },
+  { href: "/tsubame", name: "ツバメ", note: "巣を撤去できる時期・許可・糞の受け方" },
   { href: "/mogura", name: "モグラ", note: "捕獲の許可・庭の通り道の遮断" },
   { href: "/nutria", name: "ヌートリア", note: "水辺の畑の被害・捕獲の許可・侵入防止柵" },
+  { href: "/taiwanrisu", name: "タイワンリス", note: "捕獲の届出・庭木と戸袋の被害" },
 ];
 
 const insects: { href: string; name: string; note: string }[] = [
@@ -69,6 +71,9 @@ const insects: { href: string; name: string; note: string }[] = [
   { href: "/himemakimushi", name: "ヒメマキムシ", note: "カビを食べる1〜2mmの甲虫" },
   { href: "/kurobanekinokobae", name: "クロバネキノコバエ", note: "朝に大量発生する1〜2mmの黒い虫" },
   { href: "/kokunusutomodoki", name: "コクヌストモドキ", note: "小麦粉などの粉類に出る赤褐色の甲虫" },
+  { href: "/argentineari", name: "アルゼンチンアリ", note: "行列で家に入る特定外来生物・ベイト剤" },
+  { href: "/torisashidani", name: "トリサシダニ", note: "鳥の巣から室内に入る吸血性のダニ" },
+  { href: "/mamezoumushi", name: "マメゾウムシ", note: "小豆・いんげんなど乾燥豆の丸い穴" },
 ];
 
 export default function PestIndexPage() {

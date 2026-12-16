@@ -1111,6 +1111,9 @@ export default function AriPage() {
       <section className="py-16 px-4">
         <div className="max-w-5xl mx-auto">
           <h2 className="heading-primary text-center">アリの種類と危険性</h2>
+          <p className="mb-6 text-gray-800">
+            2.5mmほどの茶色いアリが太い行列を作って家に入ってくる場合は、特定外来生物のアルゼンチンアリの可能性があります。見分け方とベイト剤の置き方は<Link href="/argentineari" className="text-amber-700 underline">アルゼンチンアリの駆除と見分け方</Link>に掲載しています。
+          </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {beeTypes.map((bee) => (
               <div key={bee.name} className="card bg-white shadow-xl">

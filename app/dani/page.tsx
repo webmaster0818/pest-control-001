@@ -492,6 +492,7 @@ export default function DaniPage() {
 <li className="flex items-start gap-2"><span className="mark mark-ok" aria-hidden="true"></span><span>風通しをよくして湿度を下げる（ヒョウヒダニ類の対策として湿度60％以下が挙げられています）</span></li>
 <li className="flex items-start gap-2"><span className="mark mark-ok" aria-hidden="true"></span><span>開封した粉製品は冷蔵庫で保管する（コナダニの対策）</span></li>
 <li className="flex items-start gap-2"><span className="mark mark-ok" aria-hidden="true"></span><span>イエダニが疑われる場合はネズミ対策を行う</span></li>
+<li className="flex items-start gap-2"><span className="mark mark-ok" aria-hidden="true"></span><span>換気口や戸袋に鳥の巣がある場合は、<Link href="/torisashidani" className="underline">トリサシダニの対策</Link>を確かめる</span></li>
 </ul>
 </div></div>
 </div><p className="text-sm text-gray-600 mt-6">出典：<a href="https://www.pref.osaka.lg.jp/o100090/kankyoeisei/kininarumusi/iyanamusi_syosassi.html" target="_blank" rel="nofollow noopener" className="underline">大阪府「身のまわり ちょっと気になる いやな虫（小冊子）」</a>（2026年10月17日確認）、<a href="https://www.city.saitama.lg.jp/002/002/011/002/p084017.html" target="_blank" rel="nofollow noopener" className="underline">さいたま市「住まいの衛生害虫について」</a>（2026年10月17日確認）、<a href="https://www.city.saitama.lg.jp/sciencenavi/kenkou/003/p041407.html" target="_blank" rel="nofollow noopener" className="underline">さいたま市健康科学研究センター「どの家庭にも生息している『ヒョウヒダニ類』」</a>（2026年10月17日確認）</p>
