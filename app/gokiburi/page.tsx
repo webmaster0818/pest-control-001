@@ -238,7 +238,7 @@ export default function GokiburiPage() {
                   <td className="text-center text-primary font-bold border border-gray-300">5,000円〜</td>
                   <td className="text-center text-primary font-bold border border-gray-300">8,800円〜</td>
                   <td className="text-center text-primary font-bold border border-gray-300">12,000円〜</td>
-                  <td className="text-center text-primary font-bold border border-gray-300">14,300円〜</td>
+                  <td className="text-center text-primary font-bold border border-gray-300">16,500円〜</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">特徴</th>
@@ -731,7 +731,7 @@ export default function GokiburiPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td className="bg-white text-black border border-gray-300">14,300円〜</td>
+                      <td className="bg-white text-black border border-gray-300">16,500円〜</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
