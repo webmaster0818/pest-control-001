@@ -74,6 +74,11 @@ const insects: { href: string; name: string; note: string }[] = [
   { href: "/argentineari", name: "アルゼンチンアリ", note: "行列で家に入る特定外来生物・ベイト剤" },
   { href: "/torisashidani", name: "トリサシダニ", note: "鳥の巣から室内に入る吸血性のダニ" },
   { href: "/mamezoumushi", name: "マメゾウムシ", note: "小豆・いんげんなど乾燥豆の丸い穴" },
+  { href: "/koiga", name: "イガ・コイガ", note: "衣類に穴をあける幼虫と小さな蛾" },
+  { href: "/kebae", name: "ケバエ", note: "春の黒い虫と落ち葉に群れる幼虫" },
+  { href: "/nokogirihiratamushi", name: "ノコギリヒラタムシ", note: "粉・菓子・穀類に出る3mmの平たい虫" },
+  { href: "/hyouhonmushi", name: "ヒョウホンムシ", note: "クモに間違われる丸い赤褐色の甲虫" },
+  { href: "/bakuga", name: "バクガ", note: "籾・玄米・麦の粒の中で育つ蛾" },
 ];
 
 export default function PestIndexPage() {
