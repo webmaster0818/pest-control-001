@@ -23,35 +23,29 @@ export default function KoumoriPage() {
   const damages = [
     {
       type: "糞害",
-      icon: "",
-      description: "天井裏や壁の中に大量の糞が蓄積し、悪臭や衛生上の問題を引き起こします。",
-      severity: "高",
+      description: "天井裏に糞や尿がたまり、臭いや汚損の原因となることがあります（京都市）。",
       examples: [
-        "天井にシミができる",
-        "悪臭が室内に侵入",
-        "ダニやノミの発生源",
+        "出入口に使う隙間から糞が落ち、敷地や建物が汚れる",
+        "糞は5〜10mm前後で、クマネズミの糞と見た目が似ている",
+        "水に溶くと、糞のほとんどが虫の断片であることから見分けられる",
       ],
     },
     {
       type: "騒音",
-      icon: "",
-      description: "夜間の鳴き声や羽音で、睡眠が妨げられることがあります。",
-      severity: "中",
+      description: "前橋市は、生活被害として飛ぶときの羽音と、天井裏などでの鳴き声を挙げています。",
       examples: [
-        "夜間の鳴き声（キーキー音）",
-        "天井裏を移動する音",
-        "集団で生息する場合は特に騒音が大きい",
+        "飛び回るときの羽音",
+        "天井裏などでのキー・キーという鳴き声",
+        "京都市の資料では、多いときに100頭前後の群れを作るとされている",
       ],
     },
     {
-      type: "ダニ・病原菌",
-      icon: "",
-      description: "コウモリに寄生するダニが、人に被害を与えることがあります。",
-      severity: "高",
+      type: "感染症",
+      description: "前橋市は、海外でコウモリのフンに含まれるカビ菌を吸い込んで感染したケースが報告されているとしています。",
       examples: [
-        "マダニによる咬傷",
-        "狂犬病ウイルスのリスク（まれ）",
-        "ヒストプラズマ症（糞から感染）",
+        "狂犬病：1957年を最後に、人・動物とも国内で感染した例はない（厚生労働省）",
+        "リッサウイルス感染症：国内のコウモリからの分離報告、国内の患者の報告はいずれもない（国立健康危機管理研究機構）",
+        "海外では、発症したコウモリなどに咬まれて狂犬病に感染することがある（厚生労働省）",
       ],
     },
   ];
@@ -59,18 +53,15 @@ export default function KoumoriPage() {
   const lawPoints = [
     {
       title: "鳥獣保護管理法で保護されている",
-      description: "コウモリは野生鳥獣として法律で保護されています。無許可での捕獲・殺傷は違法行為となり、罰則があります。",
-      icon: "",
+      description: "鳥獣保護管理法の「鳥獣」は、鳥類または哺乳類に属する野生動物を指し（第2条）、コウモリも含まれます。許可を受けずに捕獲・殺傷することは第8条で禁止されており、罰則があります。",
     },
     {
       title: "「駆除」ではなく「追い出し」",
-      description: "コウモリを殺傷することは法律で禁止されています。正しい対処法は、忌避剤などで追い出し、侵入口を封鎖することです。",
-      icon: "",
+      description: "許可なく捕獲・殺傷できないため、住宅での対処は、忌避剤などで追い出したうえで出入口の隙間をふさぐ方法が中心になります。前橋市・香川県・京都市も、忌避剤の使用と隙間の封鎖を案内しています。",
     },
     {
-      title: "繁殖期（5月〜8月）は作業不可",
-      description: "子育て期間中は追い出し作業ができません。この時期に封鎖すると、子コウモリが餓死し違法となります。",
-      icon: "",
+      title: "繁殖期は作業を避ける",
+      description: "京都市の資料は、7月初旬〜8月中旬の繁殖期に入ると追い払うのが難しくなるため、できる限りこの時期を避けて作業を行うよう案内しています。前橋市の資料でも、出産期は7月頃とされています。",
     },
   ];
 
@@ -78,22 +69,22 @@ export default function KoumoriPage() {
     {
       step: "1",
       title: "侵入口の特定",
-      description: "コウモリの出入り口を特定します。1〜2cmの隙間からも侵入するため、専門的な調査が必要です。",
+      description: "コウモリの出入口を特定します。前橋市は侵入口として、窓やドアの隙間、換気口や通気口、エアコンと室外機をつなぐ配管用の隙間、屋根と壁の隙間を挙げています。",
     },
     {
       step: "2",
       title: "忌避剤による追い出し",
-      description: "コウモリが嫌がる成分の忌避剤を使用して、自然に出て行くように誘導します。",
+      description: "換気口や通気口では、屋内側から忌避スプレーを使います。天井裏や屋根裏では、燻煙剤や忌避スプレーで侵入口から追い出します。燻煙剤を使う場合は、火災報知器の反応に注意が必要です（前橋市）。",
     },
     {
       step: "3",
       title: "侵入口の封鎖",
-      description: "コウモリが完全に出て行ったことを確認後、侵入口を金網やパテで完全に封鎖します。",
+      description: "夜にコウモリが外へ出ていった頃を見計らい、出入口の隙間をふさぎます（京都市）。隙間はパテやシーリング材で埋め、開口部は金網や目の細かい防鳥ネットで覆います（前橋市）。",
     },
     {
       step: "4",
       title: "清掃・消毒",
-      description: "糞や尿の除去、天井裏の清掃と消毒を行います。ダニの駆除もあわせて実施します。",
+      description: "天井裏にたまった糞や尿は、臭いや汚損の原因となることがあります（京都市）。業者に依頼する場合は、清掃・消毒が作業に含まれるかを見積書で確認してください。",
     },
   ];
 
@@ -107,10 +98,10 @@ export default function KoumoriPage() {
 
   const checklist = [
     "鳥獣保護管理法についての正しい知識があるか",
-    "繁殖期の作業制限を理解しているか",
+    "繁殖期（7月初旬〜8月中旬）を避けた作業日程を提案しているか",
     "清掃・消毒作業が含まれているか",
-    "侵入口の完全封鎖技術があるか（1cm単位の隙間も対応）",
-    "保証期間は1年以上あるか",
+    "侵入口をふさぐ箇所と方法が見積書に書かれているか",
+    "保証の期間と対象範囲が書面で示されているか",
   ];
 
   const areas = [
@@ -975,11 +966,11 @@ export default function KoumoriPage() {
             <div className="card-body">
               <h3 className="card-title text-2xl">アブラコウモリ（イエコウモリ）</h3>
               <p className="text-gray-700">
-                日本の住宅に侵入する唯一のコウモリで、体長は4〜6cm、体重は5〜11gです。
-                1〜2cmの隙間があれば侵入できます。夜行性で、昼間は天井裏や壁の中で休んでいます。
+                人家の天井裏などをすみかとするコウモリで、頭胴長は4〜6cm、体重は5〜10gです。
+                夜行性で、日が暮れると隠れ家を出て、カやユスリカなどの昆虫を食べます。昼間は壁の中、瓦の下、天井裏、戸袋の中などで過ごします。
               </p>
               <div className="flex gap-2 mt-4 flex-wrap">
-                <div className="badge badge-lg">体長: 4〜6cm</div>
+                <div className="badge badge-lg">頭胴長: 4〜6cm</div>
                 <div className="badge badge-lg">夜行性</div>
                 <div className="badge badge-lg">天井裏・壁の中に生息</div>
               </div>
@@ -991,11 +982,6 @@ export default function KoumoriPage() {
               <div key={idx} className="card bg-white shadow-xl">
                 <div className="card-body">
                   <h3 className="card-title text-xl text-center justify-center">{damage.type}</h3>
-                  <div className={`badge ${
-                    damage.severity === "高" ? "badge-error" : "badge-warning"
-                  } badge-lg mx-auto`}>
-                    深刻度: {damage.severity}
-                  </div>
                   <p className="text-gray-700 mt-4 text-sm">{damage.description}</p>
                   <div className="divider"></div>
                   <ul className="space-y-2">
@@ -1010,6 +996,13 @@ export default function KoumoriPage() {
               </div>
             ))}
           </div>
+          <p className="text-xs text-gray-700 mt-6">
+            出典：<a href="https://www.city.kyoto.lg.jp/hokenfukushi/cmsfiles/contents/0000064/64979/HP059.pdf" target="_blank" rel="nofollow noopener" className="underline">京都市「No.59」（アブラコウモリの糞と防除・PDF）</a>、
+            <a href="https://www.city.maebashi.gunma.jp/soshiki/noseibu/nosei/oshirase/32402.html" target="_blank" rel="nofollow noopener" className="underline">前橋市「コウモリについて 市街地にも姿を現します」</a>、
+            <a href="http://www.qsr.mlit.go.jp/chikugo/siryo/02-kawa/01_chikugo/honyurui/aburakoumori.html" target="_blank" rel="nofollow noopener" className="underline">国土交通省 九州地方整備局 筑後川河川事務所「河川・水辺の生物図鑑 アブラコウモリ」</a>、
+            <a href="https://www.mhlw.go.jp/bunya/kenkou/kekkaku-kansenshou18/pdf/handbook_2026.pdf" target="_blank" rel="nofollow noopener" className="underline">厚生労働省「動物由来感染症ハンドブック2026」（PDF）</a>、
+            <a href="https://id-info.jihs.go.jp/infectious-diseases/lyssavirus-infection/index.html" target="_blank" rel="nofollow noopener" className="underline">国立健康危機管理研究機構 感染症情報提供サイト「リッサウイルス感染症」</a>（いずれも2026年12月17日確認）
+          </p>
         </div>
       </section>
 
@@ -1029,6 +1022,11 @@ export default function KoumoriPage() {
               </div>
             ))}
           </div>
+          <p className="text-xs text-gray-700 mt-6">
+            出典：<a href="https://www.city.kyoto.lg.jp/hokenfukushi/cmsfiles/contents/0000064/64979/HP059.pdf" target="_blank" rel="nofollow noopener" className="underline">京都市「No.59」（アブラコウモリの糞と防除・PDF）</a>、
+            <a href="https://www.city.maebashi.gunma.jp/soshiki/noseibu/nosei/oshirase/32402.html" target="_blank" rel="nofollow noopener" className="underline">前橋市「コウモリについて 市街地にも姿を現します」</a>、
+            <a href="https://www.pref.kagawa.lg.jp/midorihozen/seibutu/topics/snake.html" target="_blank" rel="nofollow noopener" className="underline">香川県「ヘビやコウモリを見つけたときの対応」</a>（いずれも2026年12月17日確認）
+          </p>
           <div className="alert alert-error mt-8 shadow-lg">
             <svg xmlns="http://www.w3.org/2000/svg" className="stroke-current shrink-0 h-6 w-6" fill="none" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z" />
@@ -1036,11 +1034,11 @@ export default function KoumoriPage() {
             <div>
               <h3 className="font-bold">違法行為の罰則</h3>
               <p className="text-sm">
-                鳥獣保護管理法違反の場合、<strong>1年以下の拘禁刑または100万円以下の罰金</strong>が科せられます。
-                必ず法律を遵守した方法で対処してください。
+                許可を受けずにコウモリを捕獲・殺傷した場合、鳥獣保護管理法第83条により<strong>1年以下の拘禁刑または100万円以下の罰金</strong>の対象となります。
+                許可を行うのは、環境大臣の許可が必要な場合を除き都道府県知事です（第9条）。申請の窓口は、お住まいの自治体へ確認してください。
               </p>
               <p className="text-xs mt-1">
-                出典：<a href="https://laws.e-gov.go.jp/law/414AC0000000088" target="_blank" rel="nofollow noopener" className="underline">e-Gov法令検索「鳥獣の保護及び管理並びに狩猟の適正化に関する法律」</a>（2026年10月17日確認）。2025年6月1日施行の改正刑法により、懲役は拘禁刑に一本化されています。
+                出典：<a href="https://laws.e-gov.go.jp/law/414AC0000000088" target="_blank" rel="nofollow noopener" className="underline">e-Gov法令検索「鳥獣の保護及び管理並びに狩猟の適正化に関する法律」</a>（2026年12月17日確認）。2025年6月1日施行の改正刑法により、懲役は拘禁刑に一本化されています。
               </p>
             </div>
           </div>
@@ -1062,15 +1060,21 @@ export default function KoumoriPage() {
               </div>
             ))}
           </div>
+          <p className="text-xs text-gray-700 mt-6">
+            出典：<a href="https://www.city.maebashi.gunma.jp/soshiki/noseibu/nosei/oshirase/32402.html" target="_blank" rel="nofollow noopener" className="underline">前橋市「コウモリについて 市街地にも姿を現します」</a>、
+            <a href="https://www.city.kyoto.lg.jp/hokenfukushi/cmsfiles/contents/0000064/64979/HP059.pdf" target="_blank" rel="nofollow noopener" className="underline">京都市「No.59」（アブラコウモリの糞と防除・PDF）</a>、
+            <a href="https://www.city.yokohama.lg.jp/faq/kukyoku/kankyo/kankyo-jigyo/20260623154031644.html" target="_blank" rel="nofollow noopener" className="underline">横浜市「家にコウモリが住み着いている。」</a>、
+            <a href="https://www.pref.kagawa.lg.jp/midorihozen/seibutu/topics/snake.html" target="_blank" rel="nofollow noopener" className="underline">香川県「ヘビやコウモリを見つけたときの対応」</a>（いずれも2026年12月17日確認）
+          </p>
           <div className="alert alert-info mt-8 shadow-lg">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" className="stroke-current shrink-0 w-6 h-6">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
             </svg>
             <div>
-              <h3 className="font-bold">専門業者への依頼を推奨</h3>
+              <h3 className="font-bold">ご自身での対処が難しい場合</h3>
               <p className="text-sm">
-                コウモリの追い出しは、法律知識・専門技術・安全装備が必要です。
-                自力での作業は法律違反や健康リスクがあるため、専門業者への依頼を強くおすすめします。
+                横浜市と香川県は、コウモリの捕獲や駆除を行っておらず、住民自身での対処を案内しています。
+                横浜市は、ご自身での対処が難しい場合の相談先として専門業者を挙げています。費用は自己負担となります。
               </p>
             </div>
           </div>
@@ -1127,10 +1131,10 @@ export default function KoumoriPage() {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
                 </svg>
                 <div>
-                  <h4 className="font-bold text-sm">繁殖期（5月〜8月）は追い出し作業を行えません</h4>
+                  <h4 className="font-bold text-sm">繁殖期（7月初旬〜8月中旬）は追い出し作業を避けてください</h4>
                   <p className="text-xs">
-                    5月〜8月は子育て期間のため、追い出し作業ができません。
-                    この時期に封鎖すると子コウモリが餓死し、法律違反となります。9月〜4月の作業を推奨します。
+                    京都市の資料は、繁殖期に入ると追い払うのが難しくなるため、できる限りこの時期を避けるよう案内しています。
+                    前橋市の資料では、出産期は7月頃、冬眠の時期は11月頃〜4月頃とされています。作業の日程は、見積もりの際に業者へ確認してください。
                   </p>
                 </div>
               </div>
