@@ -79,6 +79,8 @@ const insects: { href: string; name: string; note: string }[] = [
   { href: "/nokogirihiratamushi", name: "ノコギリヒラタムシ", note: "粉・菓子・穀類に出る3mmの平たい虫" },
   { href: "/hyouhonmushi", name: "ヒョウホンムシ", note: "クモに間違われる丸い赤褐色の甲虫" },
   { href: "/bakuga", name: "バクガ", note: "籾・玄米・麦の粒の中で育つ蛾" },
+  { href: "/gaganbo", name: "ガガンボ", note: "蚊に似た大きな虫・血は吸わない" },
+  { href: "/zatoumushi", name: "ザトウムシ", note: "クモに似た脚の長い生きもの・毒はない" },
 ];
 
 export default function PestIndexPage() {
