@@ -81,6 +81,7 @@ const insects: { href: string; name: string; note: string }[] = [
   { href: "/bakuga", name: "バクガ", note: "籾・玄米・麦の粒の中で育つ蛾" },
   { href: "/gaganbo", name: "ガガンボ", note: "蚊に似た大きな虫・血は吸わない" },
   { href: "/zatoumushi", name: "ザトウムシ", note: "クモに似た脚の長い生きもの・毒はない" },
+  { href: "/kougaibiru", name: "コウガイビル", note: "頭が扇形の細長い生きもの・血は吸わない" },
 ];
 
 export default function PestIndexPage() {
