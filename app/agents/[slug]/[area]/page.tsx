@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import Breadcrumb from "@/app/components/Breadcrumb";
+import AreaLocalFacts from "@/app/components/AreaLocalFacts";
 import RelatedLinkList from "@/app/components/RelatedLinkList";
 import { pestAreas } from "@/app/data/pestAreas";
 import { brandAreas, getBrandArea } from "@/app/data/brandAreas";
@@ -295,6 +296,9 @@ export default async function BrandAreaPage({ params }: Props) {
               </p>
             )}
           </section>
+
+          {/* その都県だけの公的な事実（areaFacts.json にあるページだけ） */}
+          <AreaLocalFacts id={`agents/${b.brandSlug}/${b.areaSlug}`} />
 
           {/* 対応する害獣・作業内容 */}
           <section id="services" className="scroll-mt-20 mb-12">

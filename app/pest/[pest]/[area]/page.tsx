@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import Breadcrumb from "@/app/components/Breadcrumb";
+import AreaLocalFacts from "@/app/components/AreaLocalFacts";
 import RelatedLinkList from "@/app/components/RelatedLinkList";
 import { pestAreas, getPestArea } from "@/app/data/pestAreas";
 import { agents, type AgentReview } from "@/app/agents/agentsData";
@@ -286,6 +287,9 @@ export default async function PestAreaPage({ params }: Props) {
               </div>
             </section>
           )}
+
+          {/* その自治体だけの公的な事実（areaFacts.json にあるページだけ） */}
+          <AreaLocalFacts id={`pest/${p.pestSlug}/${p.areaSlug}`} />
 
           {/* 自治体の対応（municipalSupport があるときだけ出す） */}
           {hasMunicipal && (
