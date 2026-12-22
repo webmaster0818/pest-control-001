@@ -546,6 +546,7 @@ export default function CockroachKanagawaPage() {
                 <h3 className="text-2xl font-bold text-black">ハウスプロテクト（神奈川）</h3>
               </div>
               <CompanyVisual id="/images/companies/house-protect.png" name="ハウスプロテクト" size="wide" />
+              <p className="text-sm mt-3"><Link href="/agents/house-protect" className="text-amber-700 underline">ハウスプロテクトの口コミ・評判と料金の確認結果はこちら</Link></p>
             </div>
 
             <div className="mb-6">
@@ -621,6 +622,7 @@ export default function CockroachKanagawaPage() {
                 <h3 className="text-2xl font-bold text-black">害虫駆除110番（神奈川）</h3>
               </div>
               <CompanyVisual id="/images/companies/gaichu110.png" name="害虫駆除110番" size="wide" />
+              <p className="text-sm mt-3"><Link href="/agents/gaichu-kujo-110ban" className="text-amber-700 underline">害虫駆除110番の口コミ・評判と公式の料金表記はこちら</Link></p>
             </div>
 
             <div className="mb-6">
@@ -701,6 +703,7 @@ export default function CockroachKanagawaPage() {
                 <h3 className="text-2xl font-bold text-black">害獣プロテック（神奈川）</h3>
               </div>
               <CompanyVisual id="/images/companies/protec.png" name="害獣プロテック" size="wide" />
+              <p className="text-sm mt-3"><Link href="/agents/protec" className="text-amber-700 underline">害獣プロテックの口コミ・評判と料金の確認結果はこちら</Link></p>
             </div>
 
             <div className="mb-6">
