@@ -220,8 +220,6 @@ export default function TokyoPage() {
                   <td className="text-center border border-gray-300">全国</td>
                   <td className="text-center border border-gray-300">関東・東北・関西・東海・北陸・中国・九州</td>
                   <td className="text-center border border-gray-300">関東・東海・関西・中国・九州</td>
-                  <td className="text-center border border-gray-300">全国</td>
-                  <td className="text-center border border-gray-300">全国</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
@@ -231,8 +229,6 @@ export default function TokyoPage() {
                   <td className="text-center border border-gray-300">記載なし</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
-                  <td className="text-center border border-gray-300">24時間365日</td>
-                  <td className="text-center border border-gray-300">記載なし</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
                   <td className="text-center border border-gray-300">記載なし</td>
                 </tr>
@@ -246,8 +242,6 @@ export default function TokyoPage() {
                   <td className="text-center text-primary font-bold border border-gray-300">22,000円〜</td>
                   <td className="text-center text-primary font-bold border border-gray-300">状況により変動</td>
                   <td className="text-center text-primary font-bold border border-gray-300">10,000円〜</td>
-                  <td className="text-center text-primary font-bold border border-gray-300">施工業者による</td>
-                  <td className="text-center text-primary font-bold border border-gray-300">16,500円〜</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
@@ -258,8 +252,6 @@ export default function TokyoPage() {
                   <td className="text-sm border border-gray-300">最長10年保証</td>
                   <td className="text-sm border border-gray-300">施工業者による</td>
                   <td className="text-sm border border-gray-300">最長10年保証</td>
-                  <td className="text-sm border border-gray-300">最長5年保証</td>
-                  <td className="text-sm border border-gray-300">施工業者による</td>
                   <td className="text-sm border border-gray-300">最長5年保証</td>
                 </tr>
               </tbody>

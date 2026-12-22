@@ -190,7 +190,7 @@ export default function HiroshimaPage() {
                   <td className="text-center text-primary font-bold border border-gray-300">22,000円〜</td>
                   <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
                   <td className="text-center text-primary font-bold border border-gray-300">状況により変動</td>
-                  <td className="text-center text-primary font-bold border border-gray-300">16,500円〜</td>
+                  <td className="text-center text-primary font-bold border border-gray-300">サービスごとに異なる</td>
                   <td className="text-center text-primary font-bold border border-gray-300">22,000円〜</td>
                   <td className="text-center text-primary font-bold border border-gray-300">施工業者による</td>
                   <td className="text-center text-primary font-bold border border-gray-300">25,000円〜</td>
@@ -654,7 +654,7 @@ export default function HiroshimaPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td className="bg-white text-black border border-gray-300">16,500円〜</td>
+                      <td className="bg-white text-black border border-gray-300">サービスごとに異なる（ハチ駆除 22,000円〜）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
