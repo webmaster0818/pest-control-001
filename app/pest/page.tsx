@@ -82,6 +82,8 @@ const insects: { href: string; name: string; note: string }[] = [
   { href: "/gaganbo", name: "ガガンボ", note: "蚊に似た大きな虫・血は吸わない" },
   { href: "/zatoumushi", name: "ザトウムシ", note: "クモに似た脚の長い生きもの・毒はない" },
   { href: "/kougaibiru", name: "コウガイビル", note: "頭が扇形の細長い生きもの・血は吸わない" },
+  { href: "/gomimushi", name: "ゴミムシ", note: "夜に地面を歩く甲虫・刺激のある液に注意" },
+  { href: "/kometsukimushi", name: "コメツキムシ", note: "ひっくり返ると跳ねる細長い甲虫" },
 ];
 
 export default function PestIndexPage() {
