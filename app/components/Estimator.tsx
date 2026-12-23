@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { AffText, hasAffBanner } from "@/app/components/AffLink";
+import { pausedAff } from "@/app/data/affiliateCodes";
 import CompanyVisual from "@/app/components/CompanyVisual";
 import { REGIONS } from "@/app/data/regions";
 import { BUILDINGS, PEST_CATEGORIES, getCategory, type Building, type PestCat } from "@/app/data/estimatorQuestions";
@@ -307,6 +308,7 @@ function rowHits(row: EstPrice, sizes: Record<string, string>) {
 function buildResult(pest: PestCat, building: Building | "", pref: string, sizes: Record<string, string>): ResultData {
   const kind = buildingKind(building);
   const list = estimatorPartners
+    .filter((p) => !pausedAff[p.slug]) // 申込停止中の業者は候補に出さない
     .filter((p) => (pest === "other" ? true : p.cats.includes(pest)))
     .map((p) => {
       const inArea = pref === "unknown" || !pref ? true : p.prefs === "all" || p.prefs.includes(pref);

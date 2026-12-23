@@ -86,7 +86,16 @@ export const affiliateCodes: Record<string, AffCode> = {
     textLabel: "【ねずみ駆除ラッター】",
   },
 };
+/**
+ * 申込停止中の案件。ここに書いた業者は、広告（バナー・テキストリンク）と見積機能の候補に出さず、業者ページに notice を出す。
+ * 再開したら、その業者の行を消すだけで元に戻る（コード本体は消さない）。
+ */
+export const pausedAff: Record<string, { notice: string }> = {
+  // レントラックス 2026-12-23 の連絡：12/24 0:00〜1/6 23:59 申込停止・1/7 再開予定。再開を確認してから消す
+  "machikado-gaiju-kujo": { notice: "2026年12月24日〜2027年1月6日は、年末年始のため申込受付を停止しています（1月7日に再開予定）。" },
+};
 export const getAff = (slug: string, onAgentPage = false): AffCode | undefined => {
+  if (pausedAff[slug]) return undefined;
   const c = affiliateCodes[slug];
   if (c?.agentPageOnly && !onAgentPage) return undefined;
   return c;

@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Breadcrumb from "@/app/components/Breadcrumb";
 import { agentsByPriority as agents, hasSourcedReviews } from "./agentsData";
 import { AffText, hasAff } from "@/app/components/AffLink";
+import { pausedAff } from "@/app/data/affiliateCodes";
 import CompanyVisual from "@/app/components/CompanyVisual";
 
 const SITE = "https://gaichu-pro.com";
@@ -34,6 +35,7 @@ export default function AgentsIndexPage() {
                 <p className="agent-card-name">{a.name}</p>
                 <p className="agent-card-more">{hasSourcedReviews(a) ? "口コミ・料金を見る" : "料金・サービス内容を見る"}</p>
               </Link>
+              {pausedAff[a.slug] && <p className="text-xs text-slate-600">12/24〜1/6 申込停止中</p>}
               {hasAff(a.slug) && (
                 <p className="agent-card-aff">
                   <AffText slug={a.slug} variant="small" label={`${a.name}の公式サイト`} />

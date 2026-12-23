@@ -6,6 +6,7 @@ import { agents, getAgent, hasSourcedReviews } from "../agentsData";
 import RelatedLinkList from "@/app/components/RelatedLinkList";
 import { brandAreas } from "@/app/data/brandAreas";
 import { AffBanner, AffText, hasAff } from "@/app/components/AffLink";
+import { pausedAff } from "@/app/data/affiliateCodes";
 import CompanyVisual from "@/app/components/CompanyVisual";
 import { DEFAULT_OG_IMAGE } from "@/app/lib/og";
 
@@ -119,6 +120,12 @@ export default async function AgentPage({ params }: Props) {
 
         <div className="mx-auto max-w-4xl px-4 py-8 md:py-12">
           <p className="meta-line">最終更新日：{jpDate(a.updated ?? UPDATED)}　／　害虫・害獣駆除プロ比較ナビ編集部</p>
+
+          {pausedAff[a.slug] && (
+            <p className="mb-8 rounded-lg border border-amber-300 bg-amber-50 px-4 py-3 text-sm font-bold leading-relaxed text-slate-800">
+              {pausedAff[a.slug].notice}
+            </p>
+          )}
 
           <nav aria-label="目次" className="toc">
             <p className="toc-title">目次</p>
