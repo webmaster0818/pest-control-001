@@ -471,11 +471,11 @@ export default function ShibanmushiPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td>要見積もり（公式サイトに料金表なし）</td>
+                      <td>要見積もり（シバンムシの金額は公式サイトに記載なし）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td>公式サイトに記載なし</td>
+                      <td>シバンムシ駆除の保証は記載なし（シロアリの全棟施工は5年保証と記載）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
@@ -488,7 +488,7 @@ export default function ShibanmushiPage() {
                   </tbody>
                 </table>
               </div>
-              <p className="text-xs text-gray-600 mt-2">出典：有限会社北日本消毒 公式サイト（https://kitanihonshoudoku.co.jp/company/ ・ /service/） 2026年10月18日確認</p>
+              <p className="text-xs text-gray-600 mt-2">出典：有限会社北日本消毒 公式サイト（https://kitanihonshoudoku.co.jp/company/ ・ /service/） 2026年10月18日確認。料金・保証は2026年12月24日確認</p>
             </div>
 
             <div className="mb-6">
@@ -1124,7 +1124,7 @@ export default function ShibanmushiPage() {
 <tbody>
 <tr><td className="font-bold">大洋防疫研究所</td><td className="text-primary font-semibold">22,000円〜（税込・一般家庭向け料金）</td></tr>
 <tr><td className="font-bold">株式会社アサンテ</td><td>公式に記載なし（シバンムシは対応害虫に掲載）</td></tr>
-<tr><td className="font-bold">有限会社北日本消毒</td><td>要見積もり（公式サイトに料金表なし）</td></tr>
+<tr><td className="font-bold">有限会社北日本消毒</td><td>要見積もり（シバンムシの金額は記載なし）</td></tr>
 <tr><td className="font-bold">ほか6社</td><td>公式にシバンムシ駆除の掲載なし</td></tr>
 </tbody>
 </table>

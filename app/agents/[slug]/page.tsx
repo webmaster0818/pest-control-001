@@ -296,6 +296,27 @@ export default async function AgentPage({ params }: Props) {
 
           <section id="compare" className="scroll-mt-20 mb-14">
             <h2 className="h2-sec">他社と比較する際の確認項目</h2>
+            {a.compareTable && (
+              <div className="mb-8">
+                <h3 className="font-bold text-lg text-slate-800 mb-3">{a.compareTable.caption}</h3>
+                <div className="overflow-x-auto">
+                  <table className="table w-full min-w-[640px] border border-slate-200">
+                    <thead><tr className="bg-slate-100 text-slate-700">{a.compareTable.head.map((h) => <th key={h}>{h}</th>)}</tr></thead>
+                    <tbody>
+                      {a.compareTable.rows.map((r) => (
+                        <tr key={r[0]} className="border-b border-slate-200">
+                          {r.map((c, i) => (i === 0 ? <th key={i} className="bg-slate-50 text-slate-600">{c}</th> : <td key={i} className="text-sm">{c}</td>))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                <p className="text-sm text-slate-500 mt-3">{a.compareTable.note}</p>
+                <p className="text-sm mt-2">
+                  {a.compareTable.links.map((l) => <Link key={l.href} href={l.href} className="text-amber-700 underline mr-4">{l.label}</Link>)}
+                </p>
+              </div>
+            )}
             <p className="text-slate-700 leading-loose mb-4">駆除業者を選ぶ際は、料金の安さだけでなく、保証や施工体制を含めて総合的に比較することが大切です。{a.name}を他社と比べる際は、次の点を確認すると判断しやすくなります。</p>
             <ol className="space-y-3 text-slate-700">
               {a.comparePoints.map((c, i) => (

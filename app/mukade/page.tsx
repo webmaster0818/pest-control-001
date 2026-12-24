@@ -538,11 +538,11 @@ export default function MukadePage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td>要見積もり（公式サイトに料金表なし）</td>
+                      <td>ムカデ2万円〜（目安：一軒家30坪・庭付きで5万円〜）、ヤスデ・ゲジゲジ3万円〜（公式のその他の害虫駆除ページの「費用の目安」。金額は見積もりで決まる）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td>公式サイトに記載なし</td>
+                      <td>ムカデ駆除の保証は記載なし（シロアリの全棟施工は5年保証と記載）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
@@ -555,7 +555,7 @@ export default function MukadePage() {
                   </tbody>
                 </table>
               </div>
-              <p className="text-xs text-gray-600 mt-2">出典：有限会社北日本消毒 公式サイト（https://kitanihonshoudoku.co.jp/company/ ・ /service/ ・ /service/various-exterminations/） 2026年10月18日確認</p>
+              <p className="text-xs text-gray-600 mt-2">出典：有限会社北日本消毒 公式サイト（https://kitanihonshoudoku.co.jp/company/ ・ /service/ ・ /service/various-exterminations/） 2026年10月18日確認。料金・保証は2026年12月24日確認</p>
             </div>
 
             <div className="mb-6">

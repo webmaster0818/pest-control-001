@@ -124,8 +124,8 @@ export default function KamemushiPage() {
           </h2>
           <div className="text-left bg-base-100 border border-gray-300 rounded p-5 text-gray-800 space-y-2">
             <p>
-              <strong>当ページで比較している9社のうち、カメムシ駆除の料金表を公式サイトで公表している業者はありません</strong>（2026年11月15日確認）。
-              カメムシ駆除をサービスとして掲載しているのは有限会社北日本消毒（対応エリアは富山県・石川県・新潟県・岐阜県）のみで、自社の料金表の掲載はなく、カメムシ駆除のページでは複数社に見積もりを依頼して比べることを勧めています。
+              <strong>当ページで比較している9社のうち、公式サイトにカメムシ駆除の費用の目安を載せているのは有限会社北日本消毒だけです</strong>（2026年12月24日確認）。
+              同社はカメムシ駆除の「一般的な相場」として、部分的な駆除1万〜3万円、一軒家全体の駆除3万〜10万円、定期駆除プラン5万円以上を挙げ、複数社に見積もりを依頼して比べることを勧めています。対応エリアは富山県・石川県・新潟県・岐阜県です。
               ほかの8社の公式サイトにはカメムシ駆除の掲載がないため、依頼する場合は対応の可否と料金を問い合わせて確認してください。
             </p>
             <p>
@@ -137,7 +137,7 @@ export default function KamemushiPage() {
             <p className="text-xs text-gray-600">
               出典：<a href="https://www.kokusen.go.jp/news/data/n-20250304_1.html" target="_blank" rel="nofollow noopener" className="underline mr-2">国民生活センター</a>
               <a href="https://www.city.sapporo.jp/s048/7283.html" target="_blank" rel="nofollow noopener" className="underline mr-2">札幌市</a>
-              <a href="https://www.city.sakai.lg.jp/kenko/kenko/sodan/gaichu/mijika/kamemusi.html" target="_blank" rel="nofollow noopener" className="underline">堺市</a>（2026年10月26日確認）、<a href="https://kitanihonshoudoku.co.jp/service/stink-bug-control/" target="_blank" rel="nofollow noopener" className="underline">北日本消毒「富山県、石川県のカメムシ駆除」</a>・比較9社の公式サイト（2026年11月15日確認）。料金の確かめ方は<a href="#kamemushi-faq" className="underline">よくある質問</a>にまとめています。
+              <a href="https://www.city.sakai.lg.jp/kenko/kenko/sodan/gaichu/mijika/kamemusi.html" target="_blank" rel="nofollow noopener" className="underline">堺市</a>（2026年10月26日確認）、<a href="https://kitanihonshoudoku.co.jp/service/stink-bug-control/" target="_blank" rel="nofollow noopener" className="underline">北日本消毒「富山県、石川県のカメムシ駆除」</a>（2026年12月24日確認）・ほかの8社の公式サイト（2026年11月15日確認）。料金の確かめ方は<a href="#kamemushi-faq" className="underline">よくある質問</a>にまとめています。
             </p>
           </div>
         </div>
@@ -535,11 +535,11 @@ export default function KamemushiPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td>要見積もり（公式サイトに料金表なし）</td>
+                      <td>部分的な駆除1万〜3万円、一軒家全体3万〜10万円、定期駆除プラン5万円以上（公式のカメムシ駆除ページが「一般的な相場」として示す額。金額は見積もりで決まる）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td>公式サイトに記載なし</td>
+                      <td>カメムシ駆除の保証は記載なし（シロアリの全棟施工は5年保証と記載）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
@@ -552,7 +552,7 @@ export default function KamemushiPage() {
                   </tbody>
                 </table>
               </div>
-              <p className="text-xs text-gray-600 mt-2">出典：有限会社北日本消毒 公式サイト（https://kitanihonshoudoku.co.jp/company/ ・ /service/ ・ /service/stink-bug-control/） 2026年10月18日確認</p>
+              <p className="text-xs text-gray-600 mt-2">出典：有限会社北日本消毒 公式サイト（https://kitanihonshoudoku.co.jp/company/ ・ /service/ ・ /service/stink-bug-control/） 2026年10月18日確認。料金・保証は2026年12月24日確認</p>
             </div>
 
             <div className="mb-6">

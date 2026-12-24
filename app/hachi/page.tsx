@@ -483,11 +483,11 @@ export default function HachiPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td>要見積もり（公式サイトに料金表なし）</td>
+                      <td>スズメバチ1.5万円〜（目安2万〜5万円程度）、アシナガバチ1万円〜、ミツバチ3万円〜（公式のハチ駆除ページが「一般的な相場」として示す額。高所・閉所などは別途。金額は現地調査後の見積もりで決まる）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td>公式サイトに記載なし</td>
+                      <td>ハチ駆除の保証は記載なし（シロアリの全棟施工は5年保証と記載）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
@@ -500,7 +500,7 @@ export default function HachiPage() {
                   </tbody>
                 </table>
               </div>
-              <p className="text-xs text-gray-600 mt-2">出典：有限会社北日本消毒 公式サイト（https://kitanihonshoudoku.co.jp/company/ ・ /service/ ・ /service/extermination-of-bees/） 2026年10月18日確認</p>
+              <p className="text-xs text-gray-600 mt-2">出典：有限会社北日本消毒 公式サイト（https://kitanihonshoudoku.co.jp/company/ ・ /service/ ・ /service/extermination-of-bees/） 2026年10月18日確認。料金・保証は2026年12月24日確認</p>
             </div>
 
             <div className="mb-6">
