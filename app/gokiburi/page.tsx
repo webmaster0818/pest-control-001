@@ -242,12 +242,12 @@ export default function GokiburiPage() {
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">特徴</th>
-                  <td className="text-sm border border-gray-300">東証1部上場企業<br/>年中無休<br/>即日対応可能</td>
+                  <td className="text-sm border border-gray-300">年中無休<br/>即日対応可能</td>
                   <td className="text-sm border border-gray-300">戸建て住宅専用<br/>築10年以上対象<br/>24時間受付</td>
-                  <td className="text-sm border border-gray-300">最短15分到着<br/>関東最安値保証<br/>即日対応</td>
+                  <td className="text-sm border border-gray-300">最短15分到着<br/>即日対応</td>
                   <td className="text-sm border border-gray-300">年間3万件実績<br/>見積無料<br/>全国対応</td>
                   <td className="text-sm border border-gray-300">2カ月保証<br/>侵入口封鎖<br/>関東専門</td>
-                  <td className="text-sm border border-gray-300">1年保証<br/>追加料金なし<br/>24時間対応</td>
+                  <td className="text-sm border border-gray-300">加盟店を紹介<br/>保証は加盟店ごとに確認<br/>24時間対応</td>
                 </tr>
               </tbody>
             </table>
@@ -268,7 +268,6 @@ export default function GokiburiPage() {
             <div className="mb-6">
               <h4 className="font-bold text-lg text-black mb-3">害虫の生活救急車の特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
-                <li>東証1部上場企業が運営する大手駆除サービス</li>
                 <li>全国対応で即日施工が可能、年中無休</li>
                 <li>低価格での提供を掲げている</li>
               </ul>
@@ -442,7 +441,6 @@ export default function GokiburiPage() {
               <ul className="list-disc list-inside space-y-2 text-gray-900">
                 <li>関東エリアに特化した駆除専門業者</li>
                 <li>最短15分での到着を実現、緊急時の対応に強み</li>
-                <li>関東最安値保証あり</li>
               </ul>
             </div>
 
@@ -699,9 +697,9 @@ export default function GokiburiPage() {
             <div className="mb-6">
               <h4 className="font-bold text-lg text-black mb-3">害虫駆除110番の特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
-                <li>全国対応の大手駆除業者</li>
-                <li>1年間の長期保証付き</li>
-                <li>追加料金は一切なしの明朗会計、24時間365日対応</li>
+                <li>相談を受け付け、作業する加盟店を紹介するサービス（全国対応）</li>
+                <li>保証は加盟店によるもので、期間と条件は訪問した加盟店に確認が必要</li>
+                <li>見積もり後の追加料金はなしと記載。追加の要望をした場合は、事前確認のうえで追加料金がかかることがある。受付は24時間365日</li>
               </ul>
             </div>
 
@@ -735,19 +733,20 @@ export default function GokiburiPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td className="bg-white text-black border border-gray-300">1年間の長期保証</td>
+                      <td className="bg-white text-black border border-gray-300">加盟店による保証（期間・条件は加盟店に確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
-                      <td className="bg-white text-black border border-gray-300">相談・調査・見積もりは無料</td>
+                      <td className="bg-white text-black border border-gray-300">無料（エリア・加盟店・現場の状況により、事前確認のうえで費用がかかる場合あり）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
-                      <td className="bg-white text-black border border-gray-300">現金・銀行振込・クレジットカード</td>
+                      <td className="bg-white text-black border border-gray-300">クレジットカード可（一部の加盟店・エリアでは使えない場合あり）。ほかの方法は加盟店に確認</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
+              <p className="text-xs text-gray-600 mt-2">出典：害虫駆除110番 公式サイト（https://www.sharing-tech.co.jp/gaichu/ ）2026年12月13日確認</p>
             </div>
 
             <div className="mb-6">
