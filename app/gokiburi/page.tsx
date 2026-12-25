@@ -10,7 +10,7 @@ import EstimatorSection from "@/app/components/EstimatorSection";
 export const metadata: Metadata = {
   alternates: { canonical: "/gokiburi" },
   title: "ゴキブリ駆除の基礎知識 | 駆除方法と予防策",
-  description: "ゴキブリ駆除の料金相場、業者の選び方、自力駆除との比較をご説明します。再発防止策と予防方法で、ゴキブリのいない快適な生活を実現します。",
+  description: "ゴキブリ駆除を業者に頼む料金を、公式サイトに金額がある業者の表示で比べられます。1匹見かけたときの考え方、自力でできる対策と業者に頼む場合の違い、再発を防ぐ方法もご説明します。",
   openGraph: {
     title: "ゴキブリ駆除業者比較 | 料金相場・主要業者",
     description: "ゴキブリ駆除業者を、料金・サービス内容の観点から比較しています。",
@@ -47,27 +47,30 @@ export default function GokiburiPage() {
   const comparison = [
     {
       method: "自力駆除（市販グッズ）",
-      cost: "数千円〜1万円",
-      effectiveness: "軽度な被害には効果的",
+      cost: "費用は市販品の購入費",
+      effectiveness: "清掃と、毒餌・粘着シートなどの市販品を組み合わせる方法です",
       pros: ["コストが安い", "手軽に始められる", "自分のペースで対処可能"],
       cons: ["根絶は困難", "侵入口の特定が難しい", "再発しやすい"],
       recommended: "1〜2匹見かけた程度の初期段階",
     },
     {
       method: "業者による駆除（専門業者の施工）",
-      cost: "1.5万円〜5万円",
-      effectiveness: "根本的な解決が可能",
-      pros: ["侵入口の封鎖", "薬剤の効果が高い", "保証期間あり"],
+      cost: "費用は広さや作業内容による",
+      effectiveness: "現地調査で生息場所を確認し、薬剤や毒餌などで駆除する方法です",
+      pros: ["潜んでいる場所の調査から任せられる", "広い範囲や手の届きにくい場所にも対応しやすい", "保証がある業者もある"],
       cons: ["費用がかかる", "施工日程の調整が必要"],
-      recommended: "頻繁に見かける、飲食店、確実に駆除したい場合",
+      recommended: "頻繁に見かける場合、飲食店の場合、市販品で減らない場合",
     },
   ];
 
+  // 各社の公式の料金ページの表示（2026-12-25 確認）。面積の表示がない社に面積を補わない
   const priceTable = [
-    { type: "1R・1K（〜30㎡）", price: "15,000〜25,000円", note: "1回施工" },
-    { type: "1DK・1LDK（30〜50㎡）", price: "20,000〜30,000円", note: "1回施工" },
-    { type: "2LDK以上（50㎡〜）", price: "30,000〜50,000円", note: "1回施工" },
-    { type: "飲食店（厨房あり）", price: "50,000〜100,000円", note: "定期メンテナンス含む" },
+    { name: "ミヤコ消毒", href: "/agents/miyako", target: "10〜19坪", price: "22,000円〜" },
+    { name: "ミヤコ消毒", href: "/agents/miyako", target: "20〜29坪", price: "27,500円〜" },
+    { name: "ミヤコ消毒", href: "/agents/miyako", target: "30〜39坪", price: "33,000円〜" },
+    { name: "ミヤコ消毒", href: "/agents/miyako", target: "40坪以上", price: "38,500円〜" },
+    { name: "大洋防疫研究所", href: "/agents/taiyo", target: "一般家庭向け", price: "22,000円〜" },
+    { name: "大洋防疫研究所", href: "/agents/taiyo", target: "事業者向け", price: "27,500円〜" },
   ];
 
   const prevention = [
@@ -100,7 +103,7 @@ export default function GokiburiPage() {
   const checklist = [
     "侵入口の特定・封鎖技術があるか",
     "使用薬剤の安全性（ペット・子供への配慮）",
-    "保証期間は何ヶ月か（6ヶ月〜1年推奨）",
+    "保証の有無と期間、無料で再施工する条件が書面で示されるか",
     "定期メンテナンスプランはあるか",
     "施工実績と口コミ評価は良好か",
   ];
@@ -832,32 +835,40 @@ export default function GokiburiPage() {
         </div>
       </section>
 
-      {/* 料金相場 */}
-      <section className="py-16 px-4 bg-base-100">
+      {/* 料金（公式の表示。出典のない相場表は 2026-12-25 に削除） */}
+      <section className="py-16 px-4 bg-base-100" id="price">
         <div className="max-w-5xl mx-auto">
-          <h2 className="heading-primary text-center">ゴキブリ駆除の料金相場</h2>
+          <h2 className="heading-primary text-center">ゴキブリ駆除の料金（公式サイトの表示）</h2>
+          <p className="text-gray-700 mb-6">
+            ゴキブリ駆除の料金は、ミヤコ消毒（10〜19坪）と大洋防疫研究所（一般家庭向け）の公式サイトで、どちらも税込22,000円からです。広さや作業内容によって金額が上がるため、総額は現地調査のあとの見積もりで確認してください。
+          </p>
           <div className="overflow-x-auto">
             <table className="table bg-white text-black shadow-xl border border-gray-300">
               <thead>
                 <tr>
-                  <th className="bg-gray-800 text-white border border-gray-300">物件タイプ</th>
-                  <th className="bg-gray-800 text-white border border-gray-300">料金相場</th>
-                  <th className="bg-gray-800 text-white border border-gray-300">備考</th>
+                  <th className="bg-gray-800 text-white border border-gray-300">業者</th>
+                  <th className="bg-gray-800 text-white border border-gray-300">広さ・対象</th>
+                  <th className="bg-gray-800 text-white border border-gray-300">料金（税込）</th>
                 </tr>
               </thead>
               <tbody>
-                {priceTable.map((row, idx) => (
-                  <tr key={idx}>
-                    <td className="font-bold border border-gray-300">{row.type}</td>
+                {priceTable.map((row) => (
+                  <tr key={row.name + row.target}>
+                    <td className="font-bold border border-gray-300">
+                      <Link href={row.href} className="underline">{row.name}</Link>
+                    </td>
+                    <td className="border border-gray-300">{row.target}</td>
                     <td className="text-primary font-semibold border border-gray-300">{row.price}</td>
-                    <td className="text-sm border border-gray-300">{row.note}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="text-sm text-gray-300 mt-4 text-center">
-            ※ 被害の程度や建物の構造によって料金は変動します。複数の業者から見積もりを取ることをおすすめします。
+          <p className="text-sm text-gray-700 mt-4">
+            ミヤコ消毒の金額は概算で、特殊な作業が必要な場合は追加料金がかかることがあります。大洋防疫研究所の料金案内には、広さの表示がありません。
+          </p>
+          <p className="text-xs text-gray-600 mt-2">
+            出典：<a href="https://www.kkmiyako.com/commission/price/" target="_blank" rel="nofollow noopener" className="underline">ミヤコ消毒「料金の目安」</a>、<a href="https://taiyouboueki.co.jp/charge_list/" target="_blank" rel="nofollow noopener" className="underline">大洋防疫研究所「料金案内」</a>（2026年12月25日確認）
           </p>
         </div>
       </section>
@@ -908,8 +919,9 @@ export default function GokiburiPage() {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
             </svg>
             <div>
-              <h3 className="font-bold">重要：1匹見かけた場合、数十匹いる可能性があります</h3>
-              <p className="text-sm">ゴキブリは夜行性で隠れて生活しています。1匹見かけたら、すでに数十匹〜数百匹が潜んでいる可能性があります。早めの対策が重要です。</p>
+              <h3 className="font-bold">1匹見かけたら、潜んでいる場所を確認してください</h3>
+              <p className="text-sm">「昼に1匹見たら100匹いる」という言い方がありますが、見かけた数から実際の数は計算できません。ゴキブリは昼間、流し台の下や冷蔵庫の裏などの暗く狭い場所に集まって隠れ、日没後に動き始めます。糞に含まれる集合フェロモンで集まるため、糞で汚れた場所が潜んでいる場所の目印になります。通り道に粘着シートを置くと、どの程度いるかを確かめられます。</p>
+              <p className="text-xs mt-2">出典：<a href="https://www.city.osaka.lg.jp/taisho/page/0000311377.html" target="_blank" rel="nofollow noopener" className="underline">大阪市大正区「ゴキブリについて」</a>、<a href="https://www.city.osaka.lg.jp/sumiyoshi/page/0000550448.html" target="_blank" rel="nofollow noopener" className="underline">大阪市住吉区「ゴキブリについて」</a>を加工して作成（2026年12月25日確認）</p>
             </div>
           </div>
         </div>

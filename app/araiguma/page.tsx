@@ -345,6 +345,24 @@ export default function AraigumaPage() {
         </div>
       </section>
 
+      {/* 選び方の要点（2026-12-25 「アライグマ駆除 選び方」向け） */}
+      <section className="py-10 px-4 bg-white" id="erabikata">
+        <div className="max-w-3xl mx-auto">
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">アライグマ駆除業者の選び方：契約前に確認する3点</h2>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            アライグマの駆除業者は、捕獲の手続き、捕獲したあとの扱い、侵入口をふさぐ作業の3点を、見積もりの段階で説明できるかどうかで比べます。依頼の前に、市区町村の窓口にも確認してください。<Link href="/pest/araiguma/kawaguchi" className="underline">川口市</Link>のように、敷地内に設置する罠の費用を市が負担する自治体もあります。
+          </p>
+          <ol className="list-decimal pl-6 space-y-3 text-gray-700 leading-relaxed">
+            <li><strong>捕獲の許可を誰が申請するか。</strong>捕獲には、鳥獣保護管理法の許可か、外来生物法にもとづく防除の手続きが必要です。鳥獣保護管理法の許可は、被害を受けた人から依頼を受けた業者も申請できます。申請する人と、許可された期間・方法を確認します。</li>
+            <li><strong>罠の見回りと、捕獲したあとの扱い。</strong>罠は原則として1日1回の見回りが必要です。特定外来生物のアライグマを許可などの手続きなしに持ち帰ることは禁止されているため、見回りの担当と、捕獲した個体の運搬・処分の方法を確認します。</li>
+            <li><strong>侵入口の封鎖と清掃が見積もりに入っているか。</strong>捕獲だけでは、侵入口が残ります。封鎖する箇所、糞尿の清掃・消毒、再侵入したときの保証を、作業ごとの金額とあわせて書面で確認します。</li>
+          </ol>
+          <p className="text-xs text-gray-500 mt-4">
+            出典：<a href={SOURCES.env_tebiki.url} target="_blank" rel="nofollow noopener" className="underline">{SOURCES.env_tebiki.label}</a>、<a href={SOURCES.env_kisei.url} target="_blank" rel="nofollow noopener" className="underline">{SOURCES.env_kisei.label}</a>、<a href="https://www.env.go.jp/nature/choju/capture/capture1.html" target="_blank" rel="nofollow noopener" className="underline">環境省「捕獲許可制度の概要」</a>をもとに当サイト編集部が作成（2026年12月25日確認）
+          </p>
+        </div>
+      </section>
+
       {/* おすすめ業者比較表 */}
       <section className="py-16 px-4 bg-base-100">
         <div className="max-w-7xl mx-auto">

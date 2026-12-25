@@ -182,7 +182,7 @@ export default function TokojiPage() {
               <ul className="list-disc list-inside space-y-2 text-gray-900">
                 <li>公式サイトで「全国対応（北海道、沖縄県、一部地域を除く）」「完全自社施工」と案内しています</li>
                 <li>「お見積り」「現地調査」無料、電話は24時間365日受付（公式表記）</li>
-                <li>公式表記で「創業21年」「最長10年 安心の再発保証」</li>
+                <li>公式表記で「創業21年」。再発保証は最長10年で、トコジラミは最長5年です（公式の料金ページ）</li>
                 <li>公式サイトの対応害虫にトコジラミ駆除を掲載しています</li>
               </ul>
             </div>
@@ -213,11 +213,11 @@ export default function TokojiPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td>要見積もり</td>
+                      <td>2,200円/㎡〜（税込。公式の料金ページ、2026年12月25日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td>最長10年の再発保証（公式表記）</td>
+                      <td>トコジラミは最長5年の再発保証（公式の料金ページ、2026年12月25日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
@@ -351,8 +351,8 @@ export default function TokojiPage() {
             <div className="mb-6">
               <h4 className="font-bold text-lg text-black mb-3">アサンテの特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
-                <li>東証プライム上場。1986年から害虫・害獣対策を手がけ、累計12万件の施工実績があります（公式表記）</li>
-                <li>対応害虫にトコジラミ・ダニ・ハチ・ゴキブリなど、対応害獣にネズミ・アライグマ・ハクビシン・ハトを掲載しています（地域により一部対応できない場合あり）</li>
+                <li>東証プライム市場に上場しています。1986年から害虫・害獣対策を手がけ、累計12万件の施工実績があります（公式表記）</li>
+                <li>対応害虫にトコジラミ・ダニ・ハチ・ゴキブリなど、対応害獣にネズミ・アライグマ・ハクビシン・コウモリ・ハトを掲載しています（地域により一部対応できない場合あり）</li>
                 <li>現地調査・お見積りは完全無料で、調査の結果施工を断っても費用は発生しません（公式のよくある質問）</li>
               </ul>
             </div>
@@ -379,15 +379,15 @@ export default function TokojiPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応可能な害獣・害虫</th>
-                      <td>トコジラミ・ダニ・ハチ・ゴキブリ・ネズミ・アライグマ・ハクビシン・ハトなど</td>
+                      <td>トコジラミ・ダニ・ハチ・ゴキブリ・ネズミ・アライグマ・ハクビシン・コウモリ・ハトなど</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td>公式サイトに記載なし</td>
+                      <td>トコジラミ駆除の料金は公式サイトに記載なし（調査のあとに見積もり）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td>公式サイトに記載なし</td>
+                      <td>害虫・害獣の駆除に保証制度なし（1〜6か月の契約期間制度は、一般住宅のネズミ・小動物が対象）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
@@ -399,6 +399,7 @@ export default function TokojiPage() {
                     </tr>
                   </tbody>
                 </table>
+                <p className="text-xs text-gray-600 mt-2">出典：株式会社アサンテ 公式サイト（https://www.asante.co.jp/vermin/ ・ /company/c06.html）2026年12月25日確認</p>
               </div>
             </div>
 
@@ -593,7 +594,7 @@ export default function TokojiPage() {
           <h2 className="heading-primary text-center">トコジラミ駆除の料金（各社の公表状況と確かめ方）</h2>
           <div className="card bg-white shadow-xl">
             <div className="card-body">
-              <p className="text-gray-700">当ページで比較している4社のうち、トコジラミ駆除の料金例を公式サイトに記載しているのはダスキンで、駆除ザウルスと Qujolia は見積もり、アサンテは公式サイトに料金の記載がありません。各社の記載は上の「基本情報」の「駆除最低料金」の欄をご確認ください。</p>
+              <p className="text-gray-700">当ページで比較している4社のうち、トコジラミ駆除の金額を公式サイトに記載しているのは、駆除ザウルス（2,200円/㎡〜・税込）とダスキン（料金例）です。Qujolia とアサンテは、調査のあとの見積もりで決まります。各社の記載は上の「基本情報」の「駆除最低料金」の欄をご確認ください。</p>
               <p className="text-gray-700 mt-2">駆除の作業内容や料金は、住宅の大きさや構造、害虫の発生状況によって異なります。広告の「〇〇円から」「基本料金□□円」といった表示の料金で依頼できるとは限らないため、複数の業者から見積もりを取り、見積書で作業内容と金額を確認してから依頼してください。</p>
               <p className="text-xs text-gray-600 mt-4">
                 出典：<a href="https://www.kokusen.go.jp/news/data/n-20250304_1.html" target="_blank" rel="nofollow noopener" className="underline">国民生活センター「【広告の格安料金に要注意！】作業後に高額請求する害虫駆除トラブル」（2025年3月4日公表）</a>（2026年11月4日確認）
