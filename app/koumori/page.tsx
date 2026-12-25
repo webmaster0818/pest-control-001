@@ -294,7 +294,7 @@ export default function KoumoriPage() {
             <div className="mb-6">
               <h4 className="font-bold text-lg text-black mb-3">駆除ザウルスの特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
-                <li>創業20年、累計相談3万件以上の実績</li>
+                <li>創業21年・累計相談件数4万件以上（公式サイトの表記、2026年12月25日確認）</li>
                 <li>日本ペストコントロール協会加盟</li>
                 <li>鳥獣保護管理法に沿った追い出し作業</li>
               </ul>

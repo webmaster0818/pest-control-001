@@ -850,7 +850,6 @@ export const pestAreas: PestArea[] = [
       "（シベリアイタチの影響）ニホンイタチとの競合、地域の貴重種・希少種への捕食圧、農業被害、家屋への侵入、寄生虫の媒介（国立環境研究所 侵入生物データベース（チョウセンイタチ））",
     ],
     companySlugs: [
-      "kujo-zaurus",
       "house-protect",
       "protec",
       "buzz",
@@ -3655,7 +3654,6 @@ export const pestAreas: PestArea[] = [
       "在来中型哺乳類との競合、鳥類への営巣妨害・営巣放棄、野生生物の捕食／農業被害（特にトウモロコシ被害が深刻）／文化財を含む建造物への侵入・損壊／人獣共通感染症を含む病原体の媒介（国立環境研究所 侵入生物データベース「アライグマ」影響欄）",
     ],
     companySlugs: [
-      "kujo-zaurus",
       "house-protect",
       "protec",
       "buzz",
@@ -5248,7 +5246,6 @@ export const pestAreas: PestArea[] = [
     damage: [
     ],
     companySlugs: [
-      "kujo-zaurus",
       "house-protect",
       "protec",
       "buzz",
@@ -6452,7 +6449,6 @@ export const pestAreas: PestArea[] = [
       "影響：植物・海鳥・ウミガメ・陸産貝類などの捕食．植物食動物との競合．農業被害．人獣共通感染症媒介．伊豆諸島ではツツガムシとペストノミ（ケオプスネズミノミ）の主要寄主、小笠原諸島や南西諸島では広東住血線虫の主要宿主である．希少植物の食害や種子食害による森林の更新阻害なども生じさせる．（クマネズミ）（国立環境研究所 侵入生物データベース（クマネズミ））",
     ],
     companySlugs: [
-      "kujo-zaurus",
       "house-protect",
       "protec",
       "duskin",
@@ -8127,7 +8123,6 @@ export const pestAreas: PestArea[] = [
       "（シベリアイタチの影響）ニホンイタチとの競合、地域の貴重種・希少種への捕食圧、農業被害、家屋への侵入、寄生虫の媒介（国立環境研究所 侵入生物データベース（チョウセンイタチ））",
     ],
     companySlugs: [
-      "kujo-zaurus",
       "house-protect",
       "protec",
       "buzz",
@@ -10262,7 +10257,6 @@ export const pestAreas: PestArea[] = [
       "（シベリアイタチの影響）ニホンイタチとの競合、地域の貴重種・希少種への捕食圧、農業被害、家屋への侵入、寄生虫の媒介（国立環境研究所 侵入生物データベース（チョウセンイタチ））",
     ],
     companySlugs: [
-      "kujo-zaurus",
       "house-protect",
       "protec",
       "buzz",
@@ -10879,7 +10873,6 @@ export const pestAreas: PestArea[] = [
       "（シベリアイタチの影響）ニホンイタチとの競合、地域の貴重種・希少種への捕食圧、農業被害、家屋への侵入、寄生虫の媒介（国立環境研究所 侵入生物データベース（チョウセンイタチ））",
     ],
     companySlugs: [
-      "kujo-zaurus",
       "house-protect",
       "protec",
       "buzz",
@@ -12312,7 +12305,6 @@ export const pestAreas: PestArea[] = [
       "影響「分布域や食性の競合。農業被害。人家への侵入」、具体的には「ミカン，ブドウ，スイカ，メロン，モモ，サクランボ，カキ，トウモロコシ，トマト等，人家の屋根裏への侵入」。（国立環境研究所 侵入生物データベース）",
     ],
     companySlugs: [
-      "kujo-zaurus",
       "house-protect",
       "protec",
       "buzz",
@@ -14056,7 +14048,6 @@ export const pestAreas: PestArea[] = [
       "影響「分布域や食性の競合。農業被害。人家への侵入」、具体的には「ミカン，ブドウ，スイカ，メロン，モモ，サクランボ，カキ，トウモロコシ，トマト等，人家の屋根裏への侵入」。（国立環境研究所 侵入生物データベース）",
     ],
     companySlugs: [
-      "kujo-zaurus",
       "house-protect",
       "protec",
       "buzz",
@@ -14520,7 +14511,6 @@ export const pestAreas: PestArea[] = [
       "影響「分布域や食性の競合。農業被害。人家への侵入」、具体的には「ミカン，ブドウ，スイカ，メロン，モモ，サクランボ，カキ，トウモロコシ，トマト等，人家の屋根裏への侵入」。（国立環境研究所 侵入生物データベース）",
     ],
     companySlugs: [
-      "kujo-zaurus",
       "house-protect",
       "protec",
       "buzz",
@@ -16385,7 +16375,6 @@ export const pestAreas: PestArea[] = [
       "在来中型哺乳類との競合、鳥類への営巣妨害・営巣放棄、野生生物の捕食／農業被害（特にトウモロコシ被害が深刻）／文化財を含む建造物への侵入・損壊／人獣共通感染症を含む病原体の媒介（国立環境研究所 侵入生物データベース「アライグマ」影響欄）",
     ],
     companySlugs: [
-      "kujo-zaurus",
       "house-protect",
       "protec",
       "buzz",
@@ -19141,7 +19130,6 @@ export const pestAreas: PestArea[] = [
       "在来中型哺乳類との競合、鳥類への営巣妨害・営巣放棄、野生生物の捕食／農業被害（特にトウモロコシ被害が深刻）／文化財を含む建造物への侵入・損壊／人獣共通感染症を含む病原体の媒介（国立環境研究所 侵入生物データベース「アライグマ」影響欄）",
     ],
     companySlugs: [
-      "kujo-zaurus",
       "house-protect",
       "protec",
       "buzz",
@@ -19939,7 +19927,6 @@ export const pestAreas: PestArea[] = [
       "在来中型哺乳類との競合、鳥類への営巣妨害・営巣放棄、野生生物の捕食／農業被害（特にトウモロコシ被害が深刻）／文化財を含む建造物への侵入・損壊／人獣共通感染症を含む病原体の媒介（国立環境研究所 侵入生物データベース「アライグマ」影響欄）",
     ],
     companySlugs: [
-      "kujo-zaurus",
       "house-protect",
       "protec",
       "buzz",
@@ -21578,7 +21565,6 @@ export const pestAreas: PestArea[] = [
     damage: [
     ],
     companySlugs: [
-      "kujo-zaurus",
       "house-protect",
       "protec",
       "buzz",
@@ -23244,7 +23230,6 @@ export const pestAreas: PestArea[] = [
     damage: [
     ],
     companySlugs: [
-      "kujo-zaurus",
       "house-protect",
       "protec",
       "buzz",
@@ -23664,7 +23649,6 @@ export const pestAreas: PestArea[] = [
     damage: [
     ],
     companySlugs: [
-      "kujo-zaurus",
       "house-protect",
       "protec",
       "buzz",
@@ -26205,7 +26189,6 @@ export const pestAreas: PestArea[] = [
       "影響：植物・海鳥・ウミガメ・陸産貝類などの捕食．植物食動物との競合．農業被害．人獣共通感染症媒介．伊豆諸島ではツツガムシとペストノミ（ケオプスネズミノミ）の主要寄主、小笠原諸島や南西諸島では広東住血線虫の主要宿主である．希少植物の食害や種子食害による森林の更新阻害なども生じさせる．（クマネズミ）（国立環境研究所 侵入生物データベース（クマネズミ））",
     ],
     companySlugs: [
-      "kujo-zaurus",
       "house-protect",
       "protec",
       "duskin",
@@ -26507,7 +26490,6 @@ export const pestAreas: PestArea[] = [
       "影響：植物・海鳥・ウミガメ・陸産貝類などの捕食．植物食動物との競合．農業被害．人獣共通感染症媒介．伊豆諸島ではツツガムシとペストノミ（ケオプスネズミノミ）の主要寄主、小笠原諸島や南西諸島では広東住血線虫の主要宿主である．希少植物の食害や種子食害による森林の更新阻害なども生じさせる．（クマネズミ）（国立環境研究所 侵入生物データベース（クマネズミ））",
     ],
     companySlugs: [
-      "kujo-zaurus",
       "house-protect",
       "protec",
       "duskin",

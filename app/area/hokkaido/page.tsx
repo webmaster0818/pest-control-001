@@ -8,11 +8,11 @@ import { AffBanner, AffText } from "@/app/components/AffLink";
 import CompanyVisual from "@/app/components/CompanyVisual";
 export const metadata: Metadata = {
   alternates: { canonical: "https://gaichu-pro.com/area/hokkaido" },
-  title: "北海道の害虫駆除業者比較 | 料金相場・おすすめ8社",
-  description: "北海道の害虫駆除業者8社を、料金・サービス内容の観点から比較しています。見積もりは無料です。",
+  title: "北海道の害虫駆除業者比較 | 料金相場・おすすめ9社",
+  description: "北海道の害虫駆除業者9社を、料金・サービス内容の観点から比較しています。見積もりは無料です。",
   openGraph: {
-    title: "北海道の害虫駆除業者比較 | 料金相場・主要10社",
-    description: "北海道エリアの害虫駆除業者10社を、料金・サービス内容の観点から比較しています。",
+    title: "北海道の害虫駆除業者比較 | 料金相場・主要9社",
+    description: "北海道エリアの害虫駆除業者9社を、料金・サービス内容の観点から比較しています。",
     url: "https://gaichu-pro.com/area/hokkaido",
     images: [DEFAULT_OG_IMAGE],
   },
@@ -143,13 +143,6 @@ export default function HokkaidoPage() {
                   <th className="text-center border border-gray-300">
                     <div className="flex flex-col items-center gap-2">
                       <span className="rank">9</span>
-                      <CompanyVisual id="/images/companies/kujyo-zaurus.png" name="駆除ザウルス" size="thumb" />
-                      <strong className="text-black">駆除ザウルス</strong>
-                    </div>
-                  </th>
-                  <th className="text-center border border-gray-300">
-                    <div className="flex flex-col items-center gap-2">
-                      <span className="rank">10</span>
                       <CompanyVisual id="/images/companies/ratter.png" name="ラッター" size="thumb" />
                       <strong className="text-black">ラッター</strong>
                     </div>
@@ -167,7 +160,6 @@ export default function HokkaidoPage() {
                   <td className="text-center border border-gray-300">全国</td>
                   <td className="text-center border border-gray-300">全国</td>
                   <td className="text-center border border-gray-300">全国</td>
-                  <td className="text-center border border-gray-300">全国（北海道・沖縄除く）</td>
                   <td className="text-center border border-gray-300">関東・東海・関西・中国・九州</td>
                 </tr>
                 <tr>
@@ -180,12 +172,11 @@ export default function HokkaidoPage() {
                   <td className="text-center border border-gray-300">記載なし</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
-                  <td className="text-center border border-gray-300">24時間365日</td>
                   <td className="text-center border border-gray-300">記載なし</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">料金目安</th>
-                  <td className="text-center text-primary font-bold border border-gray-300">4,730円〜</td>
+                  <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
                   <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
                   <td className="text-center text-primary font-bold border border-gray-300">22,000円〜</td>
                   <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
@@ -193,7 +184,6 @@ export default function HokkaidoPage() {
                   <td className="text-center text-primary font-bold border border-gray-300">サービスごとに異なる</td>
                   <td className="text-center text-primary font-bold border border-gray-300">22,000円〜</td>
                   <td className="text-center text-primary font-bold border border-gray-300">施工業者による</td>
-                  <td className="text-center text-primary font-bold border border-gray-300">25,000円〜</td>
                   <td className="text-center text-primary font-bold border border-gray-300">10,000円〜</td>
                 </tr>
                 <tr>
@@ -206,7 +196,6 @@ export default function HokkaidoPage() {
                   <td className="text-sm border border-gray-300">最長5年保証</td>
                   <td className="text-sm border border-gray-300">施工業者による</td>
                   <td className="text-sm border border-gray-300">施工業者による</td>
-                  <td className="text-sm border border-gray-300">最長10年保証</td>
                   <td className="text-sm border border-gray-300">最長5年保証</td>
                 </tr>
               </tbody>
@@ -229,7 +218,6 @@ export default function HokkaidoPage() {
               <h4 className="font-bold text-lg text-black mb-3">害獣駆除のROYの特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
                 <li>一級建築士事務所として建物構造を踏まえた施工</li>
-                <li>4,730円からの料金設定</li>
                 <li>最短即日対応</li>
               </ul>
             </div>
@@ -260,7 +248,7 @@ export default function HokkaidoPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td className="bg-white text-black border border-gray-300">4,730円〜</td>
+                      <td className="bg-white text-black border border-gray-300">要見積もり（公式サイトに金額の記載なし。2026年12月25日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
@@ -853,92 +841,11 @@ export default function HokkaidoPage() {
             </div>
           </div>
 
-          {/* 9. 駆除ザウルス */}
+          {/* 9. ラッター */}
           <div className="mb-16 bg-white shadow-lg rounded-lg p-8 company-detail">
             <div className="mb-4">
               <div className="flex items-center gap-3 mb-3 flex-wrap">
                 <span className="rank">9</span>
-                <h3 className="text-2xl font-bold text-black">駆除ザウルス（北海道）</h3>
-              </div>
-              <CompanyVisual id="/images/companies/kujyo-zaurus.png" name="駆除ザウルス" size="wide" />
-            </div>
-
-            <div className="mb-6">
-              <h4 className="font-bold text-lg text-black mb-3">駆除ザウルスの特徴</h4>
-              <ul className="list-disc list-inside space-y-2 text-gray-900">
-                <li>創業20年、累計相談3万件以上の実績</li>
-                <li>日本ペストコントロール協会加盟</li>
-                <li>北海道エリアの害虫駆除に対応する専門業者</li>
-              </ul>
-            </div>
-
-            <div className="text-center mb-6">
-              <a href="#" className="btn btn-primary btn-lg">
-                24時間365日・通話無料<br />
-                無料相談はこちら
-              </a>
-            </div>
-
-            <div className="mb-6">
-              <h4 className="font-bold text-lg text-black mb-3">◆駆除ザウルスの基本情報</h4>
-              <div className="overflow-x-auto">
-                <table className="table w-full bg-white text-black border border-gray-300">
-                  <tbody>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">対応エリア</th>
-                      <td className="bg-white text-black border border-gray-300">全国（北海道・沖縄県・一部地域を除く）</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
-                      <td className="bg-white text-black border border-gray-300">24時間365日</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">対応可能な害虫・害獣</th>
-                      <td className="bg-white text-black border border-gray-300">シロアリ・ハチ・ゴキブリ・ネズミ・コウモリなど全般</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td className="bg-white text-black border border-gray-300">25,000円〜</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td className="bg-white text-black border border-gray-300">最長10年保証</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
-                      <td className="bg-white text-black border border-gray-300">相談・調査・見積もりは無料</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
-                      <td className="bg-white text-black border border-gray-300">現金・銀行振込・クレジットカード</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-
-            <div className="mb-6">
-              <div className="flex items-center justify-between mb-3">
-                <h4 className="font-bold text-lg text-black">◆駆除ザウルスの口コミ</h4>
-                <a href="https://www.google.com/search?q=駆除ザウルス+北海道+害虫駆除+口コミ" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline text-sm">
-                  Google口コミを見る →
-                </a>
-              </div>
-            </div>
-
-            <div className="text-center">
-              <a href="#" className="btn btn-primary btn-lg">
-                24時間365日・通話無料<br />
-                無料相談はこちら
-              </a>
-            </div>
-          </div>
-
-          {/* 10. ラッター */}
-          <div className="mb-16 bg-white shadow-lg rounded-lg p-8 company-detail">
-            <div className="mb-4">
-              <div className="flex items-center gap-3 mb-3 flex-wrap">
-                <span className="rank">10</span>
                 <h3 className="text-2xl font-bold text-black">ラッター（北海道）</h3>
               </div>
               <CompanyVisual id="/images/companies/ratter.png" name="ラッター" size="wide" />

@@ -8,11 +8,11 @@ import { AffBanner, AffText } from "@/app/components/AffLink";
 import CompanyVisual from "@/app/components/CompanyVisual";
 export const metadata: Metadata = {
   alternates: { canonical: "https://gaichu-pro.com/pest/termite/sapporo" },
-  title: "札幌のシロアリ駆除業者おすすめ10社｜料金相場と業者比較",
-  description: "札幌のシロアリ駆除業者10社を、料金・サービス内容の観点から比較しています。見積もりは無料です。",
+  title: "札幌のシロアリ駆除業者おすすめ9社｜料金相場と業者比較",
+  description: "札幌のシロアリ駆除業者9社を、料金・サービス内容の観点から比較しています。見積もりは無料です。",
   openGraph: {
-    title: "札幌のシロアリ駆除業者比較 | 料金相場・主要10社",
-    description: "札幌のシロアリ駆除業者10社を、料金・サービス内容の観点から比較しています。",
+    title: "札幌のシロアリ駆除業者比較 | 料金相場・主要9社",
+    description: "札幌のシロアリ駆除業者9社を、料金・サービス内容の観点から比較しています。",
     url: "https://gaichu-pro.com/pest/termite/sapporo",
     images: [DEFAULT_OG_IMAGE],
   },
@@ -86,34 +86,27 @@ export default function TermiteSapporoPage() {
                   <th className="text-center border border-gray-300">
                     <div className="flex flex-col items-center gap-2">
                       <span className="rank rank-1">1</span>
-                      <CompanyVisual id="/images/companies/kujyo-zaurus.png" name="駆除ザウルス" size="thumb" />
-                      <strong className="text-black">駆除ザウルス</strong>
-                    </div>
-                  </th>
-                  <th className="text-center border border-gray-300">
-                    <div className="flex flex-col items-center gap-2">
-                      <span className="rank rank-2">2</span>
                       <CompanyVisual id="/images/companies/roy.png" name="害獣駆除のROY" size="thumb" />
                       <strong className="text-black">害獣駆除のROY</strong>
                     </div>
                   </th>
                   <th className="text-center border border-gray-300">
                     <div className="flex flex-col items-center gap-2">
-                      <span className="rank rank-3">3</span>
+                      <span className="rank rank-2">2</span>
                       <CompanyVisual id="/images/companies/buzz.png" name="害獣BUZZ" size="thumb" />
                       <strong className="text-black">害獣BUZZ</strong>
                     </div>
                   </th>
                   <th className="text-center border border-gray-300">
                     <div className="flex flex-col items-center gap-2">
-                      <span className="rank">4</span>
+                      <span className="rank rank-3">3</span>
                       <CompanyVisual id="/images/companies/sankyo.png" name="サンキョークリーンサービス" size="thumb" />
                       <strong className="text-black">サンキョークリーンサービス</strong>
                     </div>
                   </th>
                   <th className="text-center border border-gray-300">
                     <div className="flex flex-col items-center gap-2">
-                      <span className="rank">5</span>
+                      <span className="rank">4</span>
                       <CompanyVisual id="/images/companies/house-protect.png" name="ハウスプロテクト" size="thumb" />
                       <strong className="text-black">ハウスプロテクト</strong>
                       <AffText slug="house-protect" variant="small" label="公式サイト" />
@@ -121,14 +114,14 @@ export default function TermiteSapporoPage() {
                   </th>
                   <th className="text-center border border-gray-300">
                     <div className="flex flex-col items-center gap-2">
-                      <span className="rank">6</span>
+                      <span className="rank">5</span>
                       <CompanyVisual id="/images/companies/gaichu110.png" name="害虫駆除110番" size="thumb" />
                       <strong className="text-black">害虫駆除110番</strong>
                     </div>
                   </th>
                   <th className="text-center border border-gray-300">
                     <div className="flex flex-col items-center gap-2">
-                      <span className="rank">7</span>
+                      <span className="rank">6</span>
                       <CompanyVisual id="/images/companies/protec.png" name="害獣プロテック" size="thumb" />
                       <strong className="text-black">害獣プロテック</strong>
                       <AffText slug="protec" variant="small" label="公式サイト" />
@@ -136,21 +129,21 @@ export default function TermiteSapporoPage() {
                   </th>
                   <th className="text-center border border-gray-300">
                     <div className="flex flex-col items-center gap-2">
-                      <span className="rank">8</span>
+                      <span className="rank">7</span>
                       <CompanyVisual id="/images/companies/ratter.png" name="ラッター" size="thumb" />
                       <strong className="text-black">ラッター</strong>
                     </div>
                   </th>
                   <th className="text-center border border-gray-300">
                     <div className="flex flex-col items-center gap-2">
-                      <span className="rank">9</span>
+                      <span className="rank">8</span>
                       <CompanyVisual id="/images/companies/emeao.png" name="EMEAO!" size="thumb" />
                       <strong className="text-black">EMEAO!</strong>
                     </div>
                   </th>
                   <th className="text-center border border-gray-300">
                     <div className="flex flex-col items-center gap-2">
-                      <span className="rank">10</span>
+                      <span className="rank">9</span>
                       <CompanyVisual id="/images/companies/duskin.png" name="ダスキン" size="thumb" />
                       <strong className="text-black">ダスキン</strong>
                     </div>
@@ -160,7 +153,6 @@ export default function TermiteSapporoPage() {
               <tbody>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">対応エリア</th>
-                  <td className="text-center border border-gray-300">全国（北海道・沖縄除く）</td>
                   <td className="text-center border border-gray-300">全国（一部不可）</td>
                   <td className="text-center border border-gray-300">関東・関西・東海・中国・九州</td>
                   <td className="text-center border border-gray-300">全国</td>
@@ -175,7 +167,6 @@ export default function TermiteSapporoPage() {
                   <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
                   <td className="text-center border border-gray-300">24時間365日</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
-                  <td className="text-center border border-gray-300">24時間365日</td>
                   <td className="text-center border border-gray-300">記載なし</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
@@ -186,8 +177,7 @@ export default function TermiteSapporoPage() {
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">料金目安</th>
-                  <td className="text-center text-primary font-bold border border-gray-300">シロアリ 1,980円/㎡〜（税込）</td>
-                  <td className="text-center text-primary font-bold border border-gray-300">4,730円〜</td>
+                  <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
                   <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
                   <td className="text-center text-primary font-bold border border-gray-300">22,000円〜</td>
                   <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
@@ -199,7 +189,6 @@ export default function TermiteSapporoPage() {
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                  <td className="text-sm border border-gray-300">最長10年保証</td>
                   <td className="text-sm border border-gray-300">最長5年保証</td>
                   <td className="text-sm border border-gray-300">最長10年保証</td>
                   <td className="text-sm border border-gray-300">最長2年保証</td>
@@ -216,91 +205,11 @@ export default function TermiteSapporoPage() {
 
           <h2 className="heading-primary text-center mt-16 mb-8">札幌の害虫駆除業者の詳細</h2>
 
-          {/* 1. 駆除ザウルス */}
+          {/* 1. 害獣駆除のROY */}
           <div className="mb-16 bg-white shadow-lg rounded-lg p-8 company-detail">
             <div className="mb-4">
               <div className="flex items-center gap-3 mb-3 flex-wrap">
                 <span className="rank rank-1">1</span>
-                <h3 className="text-2xl font-bold text-black">駆除ザウルス（札幌）</h3>
-              </div>
-              <CompanyVisual id="/images/companies/kujyo-zaurus.png" name="駆除ザウルス" size="wide" />
-            </div>
-
-            <div className="mb-6">
-              <h4 className="font-bold text-lg text-black mb-3">駆除ザウルスの特徴</h4>
-              <ul className="list-disc list-inside space-y-2 text-gray-900">
-                <li>創業20年、累計相談3万件以上の実績</li>
-                <li>日本ペストコントロール協会加盟</li>
-              </ul>
-            </div>
-
-            <div className="text-center mb-6">
-              <a href="#" className="btn btn-primary btn-lg">
-                24時間365日・通話無料<br />
-                無料相談はこちら
-              </a>
-            </div>
-
-            <div className="mb-6">
-              <h4 className="font-bold text-lg text-black mb-3">◆駆除ザウルスの基本情報</h4>
-              <div className="overflow-x-auto">
-                <table className="table w-full bg-white text-black border border-gray-300">
-                  <tbody>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">対応エリア</th>
-                      <td className="bg-white text-black border border-gray-300">全国（北海道・沖縄県・一部地域を除く）</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
-                      <td className="bg-white text-black border border-gray-300">24時間365日</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">対応可能な害虫・害獣</th>
-                      <td className="bg-white text-black border border-gray-300">シロアリ・ハチ・ゴキブリ・ネズミ・コウモリなど全般</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td className="bg-white text-black border border-gray-300">シロアリ 1,980円/㎡〜（税込）</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td className="bg-white text-black border border-gray-300">最長10年保証</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
-                      <td className="bg-white text-black border border-gray-300">相談・調査・見積もりは無料</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
-                      <td className="bg-white text-black border border-gray-300">現金・銀行振込・クレジットカード</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-
-            <div className="mb-6">
-              <div className="flex items-center justify-between mb-3">
-                <h4 className="font-bold text-lg text-black">◆駆除ザウルスの口コミ</h4>
-                <a href="https://www.google.com/search?q=駆除ザウルス+札幌+害虫駆除+口コミ" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline text-sm">
-                  Google口コミを見る →
-                </a>
-              </div>
-            </div>
-
-            <div className="text-center">
-              <a href="#" className="btn btn-primary btn-lg">
-                24時間365日・通話無料<br />
-                無料相談はこちら
-              </a>
-            </div>
-          </div>
-
-          {/* 2. 害獣駆除のROY */}
-          <div className="mb-16 bg-white shadow-lg rounded-lg p-8 company-detail">
-            <div className="mb-4">
-              <div className="flex items-center gap-3 mb-3 flex-wrap">
-                <span className="rank rank-2">2</span>
                 <h3 className="text-2xl font-bold text-black">害獣駆除のROY（札幌）</h3>
               </div>
               <CompanyVisual id="/images/companies/roy.png" name="害獣駆除のROY" size="wide" />
@@ -310,7 +219,6 @@ export default function TermiteSapporoPage() {
               <h4 className="font-bold text-lg text-black mb-3">害獣駆除のROYの特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
                 <li>一級建築士事務所として建物構造を踏まえた施工</li>
-                <li>4,730円からの料金設定</li>
                 <li>最短即日対応</li>
               </ul>
             </div>
@@ -341,7 +249,7 @@ export default function TermiteSapporoPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td className="bg-white text-black border border-gray-300">4,730円〜</td>
+                      <td className="bg-white text-black border border-gray-300">要見積もり（公式サイトに金額の記載なし。2026年12月25日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
@@ -377,11 +285,11 @@ export default function TermiteSapporoPage() {
             </div>
           </div>
 
-          {/* 3. 害獣BUZZ */}
+          {/* 2. 害獣BUZZ */}
           <div className="mb-16 bg-white shadow-lg rounded-lg p-8 company-detail">
             <div className="mb-4">
               <div className="flex items-center gap-3 mb-3 flex-wrap">
-                <span className="rank rank-3">3</span>
+                <span className="rank rank-2">2</span>
                 <h3 className="text-2xl font-bold text-black">害獣BUZZ（札幌）</h3>
               </div>
               <CompanyVisual id="/images/companies/buzz.png" name="害獣BUZZ" size="wide" />
@@ -458,11 +366,11 @@ export default function TermiteSapporoPage() {
             </div>
           </div>
 
-          {/* 4. サンキョークリーンサービス */}
+          {/* 3. サンキョークリーンサービス */}
           <div className="mb-16 bg-white shadow-lg rounded-lg p-8 company-detail">
             <div className="mb-4">
               <div className="flex items-center gap-3 mb-3 flex-wrap">
-                <span className="rank">4</span>
+                <span className="rank rank-3">3</span>
                 <h3 className="text-2xl font-bold text-black">サンキョークリーンサービス（札幌）</h3>
               </div>
               <CompanyVisual id="/images/companies/sankyo.png" name="サンキョークリーンサービス" size="wide" />
@@ -538,11 +446,11 @@ export default function TermiteSapporoPage() {
             </div>
           </div>
 
-          {/* 5. ハウスプロテクト */}
+          {/* 4. ハウスプロテクト */}
           <div className="mb-16 bg-white shadow-lg rounded-lg p-8 company-detail">
             <div className="mb-4">
               <div className="flex items-center gap-3 mb-3 flex-wrap">
-                <span className="rank">5</span>
+                <span className="rank">4</span>
                 <h3 className="text-2xl font-bold text-black">ハウスプロテクト（札幌）</h3>
               </div>
               <CompanyVisual id="/images/companies/house-protect.png" name="ハウスプロテクト" size="wide" />
@@ -614,11 +522,11 @@ export default function TermiteSapporoPage() {
             </div>
           </div>
 
-          {/* 6. 害虫駆除110番 */}
+          {/* 5. 害虫駆除110番 */}
           <div className="mb-16 bg-white shadow-lg rounded-lg p-8 company-detail">
             <div className="mb-4">
               <div className="flex items-center gap-3 mb-3 flex-wrap">
-                <span className="rank">6</span>
+                <span className="rank">5</span>
                 <h3 className="text-2xl font-bold text-black">害虫駆除110番（札幌）</h3>
               </div>
               <CompanyVisual id="/images/companies/gaichu110.png" name="害虫駆除110番" size="wide" />
@@ -696,11 +604,11 @@ export default function TermiteSapporoPage() {
             </div>
           </div>
 
-          {/* 7. 害獣プロテック */}
+          {/* 6. 害獣プロテック */}
           <div className="mb-16 bg-white shadow-lg rounded-lg p-8 company-detail">
             <div className="mb-4">
               <div className="flex items-center gap-3 mb-3 flex-wrap">
-                <span className="rank">7</span>
+                <span className="rank">6</span>
                 <h3 className="text-2xl font-bold text-black">害獣プロテック（札幌）</h3>
               </div>
               <CompanyVisual id="/images/companies/protec.png" name="害獣プロテック" size="wide" />
@@ -771,11 +679,11 @@ export default function TermiteSapporoPage() {
             </div>
           </div>
 
-          {/* 8. ラッター */}
+          {/* 7. ラッター */}
           <div className="mb-16 bg-white shadow-lg rounded-lg p-8 company-detail">
             <div className="mb-4">
               <div className="flex items-center gap-3 mb-3 flex-wrap">
-                <span className="rank">8</span>
+                <span className="rank">7</span>
                 <h3 className="text-2xl font-bold text-black">ラッター（札幌）</h3>
               </div>
               <CompanyVisual id="/images/companies/ratter.png" name="ラッター" size="wide" />
@@ -852,11 +760,11 @@ export default function TermiteSapporoPage() {
             </div>
           </div>
 
-          {/* 9. EMEAO! */}
+          {/* 8. EMEAO! */}
           <div className="mb-16 bg-white shadow-lg rounded-lg p-8 company-detail">
             <div className="mb-4">
               <div className="flex items-center gap-3 mb-3 flex-wrap">
-                <span className="rank">9</span>
+                <span className="rank">8</span>
                 <h3 className="text-2xl font-bold text-black">EMEAO!（札幌）</h3>
               </div>
               <CompanyVisual id="/images/companies/emeao.png" name="EMEAO!" size="wide" />
@@ -933,11 +841,11 @@ export default function TermiteSapporoPage() {
             </div>
           </div>
 
-          {/* 10. ダスキン */}
+          {/* 9. ダスキン */}
           <div className="mb-16 bg-white shadow-lg rounded-lg p-8 company-detail">
             <div className="mb-4">
               <div className="flex items-center gap-3 mb-3 flex-wrap">
-                <span className="rank">10</span>
+                <span className="rank">9</span>
                 <h3 className="text-2xl font-bold text-black">ダスキン（札幌）</h3>
               </div>
               <CompanyVisual id="/images/companies/duskin.png" name="ダスキン" size="wide" />

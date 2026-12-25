@@ -181,7 +181,7 @@ export default function ShiroariPage() {
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">対応エリア</th>
                   <td className="text-center">◎ 全国対応</td>
-                  <td className="text-center">◎ 全国対応</td>
+                  <td className="text-center">○ 全国（北海道・沖縄県・一部地域を除く）</td>
                   <td className="text-center">◎ 全国対応</td>
                   <td className="text-center">○ 関東6県</td>
                   <td className="text-center">◎ 全国対応</td>
@@ -336,7 +336,7 @@ export default function ShiroariPage() {
             <div className="mb-6">
               <h4 className="font-bold text-lg text-black mb-3">駆除ザウルスの特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
-                <li>創業19年の実績</li>
+                <li>創業21年・累計相談件数4万件以上（公式サイトの表記、2026年12月25日確認）</li>
                 <li>自治体・施設・企業向けに専門講習を提供</li>
                 <li>国家資格を含む様々な資格を持つ専門家が多数在籍</li>
               </ul>
@@ -356,7 +356,7 @@ export default function ShiroariPage() {
                   <tbody>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応エリア</th>
-                      <td>全国対応</td>
+                      <td>全国（北海道・沖縄県・一部地域を除く。公式サイトの表記、2026年12月25日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
@@ -540,7 +540,7 @@ export default function ShiroariPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td>2,566円〜／㎡</td>
+                      <td>シロアリ駆除工事 2,566円/㎡（税込。1階床面積が10坪未満の場合は10坪の料金。公式の料金表、2026年12月25日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
@@ -623,10 +623,6 @@ export default function ShiroariPage() {
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応可能な害獣・害虫</th>
                       <td>シロアリ専門</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td>880円/㎡～</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>

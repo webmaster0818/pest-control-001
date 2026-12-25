@@ -16,8 +16,10 @@ export const metadata: Metadata = {
   },
 };
 
+type Faq = { q: string; a: string; sources?: { label: string; url: string }[] };
+
 export default function FAQPage() {
-  const faqs = {
+  const faqs: { general: Faq[]; work: Faq[]; warranty: Faq[]; pests: Record<'termite' | 'wasp' | 'cockroach' | 'mouse' | 'bat', Faq[]> } = {
     general: [
       {
         q: '見積もりは無料ですか？',
@@ -80,7 +82,12 @@ export default function FAQPage() {
         },
         {
           q: 'シロアリ駆除の料金相場は？',
-          a: '坪単価で7,000円～10,000円程度が一般的です。30坪の戸建てなら21万円～30万円が目安です。被害の程度によって変動します。'
+          a: '公式サイトの表示では、駆除ザウルスが1㎡あたり1,980円から、サンキョークリーンサービスの駆除工事が1㎡あたり2,566円、大洋防疫研究所がヤマトシロアリの駆除で10坪88,000円からです（いずれも税込、2026年12月25日確認）。施工する面積や被害の状況で総額が変わるため、見積もりで確認してください。',
+          sources: [
+            { label: '駆除ザウルス「害獣・害虫駆除の料金・費用」', url: 'https://kujyo-zaurus.com/cost/' },
+            { label: 'サンキョークリーンサービス「シロアリ駆除の料金表」', url: 'https://www.sankyo64.com/price/termite/' },
+            { label: '大洋防疫研究所「料金案内」', url: 'https://taiyouboueki.co.jp/charge_list/' }
+          ]
         },
         {
           q: 'シロアリ予防はいつすればいいですか？',
@@ -98,7 +105,11 @@ export default function FAQPage() {
         },
         {
           q: 'ハチ駆除の料金相場は？',
-          a: 'アシナガバチは8,000円～15,000円、スズメバチは15,000円～40,000円程度です。巣の大きさや場所によって変動します。'
+          a: '大洋防疫研究所の公式サイトの表示では、アシナガバチが8,800円から、ミツバチが16,500円から、スズメバチが22,000円からです。ミヤコ消毒はハチ駆除を10,780円からとしています（いずれも税込、2026年12月25日確認）。ハチの種類や巣の高さなどで金額が変わるため、見積もりで確認してください。',
+          sources: [
+            { label: '大洋防疫研究所「料金案内」', url: 'https://taiyouboueki.co.jp/charge_list/' },
+            { label: 'ミヤコ消毒「料金の目安」', url: 'https://www.kkmiyako.com/commission/price/' }
+          ]
         }
       ],
       cockroach: [
@@ -112,7 +123,11 @@ export default function FAQPage() {
         },
         {
           q: 'ゴキブリ駆除の料金相場は？',
-          a: '1LDK～2LDKで15,000円～25,000円程度が相場です。被害の程度や面積によって変動します。'
+          a: '公式サイトの表示では、ミヤコ消毒（10〜19坪）と大洋防疫研究所（一般家庭向け）が、どちらも22,000円からです（税込、2026年12月25日確認）。広さや被害の状況で金額が変わるため、見積もりで確認してください。',
+          sources: [
+            { label: 'ミヤコ消毒「料金の目安」', url: 'https://www.kkmiyako.com/commission/price/' },
+            { label: '大洋防疫研究所「料金案内」', url: 'https://taiyouboueki.co.jp/charge_list/' }
+          ]
         }
       ],
       mouse: [
@@ -122,7 +137,12 @@ export default function FAQPage() {
         },
         {
           q: 'ネズミ駆除の料金相場は？',
-          a: '戸建てで10万円～30万円程度が相場です。侵入経路の封鎖工事が必要な場合は追加費用がかかります。'
+          a: '公式サイトの表示では、駆除ザウルスが25,000円から、ミヤコ消毒が10〜19坪で27,500円から、大洋防疫研究所の一般家庭向けが年間定期管理料で44,000円からです（いずれも税込、2026年12月25日確認）。建物の広さや侵入口の数で総額が変わるため、見積もりで確認してください。',
+          sources: [
+            { label: '駆除ザウルス「害獣・害虫駆除の料金・費用」', url: 'https://kujyo-zaurus.com/cost/' },
+            { label: 'ミヤコ消毒「料金の目安」', url: 'https://www.kkmiyako.com/commission/price/' },
+            { label: '大洋防疫研究所「料金案内」', url: 'https://taiyouboueki.co.jp/charge_list/' }
+          ]
         },
         {
           q: 'ネズミは完全に駆除できますか？',
@@ -136,7 +156,10 @@ export default function FAQPage() {
         },
         {
           q: 'コウモリ駆除の料金相場は？',
-          a: '追い出し作業と侵入防止で10万円～30万円程度が相場です。糞尿の清掃や消毒が必要な場合は追加費用がかかります。'
+          a: '駆除ザウルスの公式サイトの表示では、コウモリ駆除は25,000円からです（税込、2026年12月25日確認）。被害の状況や建物の広さ、侵入口をふさぐ箇所の数で総額が変わるため、清掃や消毒を含むかどうかも見積もりで確認してください。',
+          sources: [
+            { label: '駆除ザウルス「害獣・害虫駆除の料金・費用」', url: 'https://kujyo-zaurus.com/cost/' }
+          ]
         },
         {
           q: 'コウモリの追い出しに適した時期はいつですか？',
@@ -259,6 +282,17 @@ export default function FAQPage() {
                   </div>
                   <div className="collapse-content">
                     <p className="text-base-content/70">{faq.a}</p>
+                    {faq.sources && (
+                      <p className="text-xs text-gray-600 mt-2">
+                        出典：
+                        {faq.sources.map((x, i) => (
+                          <span key={x.url}>
+                            {i > 0 && "、"}
+                            <a href={x.url} target="_blank" rel="nofollow noopener" className="underline">{x.label}</a>
+                          </span>
+                        ))}
+                      </p>
+                    )}
                   </div>
                 </div>
               ))}
@@ -284,6 +318,17 @@ export default function FAQPage() {
                   </div>
                   <div className="collapse-content">
                     <p className="text-base-content/70">{faq.a}</p>
+                    {faq.sources && (
+                      <p className="text-xs text-gray-600 mt-2">
+                        出典：
+                        {faq.sources.map((x, i) => (
+                          <span key={x.url}>
+                            {i > 0 && "、"}
+                            <a href={x.url} target="_blank" rel="nofollow noopener" className="underline">{x.label}</a>
+                          </span>
+                        ))}
+                      </p>
+                    )}
                   </div>
                 </div>
               ))}
@@ -309,6 +354,17 @@ export default function FAQPage() {
                   </div>
                   <div className="collapse-content">
                     <p className="text-base-content/70">{faq.a}</p>
+                    {faq.sources && (
+                      <p className="text-xs text-gray-600 mt-2">
+                        出典：
+                        {faq.sources.map((x, i) => (
+                          <span key={x.url}>
+                            {i > 0 && "、"}
+                            <a href={x.url} target="_blank" rel="nofollow noopener" className="underline">{x.label}</a>
+                          </span>
+                        ))}
+                      </p>
+                    )}
                   </div>
                 </div>
               ))}
@@ -334,6 +390,17 @@ export default function FAQPage() {
                   </div>
                   <div className="collapse-content">
                     <p className="text-base-content/70">{faq.a}</p>
+                    {faq.sources && (
+                      <p className="text-xs text-gray-600 mt-2">
+                        出典：
+                        {faq.sources.map((x, i) => (
+                          <span key={x.url}>
+                            {i > 0 && "、"}
+                            <a href={x.url} target="_blank" rel="nofollow noopener" className="underline">{x.label}</a>
+                          </span>
+                        ))}
+                      </p>
+                    )}
                   </div>
                 </div>
               ))}
@@ -359,6 +426,17 @@ export default function FAQPage() {
                   </div>
                   <div className="collapse-content">
                     <p className="text-base-content/70">{faq.a}</p>
+                    {faq.sources && (
+                      <p className="text-xs text-gray-600 mt-2">
+                        出典：
+                        {faq.sources.map((x, i) => (
+                          <span key={x.url}>
+                            {i > 0 && "、"}
+                            <a href={x.url} target="_blank" rel="nofollow noopener" className="underline">{x.label}</a>
+                          </span>
+                        ))}
+                      </p>
+                    )}
                   </div>
                 </div>
               ))}

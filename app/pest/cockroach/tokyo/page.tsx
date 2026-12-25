@@ -252,7 +252,7 @@ export default function CockroachTokyoPage() {
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">料金目安</th>
                   <td className="text-center text-primary font-bold border border-gray-300">25,000円〜</td>
-                  <td className="text-center text-primary font-bold border border-gray-300">4,730円〜</td>
+                  <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
                   <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
                   <td className="text-center text-primary font-bold border border-gray-300">22,000円〜</td>
                   <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
@@ -294,7 +294,7 @@ export default function CockroachTokyoPage() {
             <div className="mb-6">
               <h4 className="font-bold text-lg text-black mb-3">駆除ザウルスの特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
-                <li>創業20年、累計相談3万件以上の実績</li>
+                <li>創業21年・累計相談件数4万件以上（公式サイトの表記、2026年12月25日確認）</li>
                 <li>日本ペストコントロール協会加盟</li>
                 <li>東京都内の害虫駆除に対応する専門業者</li>
               </ul>
@@ -376,7 +376,6 @@ export default function CockroachTokyoPage() {
               <h4 className="font-bold text-lg text-black mb-3">害獣駆除のROYの特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
                 <li>一級建築士事務所として建物構造を踏まえた施工</li>
-                <li>4,730円からの料金設定</li>
                 <li>最短即日対応</li>
               </ul>
             </div>
@@ -407,7 +406,7 @@ export default function CockroachTokyoPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td className="bg-white text-black border border-gray-300">4,730円〜</td>
+                      <td className="bg-white text-black border border-gray-300">要見積もり（公式サイトに金額の記載なし。2026年12月25日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
