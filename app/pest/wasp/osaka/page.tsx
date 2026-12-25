@@ -348,7 +348,7 @@ export default function WaspOsakaPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
-                      <td className="bg-white text-black border border-gray-300">相談・調査・見積もりは無料</td>
+                      <td className="bg-white text-black border border-gray-300">要確認（公式サイトに無料の記載なし。2026年12月25日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>

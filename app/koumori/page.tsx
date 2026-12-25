@@ -88,12 +88,12 @@ export default function KoumoriPage() {
     },
   ];
 
+  // 各社の公式サイトの表示（出典と確認日は表の下）
   const priceTable = [
-    { item: "調査・診断", price: "無料〜10,000円", note: "侵入口の特定" },
-    { item: "追い出し作業", price: "30,000〜80,000円", note: "忌避剤使用" },
-    { item: "侵入口封鎖", price: "50,000〜150,000円", note: "箇所数により変動" },
-    { item: "清掃・消毒", price: "30,000〜100,000円", note: "被害範囲により" },
-    { item: "総額（目安）", price: "100,000〜300,000円", note: "戸建て1軒の場合" },
+    { name: "駆除ザウルス", href: "/agents/kujo-zaurus", target: "コウモリ駆除", price: "25,000円〜（税込）" },
+    { name: "あい営繕", href: "/agents/ai-eizen", target: "コウモリ駆除", price: "33,000円〜（税込）" },
+    { name: "ハウスガード24", href: "/agents/house-guard-24", target: "害獣駆除（対応エリアの戸建て・公式サイトからの申込み）", price: "8,000円〜（税込）" },
+    { name: "害獣セーフガード", href: "/agents/gaiju-safe-guard", target: "害獣の駆除料金", price: "9,000円〜（税の表記なし）" },
   ];
 
   const checklist = [
@@ -266,7 +266,7 @@ export default function KoumoriPage() {
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                  <td className="text-sm border border-gray-300">最長10年保証</td>
+                  <td className="text-sm border border-gray-300">最長5年保証</td>
                   <td className="text-sm border border-gray-300">最長5年保証</td>
                   <td className="text-sm border border-gray-300">最長10年保証</td>
                   <td className="text-sm border border-gray-300">最長10年保証</td>
@@ -330,7 +330,7 @@ export default function KoumoriPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td className="bg-white text-black border border-gray-300">最長10年保証</td>
+                      <td className="bg-white text-black border border-gray-300">最長5年保証（コウモリ。公式の料金ページ、2026年12月25日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
@@ -420,7 +420,7 @@ export default function KoumoriPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
-                      <td className="bg-white text-black border border-gray-300">相談・調査・見積もりは無料</td>
+                      <td className="bg-white text-black border border-gray-300">要確認（公式サイトに無料の記載なし。2026年12月25日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
@@ -1081,32 +1081,40 @@ export default function KoumoriPage() {
         </div>
       </section>
 
-      {/* 料金相場 */}
+      {/* 料金（公式サイトの表示） */}
       <section className="py-16 px-4 bg-base-100">
         <div className="max-w-5xl mx-auto">
-          <h2 className="heading-primary text-center">コウモリ駆除の料金相場</h2>
+          <h2 className="heading-primary text-center">コウモリ駆除の料金（公式サイトの表示）</h2>
+          <p className="text-gray-700 mb-6">
+            コウモリ駆除の料金は、公式サイトの表示で駆除ザウルスが25,000円から、あい営繕が33,000円からです（いずれも税込）。いずれも最低料金の表示のため、総額は現地調査のあとの見積もりで確認してください。
+          </p>
           <div className="overflow-x-auto">
             <table className="table bg-white text-black shadow-xl border border-gray-300">
               <thead>
                 <tr>
-                  <th className="bg-gray-800 text-white border border-gray-300">作業項目</th>
-                  <th className="bg-gray-800 text-white border border-gray-300">料金相場</th>
-                  <th className="bg-gray-800 text-white border border-gray-300">備考</th>
+                  <th className="bg-gray-800 text-white border border-gray-300">業者</th>
+                  <th className="bg-gray-800 text-white border border-gray-300">対象</th>
+                  <th className="bg-gray-800 text-white border border-gray-300">料金</th>
                 </tr>
               </thead>
               <tbody>
-                {priceTable.map((row, idx) => (
-                  <tr key={idx}>
-                    <td className="font-bold border border-gray-300">{row.item}</td>
+                {priceTable.map((row) => (
+                  <tr key={row.name}>
+                    <td className="font-bold border border-gray-300">
+                      <Link href={row.href} className="underline">{row.name}</Link>
+                    </td>
+                    <td className="border border-gray-300">{row.target}</td>
                     <td className="text-primary font-semibold border border-gray-300">{row.price}</td>
-                    <td className="text-sm border border-gray-300">{row.note}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="text-sm text-gray-300 mt-4 text-center">
-            ※ 被害の程度や建物の構造により料金は変動します。侵入口の数が多い場合は追加費用が発生します。
+          <p className="text-sm text-gray-700 mt-4">
+            駆除ザウルスは、駆除対象の種類、被害状況、建物の広さ、侵入口をふさぐ箇所の数で総額が変わると案内しています。侵入口の封鎖や清掃・消毒が料金に含まれるかどうかも、見積書で確認してください。
+          </p>
+          <p className="text-xs text-gray-600 mt-2">
+            出典：<a href="https://kujyo-zaurus.com/cost/" target="_blank" rel="nofollow noopener" className="underline">駆除ザウルス「害獣・害虫駆除の料金・費用」</a>（2026年12月25日確認）、<a href="https://www.gaijyuukujyo.com/" target="_blank" rel="nofollow noopener" className="underline">あい営繕 公式サイト</a>（2026年9月25日確認）、<a href="https://houseguard24.saki-x.jp/" target="_blank" rel="nofollow noopener" className="underline">ハウスガード24 公式サイト</a>、<a href="https://gaiju-safe-guard.com/" target="_blank" rel="nofollow noopener" className="underline">害獣セーフガード 公式サイト</a>（いずれも2026年11月11日確認）
           </p>
         </div>
       </section>

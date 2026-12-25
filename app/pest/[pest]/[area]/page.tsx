@@ -524,7 +524,7 @@ export default async function PestAreaPage({ params }: Props) {
                           : "当サイト掲載データに記載なし"}
                       </td>
                       <td className="border border-slate-200">
-                        {pick(a, ["保証"])}
+                        {a.guaranteeByPest?.[pest] ?? pick(a, ["保証"])}
                       </td>
                       <td className="border border-slate-200">
                         {pick(a, ["受付"])}

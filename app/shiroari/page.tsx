@@ -372,7 +372,7 @@ export default function ShiroariPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td>最長10年間（施工内容により異なる）</td>
+                      <td>最長5年間（シロアリ。公式の料金ページ、2026年12月25日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>

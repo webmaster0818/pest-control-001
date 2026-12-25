@@ -177,7 +177,7 @@ export default function Home() {
                   </tr>
                   <tr>
                     <th className="cmp-label">保証期間</th>
-                    <td className="cmp-cell">最長10年</td>
+                    <td className="cmp-cell">最長10年（ネズミ・シロアリなどは最長5年）</td>
                     <td className="cmp-cell">最長10年</td>
                     <td className="cmp-cell">最長5年</td>
                     <td className="cmp-cell">最長10年</td>

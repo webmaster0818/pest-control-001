@@ -245,7 +245,7 @@ export default function TokyoPage() {
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                  <td className="text-sm border border-gray-300">最長10年保証</td>
+                  <td className="text-sm border border-gray-300">最長5年保証</td>
                   <td className="text-sm border border-gray-300">最長5年保証</td>
                   <td className="text-sm border border-gray-300">最長10年保証</td>
                   <td className="text-sm border border-gray-300">最長2年保証</td>
@@ -309,7 +309,7 @@ export default function TokyoPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td className="bg-white text-black border border-gray-300">最長10年保証</td>
+                      <td className="bg-white text-black border border-gray-300">最長5年保証（シロアリ。公式の料金ページ、2026年12月25日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
@@ -393,7 +393,7 @@ export default function TokyoPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
-                      <td className="bg-white text-black border border-gray-300">相談・調査・見積もりは無料</td>
+                      <td className="bg-white text-black border border-gray-300">要確認（公式サイトに無料の記載なし。2026年12月25日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
