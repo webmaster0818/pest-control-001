@@ -4614,7 +4614,7 @@ export const brandAreas: BrandArea[] = [
     },
     guarantee: {
       headline: "公式サイトの保証に関する記載",
-      text: "シロアリ：「基本料金 5年間保証付き！ 施工後1年目・3年目・5年目に無料定期点検を実施いたします！」（https://www.sankyo64.com/price/termite/）。ねずみ：保証年数の公式記載は確認できず、「メンテナンスサポートシステム」（コースプラン終了後の有償の維持管理）の案内のみ（https://www.sankyo64.com/work/rat/maintenance/）",
+      text: "シロアリ：「基本料金 5年間保証付き！ 施工後1年目・3年目・5年目に無料定期点検を実施いたします！」（https://www.sankyo64.com/price/termite/）。ねずみ：保証期間は3・6・12・18・24か月のいずれかで、建物の築年数や被害状況などにより異なります。期間中の駆除は無償ですが、保証を適用できない場合もあります（https://www.sankyo64.com/work/rat/、2026年12月25日確認）。コースプラン終了後の維持管理には、有償の「メンテナンスサポートシステム」があります（https://www.sankyo64.com/work/rat/maintenance/）",
       condition: null,
       afterSupport: null,
     },
@@ -4732,7 +4732,7 @@ export const brandAreas: BrandArea[] = [
     },
     guarantee: {
       headline: "公式サイトの保証に関する記載",
-      text: "シロアリ：「基本料金 5年間保証付き！ 施工後1年目・3年目・5年目に無料定期点検を実施いたします！」（https://www.sankyo64.com/price/termite/）。ねずみ：保証年数の公式記載は確認できず、「メンテナンスサポートシステム」（コースプラン終了後の有償の維持管理）の案内のみ（https://www.sankyo64.com/work/rat/maintenance/）",
+      text: "シロアリ：「基本料金 5年間保証付き！ 施工後1年目・3年目・5年目に無料定期点検を実施いたします！」（https://www.sankyo64.com/price/termite/）。ねずみ：保証期間は3・6・12・18・24か月のいずれかで、建物の築年数や被害状況などにより異なります。期間中の駆除は無償ですが、保証を適用できない場合もあります（https://www.sankyo64.com/work/rat/、2026年12月25日確認）。コースプラン終了後の維持管理には、有償の「メンテナンスサポートシステム」があります（https://www.sankyo64.com/work/rat/maintenance/）",
       condition: null,
       afterSupport: null,
     },
@@ -4853,7 +4853,7 @@ export const brandAreas: BrandArea[] = [
     },
     guarantee: {
       headline: "公式サイトの保証に関する記載",
-      text: "シロアリ：「基本料金 5年間保証付き！ 施工後1年目・3年目・5年目に無料定期点検を実施いたします！」（https://www.sankyo64.com/price/termite/）。ねずみ：保証年数の公式記載は確認できず、「メンテナンスサポートシステム」（コースプラン終了後の有償の維持管理）の案内のみ（https://www.sankyo64.com/work/rat/maintenance/）",
+      text: "シロアリ：「基本料金 5年間保証付き！ 施工後1年目・3年目・5年目に無料定期点検を実施いたします！」（https://www.sankyo64.com/price/termite/）。ねずみ：保証期間は3・6・12・18・24か月のいずれかで、建物の築年数や被害状況などにより異なります。期間中の駆除は無償ですが、保証を適用できない場合もあります（https://www.sankyo64.com/work/rat/、2026年12月25日確認）。コースプラン終了後の維持管理には、有償の「メンテナンスサポートシステム」があります（https://www.sankyo64.com/work/rat/maintenance/）",
       condition: null,
       afterSupport: null,
     },
@@ -4987,7 +4987,7 @@ export const brandAreas: BrandArea[] = [
     },
     guarantee: {
       headline: "公式サイトの保証に関する記載",
-      text: "シロアリ：「基本料金 5年間保証付き！ 施工後1年目・3年目・5年目に無料定期点検を実施いたします！」（https://www.sankyo64.com/price/termite/）。ねずみ：保証年数の公式記載は確認できず、「メンテナンスサポートシステム」（コースプラン終了後の有償の維持管理）の案内のみ（https://www.sankyo64.com/work/rat/maintenance/）",
+      text: "シロアリ：「基本料金 5年間保証付き！ 施工後1年目・3年目・5年目に無料定期点検を実施いたします！」（https://www.sankyo64.com/price/termite/）。ねずみ：保証期間は3・6・12・18・24か月のいずれかで、建物の築年数や被害状況などにより異なります。期間中の駆除は無償ですが、保証を適用できない場合もあります（https://www.sankyo64.com/work/rat/、2026年12月25日確認）。コースプラン終了後の維持管理には、有償の「メンテナンスサポートシステム」があります（https://www.sankyo64.com/work/rat/maintenance/）",
       condition: null,
       afterSupport: null,
     },
@@ -5093,7 +5093,7 @@ export const brandAreas: BrandArea[] = [
     },
     guarantee: {
       headline: "公式サイトの保証に関する記載",
-      text: "シロアリ：「基本料金 5年間保証付き！ 施工後1年目・3年目・5年目に無料定期点検を実施いたします！」（https://www.sankyo64.com/price/termite/）。ねずみ：保証年数の公式記載は確認できず、「メンテナンスサポートシステム」（コースプラン終了後の有償の維持管理）の案内のみ（https://www.sankyo64.com/work/rat/maintenance/）",
+      text: "シロアリ：「基本料金 5年間保証付き！ 施工後1年目・3年目・5年目に無料定期点検を実施いたします！」（https://www.sankyo64.com/price/termite/）。ねずみ：保証期間は3・6・12・18・24か月のいずれかで、建物の築年数や被害状況などにより異なります。期間中の駆除は無償ですが、保証を適用できない場合もあります（https://www.sankyo64.com/work/rat/、2026年12月25日確認）。コースプラン終了後の維持管理には、有償の「メンテナンスサポートシステム」があります（https://www.sankyo64.com/work/rat/maintenance/）",
       condition: null,
       afterSupport: null,
     },
@@ -5180,7 +5180,7 @@ export const brandAreas: BrandArea[] = [
     },
     guarantee: {
       headline: "公式サイトの保証に関する記載",
-      text: "シロアリ：「基本料金 5年間保証付き！ 施工後1年目・3年目・5年目に無料定期点検を実施いたします！」（https://www.sankyo64.com/price/termite/）。ねずみ：保証年数の公式記載は確認できず、「メンテナンスサポートシステム」（コースプラン終了後の有償の維持管理）の案内のみ（https://www.sankyo64.com/work/rat/maintenance/）",
+      text: "シロアリ：「基本料金 5年間保証付き！ 施工後1年目・3年目・5年目に無料定期点検を実施いたします！」（https://www.sankyo64.com/price/termite/）。ねずみ：保証期間は3・6・12・18・24か月のいずれかで、建物の築年数や被害状況などにより異なります。期間中の駆除は無償ですが、保証を適用できない場合もあります（https://www.sankyo64.com/work/rat/、2026年12月25日確認）。コースプラン終了後の維持管理には、有償の「メンテナンスサポートシステム」があります（https://www.sankyo64.com/work/rat/maintenance/）",
       condition: null,
       afterSupport: null,
     },
