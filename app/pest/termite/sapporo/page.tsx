@@ -186,7 +186,7 @@ export default function TermiteSapporoPage() {
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">料金目安</th>
-                  <td className="text-center text-primary font-bold border border-gray-300">25,000円〜</td>
+                  <td className="text-center text-primary font-bold border border-gray-300">シロアリ 1,980円/㎡〜（税込）</td>
                   <td className="text-center text-primary font-bold border border-gray-300">4,730円〜</td>
                   <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
                   <td className="text-center text-primary font-bold border border-gray-300">22,000円〜</td>
@@ -260,7 +260,7 @@ export default function TermiteSapporoPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td className="bg-white text-black border border-gray-300">25,000円〜</td>
+                      <td className="bg-white text-black border border-gray-300">シロアリ 1,980円/㎡〜（税込）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>

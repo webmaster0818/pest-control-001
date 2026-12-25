@@ -9,10 +9,10 @@ import EstimatorSection from "@/app/components/EstimatorSection";
 export const metadata: Metadata = {
   alternates: { canonical: "/kemushi" },
   title: "毛虫駆除業者比較 | イラガ・チャドクガの駆除を頼める業者と自治体の対応",
-  description: "イラガ・チャドクガなど毛虫の駆除業者9社を比較。公式サイトに毛虫の駆除を掲載しているのはアサンテ・ミヤコ消毒・第一環研です。自治体が個人の敷地の駆除を行わない例、発生時期、毒毛の対処法もご説明します。",
+  description: "イラガ・チャドクガなど毛虫の駆除業者8社を比較。公式サイトに毛虫の駆除を掲載しているのはアサンテ・ミヤコ消毒・第一環研です。自治体が個人の敷地の駆除を行わない例、発生時期、毒毛の対処法もご説明します。",
   openGraph: {
     title: "毛虫駆除業者比較 | イラガ・チャドクガの駆除を頼める業者と自治体の対応",
-    description: "毛虫駆除業者9社を、料金・対応エリア・受付時間の観点から比較しています。チャドクガ・イラガの発生時期と対処法もご説明します。",
+    description: "毛虫駆除業者8社を、料金・対応エリア・受付時間の観点から比較しています。チャドクガ・イラガの発生時期と対処法もご説明します。",
     url: "https://gaichu-pro.com/kemushi",
     images: [DEFAULT_OG_IMAGE],
   },
@@ -164,9 +164,9 @@ export default function KemushiPage() {
               お住まいの自治体に業者の案内があるかを先に確認すると、依頼先を探しやすくなります。
             </p>
             <p>
-              <strong>当サイトの比較9社のうち、公式サイトに毛虫の駆除を掲載しているのは、株式会社アサンテ、株式会社ミヤコ消毒、株式会社第一環研（福井県）の3社です。</strong>
+              <strong>当サイトの比較8社のうち、公式サイトに毛虫の駆除を掲載しているのは、株式会社アサンテ、株式会社ミヤコ消毒、株式会社第一環研（福井県）の3社です。</strong>
               アサンテは対応害虫一覧に「毛虫（樹木害虫）」を掲載し、ミヤコ消毒は「その他の害虫駆除」のページで「チャドクガを中心にケムシ類を状況に合わせた適切な処理をして駆除いたします。」と案内しています。第一環研は、問い合わせページで対応する害虫の一つに毛虫を挙げています。
-              イラガを名前で挙げた案内は、3社の該当ページでは確認できませんでした。ほかの6社は公式サイトに毛虫の名称の記載がないため、依頼する前に対応できるかを各社にご確認ください。
+              イラガを名前で挙げた案内は、3社の該当ページでは確認できませんでした。ほかの5社は公式サイトに毛虫の名称の記載がないため、依頼する前に対応できるかを各社にご確認ください。
             </p>
             <p className="text-xs text-gray-600">
               出典：<a href="https://www.city.suginami.tokyo.jp/s102/846.html" target="_blank" rel="nofollow noopener" className="underline">杉並区「樹木に発生する毛虫」</a>／
@@ -244,13 +244,6 @@ export default function KemushiPage() {
                       <strong className="text-lg font-bold text-gray-900">株式会社第一環研</strong>
                     </div>
                   </th>
-                  <th className="text-center">
-                    <div className="flex flex-col items-center gap-2">
-                      <span className="rank">9</span>
-                      <CompanyVisual id="name-only" name="ハチお助け本舗" size="thumb" />
-                      <strong className="text-lg font-bold text-gray-900">ハチお助け本舗</strong>
-                    </div>
-                  </th>
                 </tr>
               </thead>
               <tbody>
@@ -264,7 +257,6 @@ export default function KemushiPage() {
                   <td className="text-center">○ 三重・愛知・静岡（岐阜は一部）</td>
                   <td className="text-center">◎ 関西・関東・中部</td>
                   <td className="text-center">○ 福井県</td>
-                  <td className="text-center">◎ 全国（沖縄・離島除く）</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
@@ -276,7 +268,6 @@ export default function KemushiPage() {
                   <td className="text-center">8:00〜17:00（日祝休み）</td>
                   <td className="text-center">24時間（年末年始を除く）</td>
                   <td className="text-center">9:00〜17:00（土日祝休み）</td>
-                  <td className="text-center">24時間365日</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">対応害虫・害獣</th>
@@ -288,7 +279,6 @@ export default function KemushiPage() {
                   <td className="text-center">毛虫：名称の記載なし（その他の害虫は対応・要問い合わせ）</td>
                   <td className="text-center">毛虫：名称の記載なし（その他の害虫駆除あり）</td>
                   <td className="text-center">毛虫：公式に掲載</td>
-                  <td className="text-center">毛虫：公式に記載なし</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">無料診断</th>
@@ -300,7 +290,6 @@ export default function KemushiPage() {
                   <td className="text-center">◎ 無料</td>
                   <td className="text-center">◎ 無料</td>
                   <td className="text-center">○ 無料（土日祝・夜間は有料）</td>
-                  <td className="text-center">○ 無料（条件あり）</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">キャンセル</th>
@@ -312,13 +301,9 @@ export default function KemushiPage() {
                   <td className="text-center">○ 見積もり後に断っても費用なし</td>
                   <td className="text-center">△ ハチ・ネズミは見積もり後のキャンセル無料</td>
                   <td className="text-center">公式に記載なし</td>
-                  <td className="text-center">公式に記載なし</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">公式サイト</th>
-                  <td className="text-center">
-                    <a href="#" className="btn btn-primary btn-sm">公式サイトへ →</a>
-                  </td>
                   <td className="text-center">
                     <a href="#" className="btn btn-primary btn-sm">公式サイトへ →</a>
                   </td>
@@ -1047,94 +1032,6 @@ export default function KemushiPage() {
             <div className="text-center">
               <a href="#" className="btn btn-primary btn-lg">
                 受付 9:00〜17:00<br />
-                無料相談はこちら
-              </a>
-            </div>
-          </div>
-
-          {/* ハチお助け本舗 */}
-          <div className="mb-16 bg-white shadow-lg rounded-lg p-8 company-detail">
-            <div className="mb-4">
-              <div className="flex items-center gap-3 mb-3 flex-wrap">
-                <span className="rank">9</span>
-                <h3 className="text-2xl font-bold text-black">ハチお助け本舗（ハチ駆除専門）</h3>
-              </div>
-              <CompanyVisual id="name-only" name="ハチお助け本舗" size="wide" />
-            </div>
-
-            <div className="mb-6">
-              <h4 className="font-bold text-lg text-black mb-3">ハチお助け本舗の特徴</h4>
-              <ul className="list-disc list-inside space-y-2 text-gray-900">
-                <li>ハチ（スズメバチ・アシナガバチ・ミツバチ）駆除の受付サービスで、作業は提携する加盟店が行います（運営 BEST株式会社）</li>
-                <li>24時間365日受付で、日本全国（沖縄・離島を除く）に対応しています</li>
-                <li>作業後1週間以内に同じ場所に再発した場合は0円で対応するとしています</li>
-                <li>公式サイトに毛虫の駆除の記載はありません（2026年10月18日確認）</li>
-              </ul>
-            </div>
-
-            <div className="text-center mb-6">
-              <a href="#" className="btn btn-primary btn-lg">
-                24時間365日受付<br />
-                無料相談はこちら
-              </a>
-            </div>
-
-            <div className="mb-6">
-              <h4 className="font-bold text-lg text-black mb-3">◆ハチお助け本舗の基本情報</h4>
-              <div className="overflow-x-auto">
-                <table className="table w-full bg-white text-black">
-                  <tbody>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">対応エリア</th>
-                      <td>日本全国（沖縄・離島を除く）</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
-                      <td>24時間365日受付</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">対応可能な害獣・害虫</th>
-                      <td>ハチ（スズメバチ・アシナガバチ・ミツバチ）のみ（毛虫の記載なし）</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td>公式に記載なし（毛虫の駆除の掲載なし）</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td>作業後1週間以内に同じ場所に再発した場合は0円</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
-                      <td>現地調査・事前見積もり無料（地域・加盟店・現場状況により費用がかかる場合あり）</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
-                      <td>現金・クレジットカード・後払い</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <p className="text-xs text-gray-600 mt-2">出典：ハチお助け本舗 公式サイト（https://hachi.otasuke-honpo.com/ ・ https://best24.co.jp/company/） 2026年10月18日確認</p>
-            </div>
-
-            <div className="mb-6">
-              <div className="flex items-center justify-between mb-3">
-                <h4 className="font-bold text-lg text-black">◆ハチお助け本舗の口コミ</h4>
-                <a href="https://www.google.com/search?q=ハチお助け本舗+口コミ" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline text-sm">
-                  Google口コミを見る →
-                </a>
-              </div>
-              <div className="space-y-4">
-                <div className="border-2 border-base-200 p-4 rounded-lg bg-base-50">
-                  <p className="text-sm text-gray-900">実際の口コミは上記「Google口コミを見る」から最新の評価をご確認ください。当サイトでは出典が確認できない個人の体験談は掲載していません。</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="text-center">
-              <a href="#" className="btn btn-primary btn-lg">
-                24時間365日受付<br />
                 無料相談はこちら
               </a>
             </div>

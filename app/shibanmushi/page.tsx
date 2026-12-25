@@ -8,7 +8,7 @@ import CompanyVisual from "@/app/components/CompanyVisual";
 export const metadata: Metadata = {
   alternates: { canonical: "/shibanmushi" },
   title: "シバンムシ駆除の業者料金と比較｜公式料金22,000円〜・発生源の対策",
-  description: "シバンムシ駆除の業者料金を公式で公表しているのは、比較9社のうち大洋防疫研究所の22,000円〜（税込）のみです。各社の対応状況と、発生源の特定・予防方法を自治体の公開情報にもとづいてご説明します。",
+  description: "シバンムシ駆除の業者料金を公式で公表しているのは、比較8社のうち大洋防疫研究所の22,000円〜（税込）のみです。各社の対応状況と、発生源の特定・予防方法を自治体の公開情報にもとづいてご説明します。",
   openGraph: {
     title: "シバンムシ駆除業者比較 | 食品害虫の特徴と対策",
     description: "シバンムシ駆除業者を比較しています。食品害虫としての特徴、シバンムシアリガタバチ、発生源の特定と予防方法をご説明します。",
@@ -71,7 +71,7 @@ export default function ShibanmushiPage() {
         <div className="max-w-3xl mx-auto border-l-4 border-orange-500 bg-orange-50 p-6 rounded">
           <h2 className="text-xl font-bold text-gray-900 mb-3">シバンムシ駆除を業者に頼むといくら？</h2>
           <p className="text-gray-800 leading-relaxed">
-            当ページで比較している9社のうち、シバンムシ駆除の料金を公式サイトで公表しているのは<strong>大洋防疫研究所の「22,000円〜（税込・一般家庭向け）」</strong>のみです（大洋防疫研究所の料金は2026年12月25日確認）。
+            当ページで比較している8社のうち、シバンムシ駆除の料金を公式サイトで公表しているのは<strong>大洋防疫研究所の「22,000円〜（税込・一般家庭向け）」</strong>のみです（大洋防疫研究所の料金は2026年12月25日確認）。
             株式会社アサンテはシバンムシを対応害虫に掲載していますが料金の記載はなく、他の業者は見積もり制か、シバンムシ駆除の掲載がありません。
             自治体は、発生源の食品の処分と密閉容器での保管を基本の対策として案内しています（板橋区・横浜市衛生研究所）。業者に頼む前に下の「発生源の特定」も確認してください。
           </p>
@@ -145,13 +145,6 @@ export default function ShibanmushiPage() {
                       <strong className="text-lg font-bold text-gray-900">株式会社第一環研</strong>
                     </div>
                   </th>
-                  <th className="text-center">
-                    <div className="flex flex-col items-center gap-2">
-                      <span className="rank">9</span>
-                      <CompanyVisual id="name-only" name="ハチお助け本舗" size="thumb" />
-                      <strong className="text-lg font-bold text-gray-900">ハチお助け本舗</strong>
-                    </div>
-                  </th>
                 </tr>
               </thead>
               <tbody>
@@ -165,7 +158,6 @@ export default function ShibanmushiPage() {
                   <td className="text-center">○ 三重・愛知・静岡（岐阜は一部）</td>
                   <td className="text-center">◎ 関西・関東・中部</td>
                   <td className="text-center">○ 福井県</td>
-                  <td className="text-center">◎ 全国（沖縄・離島除く）</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
@@ -177,7 +169,6 @@ export default function ShibanmushiPage() {
                   <td className="text-center">8:00〜17:00（日祝休み）</td>
                   <td className="text-center">24時間（年末年始を除く）</td>
                   <td className="text-center">9:00〜17:00（土日祝休み）</td>
-                  <td className="text-center">24時間365日</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">対応害虫・害獣</th>
@@ -188,7 +179,6 @@ export default function ShibanmushiPage() {
                   <td className="text-center">シバンムシ：公式に記載なし</td>
                   <td className="text-center">シバンムシ：名称の記載なし（その他の害虫は対応・要問い合わせ）</td>
                   <td className="text-center">シバンムシ：公式に掲載</td>
-                  <td className="text-center">シバンムシ：公式に記載なし</td>
                   <td className="text-center">シバンムシ：公式に記載なし</td>
                 </tr>
                 <tr>
@@ -201,7 +191,6 @@ export default function ShibanmushiPage() {
                   <td className="text-center">◎ 無料</td>
                   <td className="text-center">◎ 無料</td>
                   <td className="text-center">○ 無料（土日祝・夜間は有料）</td>
-                  <td className="text-center">○ 無料（条件あり）</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">キャンセル</th>
@@ -213,13 +202,9 @@ export default function ShibanmushiPage() {
                   <td className="text-center">○ 見積もり後に断っても費用なし</td>
                   <td className="text-center">△ ハチ・ネズミは見積もり後のキャンセル無料</td>
                   <td className="text-center">公式に記載なし</td>
-                  <td className="text-center">公式に記載なし</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">公式サイト</th>
-                  <td className="text-center">
-                    <a href="#" className="btn btn-primary btn-sm">公式サイトへ →</a>
-                  </td>
                   <td className="text-center">
                     <a href="#" className="btn btn-primary btn-sm">公式サイトへ →</a>
                   </td>
@@ -952,94 +937,6 @@ export default function ShibanmushiPage() {
             </div>
           </div>
 
-          {/* ハチお助け本舗 */}
-          <div className="mb-16 bg-white shadow-lg rounded-lg p-8 company-detail">
-            <div className="mb-4">
-              <div className="flex items-center gap-3 mb-3 flex-wrap">
-                <span className="rank">9</span>
-                <h3 className="text-2xl font-bold text-black">ハチお助け本舗（ハチ駆除専門）</h3>
-              </div>
-              <CompanyVisual id="name-only" name="ハチお助け本舗" size="wide" />
-            </div>
-
-            <div className="mb-6">
-              <h4 className="font-bold text-lg text-black mb-3">ハチお助け本舗の特徴</h4>
-              <ul className="list-disc list-inside space-y-2 text-gray-900">
-                <li>ハチ（スズメバチ・アシナガバチ・ミツバチ）駆除の受付サービスで、作業は提携する加盟店が行います（運営 BEST株式会社）</li>
-                <li>24時間365日受付で、日本全国（沖縄・離島を除く）に対応しています</li>
-                <li>作業後1週間以内に同じ場所に再発した場合は0円で対応するとしています</li>
-                <li>公式サイトにシバンムシの駆除の記載はありません（2026年10月18日確認）</li>
-              </ul>
-            </div>
-
-            <div className="text-center mb-6">
-              <a href="#" className="btn btn-primary btn-lg">
-                24時間365日受付<br />
-                無料相談はこちら
-              </a>
-            </div>
-
-            <div className="mb-6">
-              <h4 className="font-bold text-lg text-black mb-3">◆ハチお助け本舗の基本情報</h4>
-              <div className="overflow-x-auto">
-                <table className="table w-full bg-white text-black">
-                  <tbody>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">対応エリア</th>
-                      <td>日本全国（沖縄・離島を除く）</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
-                      <td>24時間365日受付</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">対応可能な害獣・害虫</th>
-                      <td>ハチ（スズメバチ・アシナガバチ・ミツバチ）のみ（シバンムシの記載なし）</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td>公式に記載なし（シバンムシの駆除の掲載なし）</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td>作業後1週間以内に同じ場所に再発した場合は0円</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
-                      <td>現地調査・事前見積もり無料（地域・加盟店・現場状況により費用がかかる場合あり）</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
-                      <td>現金・クレジットカード・後払い</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <p className="text-xs text-gray-600 mt-2">出典：ハチお助け本舗 公式サイト（https://hachi.otasuke-honpo.com/ ・ https://best24.co.jp/company/） 2026年10月18日確認</p>
-            </div>
-
-            <div className="mb-6">
-              <div className="flex items-center justify-between mb-3">
-                <h4 className="font-bold text-lg text-black">◆ハチお助け本舗の口コミ</h4>
-                <a href="https://www.google.com/search?q=ハチお助け本舗+口コミ" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline text-sm">
-                  Google口コミを見る →
-                </a>
-              </div>
-              <div className="space-y-4">
-                <div className="border-2 border-base-200 p-4 rounded-lg bg-base-50">
-                  <p className="text-sm text-gray-900">実際の口コミは上記「Google口コミを見る」から最新の評価をご確認ください。当サイトでは出典が確認できない個人の体験談は掲載していません。</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="text-center">
-              <a href="#" className="btn btn-primary btn-lg">
-                24時間365日受付<br />
-                無料相談はこちら
-              </a>
-            </div>
-          </div>
-
         </div>
       </section>
 
@@ -1125,7 +1022,7 @@ export default function ShibanmushiPage() {
 <tr><td className="font-bold">大洋防疫研究所</td><td className="text-primary font-semibold">22,000円〜（税込・一般家庭向け料金）</td></tr>
 <tr><td className="font-bold">株式会社アサンテ</td><td>公式に記載なし（シバンムシは対応害虫に掲載）</td></tr>
 <tr><td className="font-bold">有限会社北日本消毒</td><td>要見積もり（シバンムシの金額は記載なし）</td></tr>
-<tr><td className="font-bold">ほか6社</td><td>公式にシバンムシの名称での掲載なし</td></tr>
+<tr><td className="font-bold">ほか5社</td><td>公式にシバンムシの名称での掲載なし</td></tr>
 </tbody>
 </table>
 </div>

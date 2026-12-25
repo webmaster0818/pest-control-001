@@ -153,7 +153,7 @@ export default function Home() {
                 <tbody>
                   <tr>
                     <th className="cmp-label">料金目安</th>
-                    <td className="cmp-cell">15,000円〜</td>
+                    <td className="cmp-cell">25,000円〜</td>
                     <td className="cmp-cell">要見積</td>
                     <td className="cmp-cell">8,800円〜</td>
                     <td className="cmp-cell">要見積</td>

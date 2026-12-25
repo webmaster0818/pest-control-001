@@ -8,10 +8,10 @@ import CompanyVisual from "@/app/components/CompanyVisual";
 export const metadata: Metadata = {
   alternates: { canonical: "/kamemushi" },
   title: "カメムシ駆除業者の比較と料金の確かめ方｜侵入時期と対策",
-  description: "カメムシ駆除の料金は住宅の大きさや構造、発生状況で異なります（国民生活センター）。見積もりで確認する点と、業者9社の対応範囲・受付時間、自治体が案内する侵入時期・対策をまとめています。",
+  description: "カメムシ駆除の料金は住宅の大きさや構造、発生状況で異なります（国民生活センター）。見積もりで確認する点と、業者8社の対応範囲・受付時間、自治体が案内する侵入時期・対策をまとめています。",
   openGraph: {
     title: "カメムシ駆除業者の比較と料金の確かめ方｜侵入時期と対策",
-    description: "カメムシ駆除業者9社の比較と、料金の確かめ方（国民生活センター）、自治体が案内する侵入時期・対策をまとめています。",
+    description: "カメムシ駆除業者8社の比較と、料金の確かめ方（国民生活センター）、自治体が案内する侵入時期・対策をまとめています。",
     url: "https://gaichu-pro.com/kamemushi",
     images: [DEFAULT_OG_IMAGE],
   },
@@ -110,7 +110,7 @@ export default function KamemushiPage() {
               カメムシ駆除業者の比較と料金の確かめ方
             </h1>
             <p className="text-xl mb-8">
-              業者9社の対応範囲・受付時間と、自治体が案内する侵入時期・対策をまとめています
+              業者8社の対応範囲・受付時間と、自治体が案内する侵入時期・対策をまとめています
             </p>
             </div>
         </div>
@@ -124,20 +124,20 @@ export default function KamemushiPage() {
           </h2>
           <div className="text-left bg-base-100 border border-gray-300 rounded p-5 text-gray-800 space-y-2">
             <p>
-              <strong>当ページで比較している9社のうち、公式サイトにカメムシ駆除の費用の目安を載せているのは有限会社北日本消毒だけです</strong>（同社は2026年12月24日、ほかの8社は2026年11月15日確認）。
+              <strong>当ページで比較している8社のうち、公式サイトにカメムシ駆除の費用の目安を載せているのは有限会社北日本消毒だけです</strong>（同社は2026年12月24日、ほかの7社は2026年11月15日確認）。
               同社はカメムシ駆除の「一般的な相場」として、部分的な駆除1万〜3万円、一軒家全体の駆除3万〜10万円、定期駆除プラン5万円以上を挙げ、複数社に見積もりを依頼して比べることを勧めています。対応エリアは富山県・石川県・新潟県・岐阜県です。
-              ほかの8社の公式サイトにはカメムシの名称での掲載がないため、依頼する場合は対応の可否と料金を問い合わせて確認してください。
+              ほかの7社の公式サイトにはカメムシの名称での掲載がないため、依頼する場合は対応の可否と料金を問い合わせて確認してください。
             </p>
             <p>
               カメムシ駆除の作業内容や料金は、住宅の大きさや構造、発生状況によって異なります。国民生活センターは、広告の「〇〇円から」の金額で依頼できるとは限らないとして、複数社から見積もりを取って比べることを勧めています。
             </p>
             <p>
-              カメムシは10〜11月ごろ、越冬のために2〜3ミリメートル程度の隙間から屋内に入ることがあります（札幌市・堺市）。下の比較表では、業者9社の対応エリア・受付時間・無料調査の有無を公式サイトの記載で比べています。
+              カメムシは10〜11月ごろ、越冬のために2〜3ミリメートル程度の隙間から屋内に入ることがあります（札幌市・堺市）。下の比較表では、業者8社の対応エリア・受付時間・無料調査の有無を公式サイトの記載で比べています。
             </p>
             <p className="text-xs text-gray-600">
               出典：<a href="https://www.kokusen.go.jp/news/data/n-20250304_1.html" target="_blank" rel="nofollow noopener" className="underline mr-2">国民生活センター</a>
               <a href="https://www.city.sapporo.jp/s048/7283.html" target="_blank" rel="nofollow noopener" className="underline mr-2">札幌市</a>
-              <a href="https://www.city.sakai.lg.jp/kenko/kenko/sodan/gaichu/mijika/kamemusi.html" target="_blank" rel="nofollow noopener" className="underline">堺市</a>（2026年10月26日確認）、<a href="https://kitanihonshoudoku.co.jp/service/stink-bug-control/" target="_blank" rel="nofollow noopener" className="underline">北日本消毒「富山県、石川県のカメムシ駆除」</a>（2026年12月24日確認）・ほかの8社の公式サイト（2026年11月15日確認）。料金の確かめ方は<a href="#kamemushi-faq" className="underline">よくある質問</a>にまとめています。
+              <a href="https://www.city.sakai.lg.jp/kenko/kenko/sodan/gaichu/mijika/kamemusi.html" target="_blank" rel="nofollow noopener" className="underline">堺市</a>（2026年10月26日確認）、<a href="https://kitanihonshoudoku.co.jp/service/stink-bug-control/" target="_blank" rel="nofollow noopener" className="underline">北日本消毒「富山県、石川県のカメムシ駆除」</a>（2026年12月24日確認）・ほかの7社の公式サイト（2026年11月15日確認）。料金の確かめ方は<a href="#kamemushi-faq" className="underline">よくある質問</a>にまとめています。
             </p>
           </div>
         </div>
@@ -209,13 +209,6 @@ export default function KamemushiPage() {
                       <strong className="text-lg font-bold text-gray-900">株式会社第一環研</strong>
                     </div>
                   </th>
-                  <th className="text-center">
-                    <div className="flex flex-col items-center gap-2">
-                      <span className="rank">9</span>
-                      <CompanyVisual id="name-only" name="ハチお助け本舗" size="thumb" />
-                      <strong className="text-lg font-bold text-gray-900">ハチお助け本舗</strong>
-                    </div>
-                  </th>
                 </tr>
               </thead>
               <tbody>
@@ -229,7 +222,6 @@ export default function KamemushiPage() {
                   <td className="text-center">○ 三重・愛知・静岡（岐阜は一部）</td>
                   <td className="text-center">◎ 関西・関東・中部</td>
                   <td className="text-center">○ 福井県</td>
-                  <td className="text-center">◎ 全国（沖縄・離島除く）</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
@@ -241,7 +233,6 @@ export default function KamemushiPage() {
                   <td className="text-center">8:00〜17:00（日祝休み）</td>
                   <td className="text-center">24時間（年末年始を除く）</td>
                   <td className="text-center">9:00〜17:00（土日祝休み）</td>
-                  <td className="text-center">24時間365日</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">対応害虫・害獣</th>
@@ -252,7 +243,6 @@ export default function KamemushiPage() {
                   <td className="text-center">カメムシ：公式に記載なし</td>
                   <td className="text-center">カメムシ：名称の記載なし（その他の害虫は対応・要問い合わせ）</td>
                   <td className="text-center">カメムシ：名称の記載なし（その他の害虫駆除あり）</td>
-                  <td className="text-center">カメムシ：公式に記載なし</td>
                   <td className="text-center">カメムシ：公式に記載なし</td>
                 </tr>
                 <tr>
@@ -265,7 +255,6 @@ export default function KamemushiPage() {
                   <td className="text-center">◎ 無料</td>
                   <td className="text-center">◎ 無料</td>
                   <td className="text-center">○ 無料（土日祝・夜間は有料）</td>
-                  <td className="text-center">○ 無料（条件あり）</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">キャンセル</th>
@@ -277,13 +266,9 @@ export default function KamemushiPage() {
                   <td className="text-center">○ 見積もり後に断っても費用なし</td>
                   <td className="text-center">△ ハチ・ネズミは見積もり後のキャンセル無料</td>
                   <td className="text-center">公式に記載なし</td>
-                  <td className="text-center">公式に記載なし</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">公式サイト</th>
-                  <td className="text-center">
-                    <a href="#" className="btn btn-primary btn-sm">公式サイトへ →</a>
-                  </td>
                   <td className="text-center">
                     <a href="#" className="btn btn-primary btn-sm">公式サイトへ →</a>
                   </td>
@@ -1012,94 +997,6 @@ export default function KamemushiPage() {
             <div className="text-center">
               <a href="#" className="btn btn-primary btn-lg">
                 受付 9:00〜17:00<br />
-                無料相談はこちら
-              </a>
-            </div>
-          </div>
-
-          {/* ハチお助け本舗 */}
-          <div className="mb-16 bg-white shadow-lg rounded-lg p-8 company-detail">
-            <div className="mb-4">
-              <div className="flex items-center gap-3 mb-3 flex-wrap">
-                <span className="rank">9</span>
-                <h3 className="text-2xl font-bold text-black">ハチお助け本舗（ハチ駆除専門）</h3>
-              </div>
-              <CompanyVisual id="name-only" name="ハチお助け本舗" size="wide" />
-            </div>
-
-            <div className="mb-6">
-              <h4 className="font-bold text-lg text-black mb-3">ハチお助け本舗の特徴</h4>
-              <ul className="list-disc list-inside space-y-2 text-gray-900">
-                <li>ハチ（スズメバチ・アシナガバチ・ミツバチ）駆除の受付サービスで、作業は提携する加盟店が行います（運営 BEST株式会社）</li>
-                <li>24時間365日受付で、日本全国（沖縄・離島を除く）に対応しています</li>
-                <li>作業後1週間以内に同じ場所に再発した場合は0円で対応するとしています</li>
-                <li>公式サイトにカメムシの駆除の記載はありません（2026年10月18日確認）</li>
-              </ul>
-            </div>
-
-            <div className="text-center mb-6">
-              <a href="#" className="btn btn-primary btn-lg">
-                24時間365日受付<br />
-                無料相談はこちら
-              </a>
-            </div>
-
-            <div className="mb-6">
-              <h4 className="font-bold text-lg text-black mb-3">◆ハチお助け本舗の基本情報</h4>
-              <div className="overflow-x-auto">
-                <table className="table w-full bg-white text-black">
-                  <tbody>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">対応エリア</th>
-                      <td>日本全国（沖縄・離島を除く）</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
-                      <td>24時間365日受付</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">対応可能な害獣・害虫</th>
-                      <td>ハチ（スズメバチ・アシナガバチ・ミツバチ）のみ（カメムシの記載なし）</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td>公式に記載なし（カメムシの駆除の掲載なし）</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td>作業後1週間以内に同じ場所に再発した場合は0円</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
-                      <td>現地調査・事前見積もり無料（地域・加盟店・現場状況により費用がかかる場合あり）</td>
-                    </tr>
-                    <tr>
-                      <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
-                      <td>現金・クレジットカード・後払い</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <p className="text-xs text-gray-600 mt-2">出典：ハチお助け本舗 公式サイト（https://hachi.otasuke-honpo.com/ ・ https://best24.co.jp/company/） 2026年10月18日確認</p>
-            </div>
-
-            <div className="mb-6">
-              <div className="flex items-center justify-between mb-3">
-                <h4 className="font-bold text-lg text-black">◆ハチお助け本舗の口コミ</h4>
-                <a href="https://www.google.com/search?q=ハチお助け本舗+口コミ" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline text-sm">
-                  Google口コミを見る →
-                </a>
-              </div>
-              <div className="space-y-4">
-                <div className="border-2 border-base-200 p-4 rounded-lg bg-base-50">
-                  <p className="text-sm text-gray-900">実際の口コミは上記「Google口コミを見る」から最新の評価をご確認ください。当サイトでは出典が確認できない個人の体験談は掲載していません。</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="text-center">
-              <a href="#" className="btn btn-primary btn-lg">
-                24時間365日受付<br />
                 無料相談はこちら
               </a>
             </div>

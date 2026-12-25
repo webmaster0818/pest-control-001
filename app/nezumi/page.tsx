@@ -82,11 +82,11 @@ export default function NezumiPage() {
     },
     {
       title: "繁殖スピードの速さ",
-      description: "1匹のメスが年間6〜8回出産し、1回の出産で6〜10匹を産みます。数か月で数十匹に増えることがあります。",
+      description: "ドブネズミは、生後3か月くらいから約2年間に約10回出産し、1回に平均約9匹の子を産みます。クマネズミは、条件が良いと年に5〜6回、1回に約6匹を産みます。",
     },
     {
       title: "侵入口の多様性",
-      description: "2〜3cmの隙間があれば侵入できます。配管、換気口、壁の亀裂など、侵入経路は多岐にわたります。",
+      description: "頭が通るほどの小さい穴があれば通り抜けます。排水口、通気口、配管のすき間、壁の穴など、侵入経路は多岐にわたります。",
     },
   ];
 
@@ -114,11 +114,14 @@ export default function NezumiPage() {
     },
   ];
 
+  // 各社の公式の料金ページの表示（確認日は表の下の出典に記載）
   const priceTable = [
-    { type: "戸建て（侵入口封鎖含む）", price: "80,000〜150,000円", note: "1〜2回の施工" },
-    { type: "マンション（1室）", price: "50,000〜100,000円", note: "1回の施工" },
-    { type: "店舗・飲食店", price: "100,000〜200,000円", note: "定期メンテナンス含む" },
-    { type: "追加作業（清掃・消毒）", price: "+20,000〜50,000円", note: "被害状況により" },
+    { name: "駆除ザウルス", href: "/agents/kujo-zaurus", target: "ネズミ駆除", price: "25,000円〜" },
+    { name: "ミヤコ消毒", href: "/agents/miyako", target: "10〜19坪", price: "27,500円〜" },
+    { name: "ミヤコ消毒", href: "/agents/miyako", target: "20〜29坪", price: "33,000円〜" },
+    { name: "ミヤコ消毒", href: "/agents/miyako", target: "30〜39坪", price: "38,500円〜" },
+    { name: "ミヤコ消毒", href: "/agents/miyako", target: "40坪以上", price: "44,000円〜" },
+    { name: "大洋防疫研究所", href: "/agents/taiyo", target: "一般家庭向け（年間定期管理料）", price: "44,000円〜" },
   ];
 
   const checklist = [
@@ -1034,7 +1037,8 @@ export default function NezumiPage() {
             </svg>
             <div>
               <h3 className="font-bold">ネズミを見かけた場合の対策</h3>
-              <p className="text-sm">ネズミは繁殖スピードが非常に速く、放置すると数ヶ月で数十匹に増えます。早期の駆除が被害を最小限に抑える鍵です。</p>
+              <p className="text-sm">家に出るネズミは、数匹から10数匹の集団で縄張りを持ちます。いつも通る場所は体の汚れで黒くなるため、通り道や侵入口を探す目印になります。食品や生ごみを片付け、侵入口になる穴や隙間をふさいでください。</p>
+              <p className="text-xs mt-2">出典：<a href="https://www.city.osaka.lg.jp/konohana/page/0000332381.html" target="_blank" rel="nofollow noopener" className="underline">大阪市此花区「ネズミ対策について」</a>を加工して作成（2026年12月25日確認）</p>
             </div>
           </div>
         </div>
@@ -1057,6 +1061,7 @@ export default function NezumiPage() {
               </div>
             ))}
           </div>
+          <p className="text-xs text-gray-600 mt-4">繁殖と侵入口の出典：<a href="https://www.city.osaka.lg.jp/yodogawa/page/0000191890.html" target="_blank" rel="nofollow noopener" className="underline">大阪市淀川区「ネズミについて」</a>、<a href="https://www.city.osaka.lg.jp/konohana/page/0000332381.html" target="_blank" rel="nofollow noopener" className="underline">大阪市此花区「ネズミ対策について」</a>を加工して作成（2026年12月25日確認）</p>
         </div>
       </section>
 
@@ -1114,32 +1119,40 @@ export default function NezumiPage() {
         </div>
       </section>
 
-      {/* 料金相場 */}
-      <section className="py-16 px-4">
+      {/* 料金（公式の表示。出典のない相場表は 2026-12-25 に削除） */}
+      <section className="py-16 px-4" id="price">
         <div className="max-w-5xl mx-auto">
-          <h2 className="heading-primary text-center">ネズミ駆除の料金相場</h2>
+          <h2 className="heading-primary text-center">ネズミ駆除の料金（公式サイトの表示）</h2>
+          <p className="text-gray-700 mb-6">
+            ネズミ駆除の料金は、公式サイトの表示で駆除ザウルスが25,000円から、ミヤコ消毒が10〜19坪で27,500円からです（いずれも税込）。建物の広さや侵入口の数、被害の状況で金額が変わるため、総額は現地調査のあとの見積もりで確認してください。
+          </p>
           <div className="overflow-x-auto">
             <table className="table bg-white text-black shadow-xl border border-gray-300">
               <thead>
                 <tr>
-                  <th className="bg-gray-800 text-white border border-gray-300">物件タイプ</th>
-                  <th className="bg-gray-800 text-white border border-gray-300">料金相場</th>
-                  <th className="bg-gray-800 text-white border border-gray-300">備考</th>
+                  <th className="bg-gray-800 text-white border border-gray-300">業者</th>
+                  <th className="bg-gray-800 text-white border border-gray-300">広さ・対象</th>
+                  <th className="bg-gray-800 text-white border border-gray-300">料金（税込）</th>
                 </tr>
               </thead>
               <tbody>
-                {priceTable.map((row, idx) => (
-                  <tr key={idx}>
-                    <td className="font-bold border border-gray-300">{row.type}</td>
+                {priceTable.map((row) => (
+                  <tr key={row.name + row.target}>
+                    <td className="font-bold border border-gray-300">
+                      <Link href={row.href} className="underline">{row.name}</Link>
+                    </td>
+                    <td className="border border-gray-300">{row.target}</td>
                     <td className="text-primary font-semibold border border-gray-300">{row.price}</td>
-                    <td className="text-sm border border-gray-300">{row.note}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="text-sm text-gray-300 mt-4 text-center">
-            ※ 被害の程度や建物の構造、侵入口の数によって料金は変動します。
+          <p className="text-sm text-gray-700 mt-4">
+            駆除ザウルスは、駆除対象の種類、被害状況、建物の広さ、侵入口をふさぐ箇所の数で総額が変わると案内しています。ミヤコ消毒の金額は概算で、特殊な作業が必要な場合は追加料金がかかることがあります。大洋防疫研究所の金額は、毒餌の設置、侵入口の封鎖、毎月の管理などを含む年間の管理料です。
+          </p>
+          <p className="text-xs text-gray-600 mt-2">
+            出典：<a href="https://kujyo-zaurus.com/cost/" target="_blank" rel="nofollow noopener" className="underline">駆除ザウルス「害獣・害虫駆除の料金・費用」</a>、<a href="https://www.kkmiyako.com/commission/price/" target="_blank" rel="nofollow noopener" className="underline">ミヤコ消毒「料金の目安」</a>、<a href="https://taiyouboueki.co.jp/charge_list/" target="_blank" rel="nofollow noopener" className="underline">大洋防疫研究所「料金案内」</a>（2026年12月25日確認）
           </p>
         </div>
       </section>

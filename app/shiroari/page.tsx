@@ -26,24 +26,27 @@ export default function ShiroariPage() {
     {
       name: "バリア工法",
       description: "薬剤を土壌や木部に散布してシロアリの侵入を防ぐ従来型の工法",
-      pros: ["即効性が高い", "費用が比較的安い", "広範囲に対応可能"],
+      pros: ["即効性が高い", "広範囲に対応可能"],
       cons: ["定期的な再処理が必要", "薬剤の臭いが気になる場合がある"],
-      price: "8,000〜12,000円/坪",
     },
     {
       name: "ベイト工法",
       description: "毒餌を設置してシロアリの巣ごと駆除する工法",
       pros: ["巣ごと根絶できる", "薬剤散布不要で安全", "環境にやさしい"],
-      cons: ["効果が出るまで時間がかかる", "費用がやや高い"],
-      price: "15,000〜25,000円/坪",
+      cons: ["効果が出るまで時間がかかる"],
     },
   ];
 
+  // 各社の公式の料金ページの表示（確認日は表の下の出典に記載）
   const priceTable = [
-    { area: "全国平均", price: "10,000〜15,000円/坪", note: "一般的な木造住宅の場合" },
-    { area: "東京", price: "12,000〜18,000円/坪", note: "都心部はやや高め" },
-    { area: "大阪", price: "10,000〜16,000円/坪", note: "標準的な相場" },
-    { area: "名古屋", price: "9,000〜14,000円/坪", note: "比較的リーズナブル" },
+    { name: "駆除ザウルス", href: "/agents/kujo-zaurus", target: "1㎡あたり", price: "1,980円〜" },
+    { name: "シロアリ110番", href: "/agents/shiroari-110ban", target: "1㎡あたり（66㎡以下は一律88,000円）", price: "1,320円" },
+    { name: "ミヤコ消毒", href: "/agents/miyako", target: "10〜29坪（1坪あたり）", price: "7,150円〜" },
+    { name: "ミヤコ消毒", href: "/agents/miyako", target: "30〜39坪（1坪あたり）", price: "6,600円〜" },
+    { name: "ミヤコ消毒", href: "/agents/miyako", target: "40坪以上（1坪あたり）", price: "6,050円〜" },
+    { name: "大洋防疫研究所", href: "/agents/taiyo", target: "ヤマトシロアリの駆除・10坪（33㎡）", price: "88,000円〜（1坪増すごとに8,800円〜）" },
+    { name: "大洋防疫研究所", href: "/agents/taiyo", target: "イエシロアリの駆除・10坪（33㎡）", price: "176,000円〜（1坪増すごとに17,600円〜）" },
+    { name: "アサンテ", href: "/agents/asante", target: "築15年以下など5つの条件を満たす住宅の防除プラン・1階部分30㎡まで", price: "60,500円〜" },
   ];
 
   const checklist = [
@@ -57,7 +60,7 @@ export default function ShiroariPage() {
   const faqs = [
     {
       q: "シロアリ駆除の費用はどのくらいかかりますか？",
-      a: "一般的な木造住宅（30坪）の場合、バリア工法で30万円〜40万円、ベイト工法で50万円〜70万円程度が相場です。建物の状態や被害の程度によって変動します。",
+      a: "公式サイトの表示では、駆除ザウルスが1㎡あたり1,980円から、シロアリ110番が1㎡あたり1,320円（66㎡以下は一律88,000円）、大洋防疫研究所がヤマトシロアリの駆除で10坪88,000円からです（いずれも税込）。施工する面積、シロアリの種類、被害の状況で総額が変わるため、現地調査のあとの見積もりで確認してください。",
     },
     {
       q: "シロアリ駆除の効果はどのくらい持続しますか？",
@@ -365,7 +368,7 @@ export default function ShiroariPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td>ネズミ 9,680円〜／コウモリ 9,680円〜／ハクビシン 9,680円〜など</td>
+                      <td>シロアリ 1,980円/㎡〜（税込。公式の料金ページ、2026年12月25日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
@@ -746,12 +749,6 @@ export default function ShiroariPage() {
                       ))}
                     </ul>
                   </div>
-
-                  <div className="divider"></div>
-                  <div className="text-center">
-                    <p className="text-sm text-gray-700">料金目安</p>
-                    <p className="text-2xl font-bold text-primary">{method.price}</p>
-                  </div>
                 </div>
               </div>
             ))}
@@ -759,32 +756,40 @@ export default function ShiroariPage() {
         </div>
       </section>
 
-      {/* 料金相場 */}
-      <section className="py-16 px-4">
+      {/* 料金（公式の表示。出典のない相場表は 2026-12-25 に削除） */}
+      <section className="py-16 px-4" id="price">
         <div className="max-w-5xl mx-auto">
-          <h2 className="heading-primary text-center">料金相場（2026年7月）</h2>
+          <h2 className="heading-primary text-center">シロアリ駆除の料金（公式サイトの表示）</h2>
+          <p className="text-gray-700 mb-6">
+            シロアリ駆除の料金は、公式サイトの表示で駆除ザウルスが1㎡あたり1,980円から、シロアリ110番が1㎡あたり1,320円（66㎡以下は一律88,000円）です（いずれも税込）。1㎡あたり、1坪あたり、広さごとの総額と表示の単位が業者で異なるため、施工する面積をそろえた見積もりで比べてください。
+          </p>
           <div className="overflow-x-auto">
-            <table className="table w-full bg-white text-black shadow-xl">
+            <table className="table bg-white text-black shadow-xl border border-gray-300">
               <thead>
                 <tr>
-                  <th>地域</th>
-                  <th>料金相場（坪単価）</th>
-                  <th>備考</th>
+                  <th className="bg-gray-800 text-white border border-gray-300">業者</th>
+                  <th className="bg-gray-800 text-white border border-gray-300">広さ・対象</th>
+                  <th className="bg-gray-800 text-white border border-gray-300">料金（税込）</th>
                 </tr>
               </thead>
               <tbody>
                 {priceTable.map((row) => (
-                  <tr key={row.area}>
-                    <td className="font-bold">{row.area}</td>
-                    <td className="text-primary font-semibold">{row.price}</td>
-                    <td className="text-sm text-gray-700">{row.note}</td>
+                  <tr key={row.name + row.target}>
+                    <td className="font-bold border border-gray-300">
+                      <Link href={row.href} className="underline">{row.name}</Link>
+                    </td>
+                    <td className="border border-gray-300">{row.target}</td>
+                    <td className="text-primary font-semibold border border-gray-300">{row.price}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="text-sm text-gray-700 mt-4 text-center">
-            ※ 30坪の住宅で計算すると、全国平均で30万円〜45万円程度が目安です。
+          <p className="text-sm text-gray-700 mt-4">
+            ミヤコ消毒の金額は概算で、特殊な作業が必要な場合は追加料金がかかることがあります。大洋防疫研究所の金額は5年間保証付きで、シロアリの種類によって異なります。アサンテは、状況により追加料金がかかることがあると案内しています。
+          </p>
+          <p className="text-xs text-gray-600 mt-2">
+            出典：<a href="https://kujyo-zaurus.com/cost/" target="_blank" rel="nofollow noopener" className="underline">駆除ザウルス「害獣・害虫駆除の料金・費用」</a>、<a href="https://www.kkmiyako.com/commission/price/" target="_blank" rel="nofollow noopener" className="underline">ミヤコ消毒「料金の目安」</a>、<a href="https://taiyouboueki.co.jp/charge_list/" target="_blank" rel="nofollow noopener" className="underline">大洋防疫研究所「料金案内」</a>、<a href="https://www.asante.co.jp/termite/eco/" target="_blank" rel="nofollow noopener" className="underline">アサンテ「エコ割安心プラン」</a>（2026年12月25日確認）、<a href="https://www.sharing-tech.co.jp/shiroari/price/" target="_blank" rel="nofollow noopener" className="underline">シロアリ110番「料金のご案内」</a>（2026年12月14日確認）
           </p>
         </div>
       </section>
