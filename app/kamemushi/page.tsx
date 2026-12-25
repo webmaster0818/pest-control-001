@@ -126,7 +126,7 @@ export default function KamemushiPage() {
             <p>
               <strong>当ページで比較している9社のうち、公式サイトにカメムシ駆除の費用の目安を載せているのは有限会社北日本消毒だけです</strong>（同社は2026年12月24日、ほかの8社は2026年11月15日確認）。
               同社はカメムシ駆除の「一般的な相場」として、部分的な駆除1万〜3万円、一軒家全体の駆除3万〜10万円、定期駆除プラン5万円以上を挙げ、複数社に見積もりを依頼して比べることを勧めています。対応エリアは富山県・石川県・新潟県・岐阜県です。
-              ほかの8社の公式サイトにはカメムシ駆除の掲載がないため、依頼する場合は対応の可否と料金を問い合わせて確認してください。
+              ほかの8社の公式サイトにはカメムシの名称での掲載がないため、依頼する場合は対応の可否と料金を問い合わせて確認してください。
             </p>
             <p>
               カメムシ駆除の作業内容や料金は、住宅の大きさや構造、発生状況によって異なります。国民生活センターは、広告の「〇〇円から」の金額で依頼できるとは限らないとして、複数社から見積もりを取って比べることを勧めています。
@@ -233,13 +233,13 @@ export default function KamemushiPage() {
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
-                  <td className="text-center">公式に記載なし</td>
+                  <td className="text-center">24時間受付</td>
                   <td className="text-center">8:30〜19:30</td>
                   <td className="text-center">8:30〜17:30（土日祝・時間外も対応）</td>
                   <td className="text-center">8:00〜20:00</td>
                   <td className="text-center">平日9:00〜18:00</td>
                   <td className="text-center">8:00〜17:00（日祝休み）</td>
-                  <td className="text-center">平日9:00〜17:00・土曜9:00〜12:00</td>
+                  <td className="text-center">24時間（年末年始を除く）</td>
                   <td className="text-center">9:00〜17:00（土日祝休み）</td>
                   <td className="text-center">24時間365日</td>
                 </tr>
@@ -250,8 +250,8 @@ export default function KamemushiPage() {
                   <td className="text-center">カメムシ：公式に掲載</td>
                   <td className="text-center">カメムシ：公式に記載なし</td>
                   <td className="text-center">カメムシ：公式に記載なし</td>
-                  <td className="text-center">カメムシ：公式に記載なし</td>
-                  <td className="text-center">カメムシ：公式に記載なし</td>
+                  <td className="text-center">カメムシ：名称の記載なし（その他の害虫は対応・要問い合わせ）</td>
+                  <td className="text-center">カメムシ：名称の記載なし（その他の害虫駆除あり）</td>
                   <td className="text-center">カメムシ：公式に記載なし</td>
                   <td className="text-center">カメムシ：公式に記載なし</td>
                 </tr>
@@ -274,8 +274,8 @@ export default function KamemushiPage() {
                   <td className="text-center">△ 記載なし</td>
                   <td className="text-center">公式に記載なし</td>
                   <td className="text-center">公式に記載なし</td>
-                  <td className="text-center">公式に記載なし</td>
-                  <td className="text-center">公式に記載なし</td>
+                  <td className="text-center">○ 見積もり後に断っても費用なし</td>
+                  <td className="text-center">△ ハチ・ネズミは見積もり後のキャンセル無料</td>
                   <td className="text-center">公式に記載なし</td>
                   <td className="text-center">公式に記載なし</td>
                 </tr>
@@ -329,8 +329,8 @@ export default function KamemushiPage() {
               <ul className="list-disc list-inside space-y-2 text-gray-900">
                 <li>創業 大正14年4月の害虫・害獣駆除業者です（公式の会社概要）</li>
                 <li>営業所は東京都・神奈川県・千葉県・埼玉県・栃木県・群馬県・静岡県・愛知県・大阪府・京都府にあります（公式の営業所一覧）</li>
-                <li>出張調査・見積もりは無料と案内しています。駆除の種類により無料保証があり、保証期間中の再発は無料で再施工するとしています（期間の記載なし）</li>
-                <li>公式サイトにカメムシの駆除の記載はありません（2026年10月18日確認）</li>
+                <li>出張調査・見積もりは無料と案内しています。シロアリ駆除は5年保証で、保証期間中の再発は無料で再駆除するとしています。ほかの駆除は、種類により無料保証があるとしています</li>
+                <li>公式サイトにカメムシの駆除の記載はありません（2026年12月25日確認）</li>
               </ul>
             </div>
 
@@ -348,15 +348,15 @@ export default function KamemushiPage() {
                   <tbody>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応エリア</th>
-                      <td>営業所：東京都・神奈川県・千葉県・埼玉県・栃木県・群馬県・静岡県・愛知県・大阪府・京都府（対応エリアの記載なし）</td>
+                      <td>営業所：東京都・神奈川県・千葉県・埼玉県・栃木県・群馬県・静岡県・愛知県・大阪府・京都府（シロアリ駆除の対応地域は、東京・神奈川・千葉・埼玉・茨城・群馬・栃木・山梨・静岡の市区町村別に掲載）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
-                      <td>公式に記載なし</td>
+                      <td>24時間受付（問い合わせページには、土日祝日と18時以降は受付のみとの注記あり）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応可能な害獣・害虫</th>
-                      <td>個人向け：シロアリ・ねずみ・ゴキブリ・トコジラミ・ハチ（カメムシの記載なし）</td>
+                      <td>個人向け：シロアリ・ねずみ・ゴキブリ・トコジラミ・ハチ／法人向け：ねずみ・ゴキブリ・コバエ・トコジラミ・ハチ・鳥類（カメムシの記載なし）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
@@ -364,7 +364,7 @@ export default function KamemushiPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td>駆除の種類により無料保証あり（期間の記載なし）</td>
+                      <td>シロアリ駆除は5年保証。ほかは駆除の種類により無料保証あり（期間の記載なし）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
@@ -377,7 +377,7 @@ export default function KamemushiPage() {
                   </tbody>
                 </table>
               </div>
-              <p className="text-xs text-gray-600 mt-2">出典：株式会社三共消毒 公式サイト（https://sankyo-shodoku.com/company/overview/ ・ /company/area/ ・ /service/personal/ ・ /service/personal/price/） 2026年10月18日確認</p>
+              <p className="text-xs text-gray-600 mt-2">出典：株式会社三共消毒 公式サイト（https://sankyo-shodoku.com/company/overview/ ・ /company/area/ ・ /service/personal/ ・ /service/personal/price/ ・ /service/corporate/ ・ /area/ ・ /faq/ ・ /inquiry/） 会社概要・営業所は2026年10月18日、ほかは2026年12月25日確認</p>
             </div>
 
             <div className="mb-6">
@@ -418,7 +418,7 @@ export default function KamemushiPage() {
                 <li>害虫・害獣対策は1986年から行い、累計12万件と案内しています（公式表記）</li>
                 <li>受付時間は8:30〜19:30（夏期休暇・年末年始除く）で、受付時間内であれば当日対応も可能としています</li>
                 <li>現地調査・見積もりは無料で、調査の結果施工を断っても費用はかからないとしています</li>
-                <li>公式サイトにカメムシの駆除の記載はありません（2026年10月18日確認）</li>
+                <li>公式サイトにカメムシの駆除の記載はありません。一覧にない害虫は、無料調査で対応できるかを確認すると案内しています（2026年12月25日確認）</li>
               </ul>
             </div>
 
@@ -444,7 +444,7 @@ export default function KamemushiPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応可能な害獣・害虫</th>
-                      <td>ネズミ・アライグマ・ハクビシン・ハト・ハチ・トコジラミ・ダニ・ゴキブリ・食品害虫・チョウバエ／チカイエカ・毛虫（樹木害虫）（カメムシの記載なし）</td>
+                      <td>ネズミ・アライグマ・ハクビシン・コウモリ・ハト・ハチ・トコジラミ・ダニ・ゴキブリ・食品害虫・チョウバエ／チカイエカ・毛虫（樹木害虫）（カメムシの記載なし）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
@@ -465,7 +465,7 @@ export default function KamemushiPage() {
                   </tbody>
                 </table>
               </div>
-              <p className="text-xs text-gray-600 mt-2">出典：株式会社アサンテ 公式サイト（https://www.asante.co.jp/vermin/ ・ /area/ ・ /company/c06.html） 2026年10月18日確認</p>
+              <p className="text-xs text-gray-600 mt-2">出典：株式会社アサンテ 公式サイト（https://www.asante.co.jp/vermin/ ・ /area/ ・ /company/c06.html） 対応エリアは2026年10月18日、ほかは2026年12月25日確認</p>
             </div>
 
             <div className="mb-6">
@@ -768,8 +768,8 @@ export default function KamemushiPage() {
               <ul className="list-disc list-inside space-y-2 text-gray-900">
                 <li>三重県津市の会社で、創業は昭和51年2月です（公式の会社案内）</li>
                 <li>施工エリアは三重県・愛知県（岐阜県の一部を含む）・静岡県を中心とし、営業時間は8:00〜17:00（日曜・祝日休み）です</li>
-                <li>見積もり・相談・現地調査は無料と案内しています</li>
-                <li>公式サイトにカメムシの駆除の記載はありません（2026年10月18日確認）</li>
+                <li>見積もり・相談・現地調査は無料で、見積もり後に申し込まなくても手数料はかからないと案内しています</li>
+                <li>公式サイトにカメムシの名称の記載はありません。ムカデ・ヤスデ・黒アリのほか、その他の害虫の駆除にも対応し、詳細は問い合わせるよう案内しています（2026年12月25日確認）</li>
               </ul>
             </div>
 
@@ -795,15 +795,15 @@ export default function KamemushiPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応可能な害獣・害虫</th>
-                      <td>シロアリ・ネズミ・ハチ・イタチ・ハクビシン・アライグマ・コウモリ・ハト・ムカデ・ヤスデ・黒アリ ほか（カメムシの記載なし）</td>
+                      <td>シロアリ・ネズミ・ハチ・イタチ・ハクビシン・アライグマ・コウモリ・ハト・ムカデ・ヤスデ・黒アリ・その他の害虫（カメムシの名称の記載なし）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td>公式に記載なし（カメムシの駆除の掲載なし）</td>
+                      <td>金額の記載なし（その他の害虫は要問い合わせ）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td>公式に記載なし（ムカデ対策SCキーパーは機材保証5年）</td>
+                      <td>シロアリ防除は5年間（再発時は無償対応）、ムカデ対策SCキーパーは機材保証5年（ほかの駆除は記載なし）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
@@ -816,7 +816,7 @@ export default function KamemushiPage() {
                   </tbody>
                 </table>
               </div>
-              <p className="text-xs text-gray-600 mt-2">出典：株式会社こだま 公式サイト（https://kankyo-kodama.co.jp/company/ ・ /vermin/ ・ /centipede_sc/） 2026年10月18日確認</p>
+              <p className="text-xs text-gray-600 mt-2">出典：株式会社こだま 公式サイト（https://kankyo-kodama.co.jp/company/ ・ /vermin/ ・ /centipede_sc/ ・ /termite/ ・ /faq/） 2026年12月25日確認</p>
             </div>
 
             <div className="mb-6">
@@ -855,9 +855,9 @@ export default function KamemushiPage() {
               <h4 className="font-bold text-lg text-black mb-3">大洋防疫研究所の特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
                 <li>創業は昭和50年11月です（公式の会社概要）</li>
-                <li>対応エリアは関西・関東・中部（その他地域は要相談）、電話受付は平日9:00〜17:00・土曜9:00〜12:00、施工は24時間年中無休（年末年始除く）です</li>
+                <li>対応エリアは関西・関東・中部（その他地域は要相談）、電話受付・施工とも24時間年中無休（年末年始を除く）です</li>
                 <li>相談・現地調査・見積もりは無料で、見積もり後に追加費用は発生しないと案内しています</li>
-                <li>公式サイトにカメムシの駆除の記載はありません（2026年10月18日確認）</li>
+                <li>公式サイトにカメムシの名称の記載はありません。料金表には「その他の害虫駆除」が11,000円〜（税込）と掲載されています（2026年12月25日確認）</li>
               </ul>
             </div>
 
@@ -879,19 +879,19 @@ export default function KamemushiPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
-                      <td>平日9:00〜17:00・土曜9:00〜12:00（4〜6月は平日・土曜とも9:00〜17:00）</td>
+                      <td>24時間年中無休（年末年始を除く）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応可能な害獣・害虫</th>
-                      <td>ゴキブリ・ネズミ・トコジラミ・シロアリ・ハエ・イタチ・ノミ・ハチ・ハト・アリ・ムカデ・タカラダニ・シバンムシ ほか（カメムシの記載なし）</td>
+                      <td>ゴキブリ・ネズミ・トコジラミ・シロアリ・ハエ・イタチ・ノミ・ハチ・ハト・アリ・ムカデ・タカラダニ・シバンムシ・その他の害虫（カメムシの名称の記載なし）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td>公式に記載なし（カメムシの駆除の掲載なし）</td>
+                      <td>その他の害虫駆除 11,000円〜（税込。カメムシの名称の記載はないため要確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td>シロアリ駆除のみ5年保証（その他の記載なし）</td>
+                      <td>シロアリの駆除は5年保証、トコジラミ・ノミの駆除は最長5年保証（トコジラミの5年保証は公式ホームページからの問い合わせ限定）、イタチ・ハトの封鎖工事は1年保証（その他の害虫は記載なし）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
@@ -904,7 +904,7 @@ export default function KamemushiPage() {
                   </tbody>
                 </table>
               </div>
-              <p className="text-xs text-gray-600 mt-2">出典：大洋防疫研究所 公式サイト（https://taiyouboueki.co.jp/ ・ /info/ ・ /charge_list/ ・ /other/） 2026年10月18日確認</p>
+              <p className="text-xs text-gray-600 mt-2">出典：大洋防疫研究所 公式サイト（https://taiyouboueki.co.jp/ ・ /info/ ・ /charge_list/ ・ /other/ ・ /toko/ ・ /nomi/ ・ /itati/ ・ /hato/ ・ /faq/） 2026年12月25日確認</p>
             </div>
 
             <div className="mb-6">
@@ -945,7 +945,7 @@ export default function KamemushiPage() {
                 <li>福井県内に対応する害虫駆除業者で、設立は昭和48年です（公式の会社概要）</li>
                 <li>営業時間は9:00〜17:00（休業日 土曜・日曜・祝日）です</li>
                 <li>見積もり・相談は無料（土日祝日・夜間の現場調査は有料）と案内しています</li>
-                <li>公式サイトにカメムシの駆除の記載はありません（2026年10月18日確認）</li>
+                <li>公式サイトにカメムシの駆除の記載はありません（2026年12月25日確認）</li>
               </ul>
             </div>
 
@@ -971,7 +971,7 @@ export default function KamemushiPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応可能な害獣・害虫</th>
-                      <td>シロアリ・ゴキブリ・トコジラミ・ハチ・ムカデ・ネズミ・ダニ・ノミ・害獣・ハト（カメムシの記載なし）</td>
+                      <td>シロアリ・ゴキブリ・トコジラミ・ハチ・ムカデ・ネズミ・ダニ・ノミ・害獣・ハト・毛虫・チョウバエ（カメムシの記載なし）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
@@ -992,7 +992,7 @@ export default function KamemushiPage() {
                   </tbody>
                 </table>
               </div>
-              <p className="text-xs text-gray-600 mt-2">出典：株式会社第一環研 公式サイト（https://d-kanken.com/ ・ /company ・ /pest） 2026年10月18日確認</p>
+              <p className="text-xs text-gray-600 mt-2">出典：株式会社第一環研 公式サイト（https://d-kanken.com/ ・ /company ・ /pest ・ /contact） 2026年12月25日確認</p>
             </div>
 
             <div className="mb-6">

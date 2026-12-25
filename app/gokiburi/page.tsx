@@ -215,43 +215,46 @@ export default function GokiburiPage() {
               <tbody>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">対応エリア</th>
-                  <td className="text-center border border-gray-300">全国</td>
-                  <td className="text-center border border-gray-300">全国（一部除く）</td>
-                  <td className="text-center border border-gray-300">関東</td>
-                  <td className="text-center border border-gray-300">全国</td>
-                  <td className="text-center border border-gray-300">関東</td>
+                  <td className="text-center border border-gray-300">要確認</td>
+                  <td className="text-center border border-gray-300">要確認</td>
+                  <td className="text-center border border-gray-300">要確認</td>
+                  <td className="text-center border border-gray-300">要確認</td>
+                  <td className="text-center border border-gray-300">要確認</td>
                   <td className="text-center border border-gray-300">全国</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
-                  <td className="text-center border border-gray-300">6時〜25時</td>
-                  <td className="text-center border border-gray-300">24時間365日</td>
-                  <td className="text-center border border-gray-300">24時間365日</td>
-                  <td className="text-center border border-gray-300">24時間365日</td>
-                  <td className="text-center border border-gray-300">24時間365日</td>
+                  <td className="text-center border border-gray-300">要確認</td>
+                  <td className="text-center border border-gray-300">要確認</td>
+                  <td className="text-center border border-gray-300">要確認</td>
+                  <td className="text-center border border-gray-300">要確認</td>
+                  <td className="text-center border border-gray-300">要確認</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">料金目安</th>
-                  <td className="text-center text-primary font-bold border border-gray-300">4,200円〜</td>
-                  <td className="text-center text-primary font-bold border border-gray-300">初回5,000円</td>
-                  <td className="text-center text-primary font-bold border border-gray-300">5,000円〜</td>
-                  <td className="text-center text-primary font-bold border border-gray-300">8,800円〜</td>
-                  <td className="text-center text-primary font-bold border border-gray-300">12,000円〜</td>
+                  <td className="text-center border border-gray-300">要確認</td>
+                  <td className="text-center border border-gray-300">要確認</td>
+                  <td className="text-center border border-gray-300">要確認</td>
+                  <td className="text-center border border-gray-300">要確認</td>
+                  <td className="text-center border border-gray-300">要確認</td>
                   <td className="text-center text-primary font-bold border border-gray-300">16,500円〜</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">特徴</th>
-                  <td className="text-sm border border-gray-300">年中無休<br/>即日対応可能</td>
-                  <td className="text-sm border border-gray-300">戸建て住宅専用<br/>築10年以上対象<br/>24時間受付</td>
-                  <td className="text-sm border border-gray-300">最短15分到着<br/>即日対応</td>
-                  <td className="text-sm border border-gray-300">年間3万件実績<br/>見積無料<br/>全国対応</td>
-                  <td className="text-sm border border-gray-300">2カ月保証<br/>侵入口封鎖<br/>関東専門</td>
+                  <td className="text-center border border-gray-300">要確認</td>
+                  <td className="text-center border border-gray-300">要確認</td>
+                  <td className="text-center border border-gray-300">要確認</td>
+                  <td className="text-center border border-gray-300">要確認</td>
+                  <td className="text-center border border-gray-300">要確認</td>
                   <td className="text-sm border border-gray-300">加盟店を紹介<br/>保証は加盟店ごとに確認<br/>24時間対応</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          <p className="text-sm text-gray-700 mt-4">
+            「要確認」は、公式サイトを確認できていない業者の項目です（2026年12月25日時点）。対応エリア・受付時間・料金・保証は、依頼する前に業者へ直接ご確認ください。
+          </p>
 
           <h2 className="heading-primary text-center mt-16 mb-8">ゴキブリ駆除業者の詳細</h2>
 
@@ -268,14 +271,12 @@ export default function GokiburiPage() {
             <div className="mb-6">
               <h4 className="font-bold text-lg text-black mb-3">害虫の生活救急車の特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
-                <li>全国対応で即日施工が可能、年中無休</li>
-                <li>低価格での提供を掲げている</li>
+                <li>公式サイトを確認できていません（2026年12月25日時点）。作業を依頼する前に、料金と保証の内容を見積書などの書面で確認してください</li>
               </ul>
             </div>
 
             <div className="text-center mb-6">
               <a href="#" className="btn btn-primary btn-lg">
-                年中無休・通話無料<br />
                 無料相談はこちら
               </a>
             </div>
@@ -287,31 +288,31 @@ export default function GokiburiPage() {
                   <tbody>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応エリア</th>
-                      <td className="bg-white text-black border border-gray-300">全国</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
-                      <td className="bg-white text-black border border-gray-300">6時〜25時・年中無休</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応可能な害虫</th>
-                      <td className="bg-white text-black border border-gray-300">ゴキブリ・シロアリ・ハチなど害虫全般</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td className="bg-white text-black border border-gray-300">4,200円〜</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td className="bg-white text-black border border-gray-300">保証あり（詳細は要確認）</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
-                      <td className="bg-white text-black border border-gray-300">相談・調査・見積もりは無料</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
-                      <td className="bg-white text-black border border-gray-300">現金・銀行振込・クレジットカード</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                   </tbody>
                 </table>
@@ -334,7 +335,6 @@ export default function GokiburiPage() {
 
             <div className="text-center">
               <a href="#" className="btn btn-primary btn-lg">
-                年中無休・通話無料<br />
                 無料相談はこちら
               </a>
             </div>
@@ -353,15 +353,12 @@ export default function GokiburiPage() {
             <div className="mb-6">
               <h4 className="font-bold text-lg text-black mb-3">すまサポの特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
-                <li>戸建て住宅に特化した駆除サービス</li>
-                <li>築10年以上の住宅が対象、初回5,000円からの明確な料金設定</li>
-                <li>24時間365日受付で緊急時にも対応可能</li>
+                <li>公式サイトを確認できていません（2026年12月25日時点）。作業を依頼する前に、料金と保証の内容を見積書などの書面で確認してください</li>
               </ul>
             </div>
 
             <div className="text-center mb-6">
               <a href="#" className="btn btn-primary btn-lg">
-                24時間365日・通話無料<br />
                 無料相談はこちら
               </a>
             </div>
@@ -373,19 +370,19 @@ export default function GokiburiPage() {
                   <tbody>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応エリア</th>
-                      <td className="bg-white text-black border border-gray-300">全国（一部対象外）</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
-                      <td className="bg-white text-black border border-gray-300">24時間365日</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応可能な害虫</th>
-                      <td className="bg-white text-black border border-gray-300">ゴキブリ・シロアリ・ハチなど害虫全般</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td className="bg-white text-black border border-gray-300">初回5,000円</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
@@ -393,11 +390,11 @@ export default function GokiburiPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
-                      <td className="bg-white text-black border border-gray-300">相談・調査・見積もりは無料</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
-                      <td className="bg-white text-black border border-gray-300">現金・銀行振込・クレジットカード</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                   </tbody>
                 </table>
@@ -420,7 +417,6 @@ export default function GokiburiPage() {
 
             <div className="text-center">
               <a href="#" className="btn btn-primary btn-lg">
-                24時間365日・通話無料<br />
                 無料相談はこちら
               </a>
             </div>
@@ -439,14 +435,12 @@ export default function GokiburiPage() {
             <div className="mb-6">
               <h4 className="font-bold text-lg text-black mb-3">害虫獣SOSの特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
-                <li>関東エリアに特化した駆除専門業者</li>
-                <li>最短15分での到着を実現、緊急時の対応に強み</li>
+                <li>公式サイトを確認できていません（2026年12月25日時点）。作業を依頼する前に、料金と保証の内容を見積書などの書面で確認してください</li>
               </ul>
             </div>
 
             <div className="text-center mb-6">
               <a href="#" className="btn btn-primary btn-lg">
-                24時間365日・通話無料<br />
                 無料相談はこちら
               </a>
             </div>
@@ -458,19 +452,19 @@ export default function GokiburiPage() {
                   <tbody>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応エリア</th>
-                      <td className="bg-white text-black border border-gray-300">関東（東京・神奈川・千葉・埼玉）</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
-                      <td className="bg-white text-black border border-gray-300">24時間365日</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応可能な害虫</th>
-                      <td className="bg-white text-black border border-gray-300">ゴキブリ・シロアリ・ハチなど害虫全般</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td className="bg-white text-black border border-gray-300">5,000円〜</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
@@ -478,11 +472,11 @@ export default function GokiburiPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
-                      <td className="bg-white text-black border border-gray-300">相談・調査・見積もりは無料</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
-                      <td className="bg-white text-black border border-gray-300">現金・銀行振込・クレジットカード</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                   </tbody>
                 </table>
@@ -505,7 +499,6 @@ export default function GokiburiPage() {
 
             <div className="text-center">
               <a href="#" className="btn btn-primary btn-lg">
-                24時間365日・通話無料<br />
                 無料相談はこちら
               </a>
             </div>
@@ -524,15 +517,12 @@ export default function GokiburiPage() {
             <div className="mb-6">
               <h4 className="font-bold text-lg text-black mb-3">害虫駆除屋の特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
-                <li>年間3万件以上の施工実績を誇る大手駆除業者</li>
-                <li>全国対応で見積もりは無料</li>
-                <li>経験にもとづく施工</li>
+                <li>公式サイトを確認できていません（2026年12月25日時点）。作業を依頼する前に、料金と保証の内容を見積書などの書面で確認してください</li>
               </ul>
             </div>
 
             <div className="text-center mb-6">
               <a href="#" className="btn btn-primary btn-lg">
-                24時間365日・通話無料<br />
                 無料相談はこちら
               </a>
             </div>
@@ -544,19 +534,19 @@ export default function GokiburiPage() {
                   <tbody>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応エリア</th>
-                      <td className="bg-white text-black border border-gray-300">全国</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
-                      <td className="bg-white text-black border border-gray-300">24時間365日</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応可能な害虫</th>
-                      <td className="bg-white text-black border border-gray-300">ゴキブリ・シロアリ・ハチなど害虫全般</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td className="bg-white text-black border border-gray-300">8,800円〜</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
@@ -564,11 +554,11 @@ export default function GokiburiPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
-                      <td className="bg-white text-black border border-gray-300">相談・調査・見積もりは無料</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
-                      <td className="bg-white text-black border border-gray-300">現金・銀行振込・クレジットカード</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                   </tbody>
                 </table>
@@ -591,7 +581,6 @@ export default function GokiburiPage() {
 
             <div className="text-center">
               <a href="#" className="btn btn-primary btn-lg">
-                24時間365日・通話無料<br />
                 無料相談はこちら
               </a>
             </div>
@@ -610,15 +599,12 @@ export default function GokiburiPage() {
             <div className="mb-6">
               <h4 className="font-bold text-lg text-black mb-3">リベルタコントロールの特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
-                <li>関東エリアに特化した駆除専門業者</li>
-                <li>2カ月間の再発防止保証付き</li>
-                <li>侵入口の封鎖を含めた再発防止策を提供</li>
+                <li>公式サイトを確認できていません（2026年12月25日時点）。作業を依頼する前に、料金と保証の内容を見積書などの書面で確認してください</li>
               </ul>
             </div>
 
             <div className="text-center mb-6">
               <a href="#" className="btn btn-primary btn-lg">
-                24時間365日・通話無料<br />
                 無料相談はこちら
               </a>
             </div>
@@ -630,31 +616,31 @@ export default function GokiburiPage() {
                   <tbody>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応エリア</th>
-                      <td className="bg-white text-black border border-gray-300">関東（東京・神奈川・千葉・埼玉）</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
-                      <td className="bg-white text-black border border-gray-300">24時間365日</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応可能な害虫</th>
-                      <td className="bg-white text-black border border-gray-300">ゴキブリ・シロアリ・ハチなど害虫全般</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td className="bg-white text-black border border-gray-300">12,000円〜</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td className="bg-white text-black border border-gray-300">2カ月間の再発防止保証</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
-                      <td className="bg-white text-black border border-gray-300">相談・調査・見積もりは無料</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
-                      <td className="bg-white text-black border border-gray-300">現金・銀行振込・クレジットカード</td>
+                      <td className="bg-white text-black border border-gray-300">要確認</td>
                     </tr>
                   </tbody>
                 </table>
@@ -677,7 +663,6 @@ export default function GokiburiPage() {
 
             <div className="text-center">
               <a href="#" className="btn btn-primary btn-lg">
-                24時間365日・通話無料<br />
                 無料相談はこちら
               </a>
             </div>

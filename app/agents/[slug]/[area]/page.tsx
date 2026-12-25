@@ -357,7 +357,7 @@ export default async function BrandAreaPage({ params }: Props) {
                     {b.price.listedPrice}
                   </span>
                 </p>
-              ) : (
+              ) : b.price.pricedInText ? null : (
                 <p className="rounded-xl bg-slate-100 p-4 text-slate-700 leading-relaxed mb-3">
                   公式サイトに金額の掲示はありません（無料見積もり）。編集部が確認した範囲では、{b.brandName}
                   の公式サイトに駆除料金の具体的な金額は掲示されていません。
