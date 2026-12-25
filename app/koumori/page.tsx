@@ -256,7 +256,7 @@ export default function KoumoriPage() {
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">料金目安</th>
                   <td className="text-center text-primary font-bold border border-gray-300">25,000円〜</td>
-                  <td className="text-center text-primary font-bold border border-gray-300">7,880円〜</td>
+                  <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
                   <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
                   <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
                   <td className="text-center text-primary font-bold border border-gray-300">28,600円〜</td>
@@ -381,7 +381,6 @@ export default function KoumoriPage() {
               <h4 className="font-bold text-lg text-black mb-3">害獣駆除のROYの特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
                 <li>一級建築士事務所として建物構造を踏まえた施工</li>
-                <li>7,880円からの料金設定</li>
                 <li>最短即日対応</li>
               </ul>
             </div>
@@ -412,7 +411,7 @@ export default function KoumoriPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td className="bg-white text-black border border-gray-300">7,880円〜</td>
+                      <td className="bg-white text-black border border-gray-300">要見積もり（公式サイトに金額の記載なし。2026年12月25日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
