@@ -163,7 +163,7 @@ export default function TermiteSaitamaCityPage() {
                   <td className="text-center border border-gray-300">全国（北海道・沖縄除く）</td>
                   <td className="text-center border border-gray-300">全国（一部不可）</td>
                   <td className="text-center border border-gray-300">関東・関西・東海・中国・九州</td>
-                  <td className="text-center border border-gray-300">全国</td>
+                  <td className="text-center border border-gray-300">関東6都県を中心</td>
                   <td className="text-center border border-gray-300">関東・関西・東海・中国・四国</td>
                   <td className="text-center border border-gray-300">全国</td>
                   <td className="text-center border border-gray-300">関東・東北・関西・東海・北陸・中国・九州</td>
@@ -176,7 +176,7 @@ export default function TermiteSaitamaCityPage() {
                   <td className="text-center border border-gray-300">24時間365日</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
-                  <td className="text-center border border-gray-300">記載なし</td>
+                  <td className="text-center border border-gray-300">8:00〜20:00（年中無休）</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
@@ -189,9 +189,9 @@ export default function TermiteSaitamaCityPage() {
                   <td className="text-center text-primary font-bold border border-gray-300">シロアリ 1,980円/㎡〜（税込）</td>
                   <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
                   <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
-                  <td className="text-center text-primary font-bold border border-gray-300">22,000円〜</td>
+                  <td className="text-center text-primary font-bold border border-gray-300">2,566円/㎡</td>
                   <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
-                  <td className="text-center text-primary font-bold border border-gray-300">22,000円〜</td>
+                  <td className="text-center text-primary font-bold border border-gray-300">1,320円〜/㎡</td>
                   <td className="text-center text-primary font-bold border border-gray-300">状況により変動</td>
                   <td className="text-center text-primary font-bold border border-gray-300">10,000円〜</td>
                   <td className="text-center text-primary font-bold border border-gray-300">施工業者による</td>
@@ -202,7 +202,7 @@ export default function TermiteSaitamaCityPage() {
                   <td className="text-sm border border-gray-300">最長5年保証</td>
                   <td className="text-sm border border-gray-300">最長5年保証</td>
                   <td className="text-sm border border-gray-300">最長10年保証</td>
-                  <td className="text-sm border border-gray-300">最長2年保証</td>
+                  <td className="text-sm border border-gray-300">5年保証</td>
                   <td className="text-sm border border-gray-300">最長10年保証</td>
                   <td className="text-sm border border-gray-300">施工業者による</td>
                   <td className="text-sm border border-gray-300">最長10年保証</td>
@@ -470,7 +470,7 @@ export default function TermiteSaitamaCityPage() {
             <div className="mb-6">
               <h4 className="font-bold text-lg text-black mb-3">サンキョークリーンサービスの特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
-                <li>創業28年の業者</li>
+                <li>1997年4月設立、東京都江東区の業者</li>
                 <li>日本ペストコントロール協会加盟</li>
               </ul>
             </div>
@@ -489,23 +489,23 @@ export default function TermiteSaitamaCityPage() {
                   <tbody>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応エリア</th>
-                      <td className="bg-white text-black border border-gray-300">全国</td>
+                      <td className="bg-white text-black border border-gray-300">東京都・神奈川県・千葉県・埼玉県・茨城県・栃木県を中心（一部地域・建物条件により異なる）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
-                      <td className="bg-white text-black border border-gray-300">要確認</td>
+                      <td className="bg-white text-black border border-gray-300">年中無休 8:00〜20:00</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応可能な害虫・害獣</th>
-                      <td className="bg-white text-black border border-gray-300">シロアリ・ハチ・ゴキブリ・ネズミ・コウモリなど全般</td>
+                      <td className="bg-white text-black border border-gray-300">シロアリ・ネズミ・ゴキブリ・ダニ・ハチ・毛虫など</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td className="bg-white text-black border border-gray-300">22,000円〜</td>
+                      <td className="bg-white text-black border border-gray-300">シロアリ駆除工事 2,566円/㎡（税込。1階床面積が10坪未満の場合は10坪の料金。公式の料金表、2026年12月25日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td className="bg-white text-black border border-gray-300">最長2年保証</td>
+                      <td className="bg-white text-black border border-gray-300">5年間（施工後1・3・5年目に無料の定期点検）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
@@ -513,7 +513,7 @@ export default function TermiteSaitamaCityPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
-                      <td className="bg-white text-black border border-gray-300">現金・銀行振込・クレジットカード</td>
+                      <td className="bg-white text-black border border-gray-300">銀行振込・現金・クレジットカード・PayPay（カードとPayPayは工事当日または工事期間中の支払い）</td>
                     </tr>
                   </tbody>
                 </table>
@@ -655,11 +655,11 @@ export default function TermiteSaitamaCityPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応可能な害虫・害獣</th>
-                      <td className="bg-white text-black border border-gray-300">シロアリ・ハチ・ゴキブリ・ネズミ・コウモリなど全般</td>
+                      <td className="bg-white text-black border border-gray-300">ゴキブリ・シロアリ・ハチ・クロアリ・ノミ・ダニ・トコジラミ・ムカデ・ヤスデなど</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td className="bg-white text-black border border-gray-300">22,000円〜</td>
+                      <td className="bg-white text-black border border-gray-300">シロアリ 1,320円〜/㎡（税込。公式の料金表、2026年12月13日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
@@ -667,11 +667,11 @@ export default function TermiteSaitamaCityPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
-                      <td className="bg-white text-black border border-gray-300">相談・調査・見積もりは無料</td>
+                      <td className="bg-white text-black border border-gray-300">無料（エリア・加盟店・現場の状況により、事前確認のうえで費用がかかる場合あり）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
-                      <td className="bg-white text-black border border-gray-300">現金・銀行振込・クレジットカード</td>
+                      <td className="bg-white text-black border border-gray-300">クレジットカード可（一部の加盟店・エリアでは使えない場合あり）。ほかの方法は加盟店に確認</td>
                     </tr>
                   </tbody>
                 </table>

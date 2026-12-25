@@ -508,7 +508,7 @@ export default function ShiroariPage() {
             <div className="mb-6">
               <h4 className="font-bold text-lg text-black mb-3">サンキョークリーンサービスの特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
-                <li>創業28年、自社施工を行う業者</li>
+                <li>1997年4月設立、自社スタッフが施工する業者</li>
                 <li>駆除を担当するスタッフのプロフィールや保有資格、施工事例や口コミを多数掲載</li>
                 <li>日本ペストコントロール協会と日本しろあり対策協会の両方に加盟</li>
               </ul>
@@ -536,7 +536,7 @@ export default function ShiroariPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応可能な害獣・害虫</th>
-                      <td>シロアリ専門</td>
+                      <td>シロアリ・ネズミ・ゴキブリ・ダニ・ハチ・毛虫など</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
@@ -552,7 +552,7 @@ export default function ShiroariPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
-                      <td>現金・銀行振込・クレジットカード</td>
+                      <td>銀行振込・現金・クレジットカード・PayPay</td>
                     </tr>
                   </tbody>
                 </table>

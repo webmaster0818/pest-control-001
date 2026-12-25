@@ -438,7 +438,7 @@ export default function AraigumaPage() {
                   <td className="text-center border border-gray-300">全国（北海道・沖縄除く）</td>
                   <td className="text-center border border-gray-300">全国（一部不可）</td>
                   <td className="text-center border border-gray-300">関東・関西・東海・中国・九州</td>
-                  <td className="text-center border border-gray-300">全国</td>
+                  <td className="text-center border border-gray-300">関東6都県を中心</td>
                   <td className="text-center border border-gray-300">関東・関西・東海・中国・四国</td>
                   <td className="text-center border border-gray-300">全国</td>
                   <td className="text-center border border-gray-300">関東・東北・関西・東海・北陸・中国・九州</td>
@@ -449,7 +449,7 @@ export default function AraigumaPage() {
                   <td className="text-center border border-gray-300">24時間365日</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
-                  <td className="text-center border border-gray-300">要確認</td>
+                  <td className="text-center border border-gray-300">8:00〜20:00（年中無休）</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
@@ -460,9 +460,9 @@ export default function AraigumaPage() {
                   <td className="text-center text-primary font-bold border border-gray-300">25,000円〜</td>
                   <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
                   <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
-                  <td className="text-center text-primary font-bold border border-gray-300">22,000円〜</td>
                   <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
-                  <td className="text-center text-primary font-bold border border-gray-300">22,000円〜</td>
+                  <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
+                  <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
                   <td className="text-center text-primary font-bold border border-gray-300">状況により変動</td>
                   <td className="text-center text-primary font-bold border border-gray-300">10,000円〜</td>
                 </tr>
@@ -471,7 +471,7 @@ export default function AraigumaPage() {
                   <td className="text-sm border border-gray-300">最長10年保証</td>
                   <td className="text-sm border border-gray-300">最長5年保証</td>
                   <td className="text-sm border border-gray-300">最長10年保証</td>
-                  <td className="text-sm border border-gray-300">最長2年保証</td>
+                  <td className="text-sm border border-gray-300">見積もり時に確認</td>
                   <td className="text-sm border border-gray-300">最長10年保証</td>
                   <td className="text-sm border border-gray-300">施工業者による</td>
                   <td className="text-sm border border-gray-300">最長10年保証</td>
@@ -753,9 +753,9 @@ export default function AraigumaPage() {
             <div className="mb-6">
               <h4 className="font-bold text-lg text-black mb-3">サンキョークリーンサービスの特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
-                <li>創業28年の業者</li>
+                <li>1997年4月設立、東京都江東区の業者</li>
                 <li>日本ペストコントロール協会加盟</li>
-                <li>全国対応で地域を問わず利用可能</li>
+                <li>関東の6都県を中心に対応</li>
               </ul>
             </div>
 
@@ -773,23 +773,23 @@ export default function AraigumaPage() {
                   <tbody>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応エリア</th>
-                      <td className="bg-white text-black border border-gray-300">全国</td>
+                      <td className="bg-white text-black border border-gray-300">東京都・神奈川県・千葉県・埼玉県・茨城県・栃木県を中心（一部地域・建物条件により異なる）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
-                      <td className="bg-white text-black border border-gray-300">要確認</td>
+                      <td className="bg-white text-black border border-gray-300">年中無休 8:00〜20:00</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応可能な害獣</th>
-                      <td className="bg-white text-black border border-gray-300">ネズミ・コウモリ・イタチなど害獣全般</td>
+                      <td className="bg-white text-black border border-gray-300">ネズミ・シロアリ・害虫のメニューを掲載。アライグマへの対応は問い合わせ時に確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td className="bg-white text-black border border-gray-300">22,000円〜</td>
+                      <td className="bg-white text-black border border-gray-300">要見積もり（公式の料金表にアライグマの記載なし。2026年12月25日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td className="bg-white text-black border border-gray-300">最長2年保証</td>
+                      <td className="bg-white text-black border border-gray-300">見積もり時に確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
@@ -797,7 +797,7 @@ export default function AraigumaPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
-                      <td className="bg-white text-black border border-gray-300">現金・銀行振込・クレジットカード</td>
+                      <td className="bg-white text-black border border-gray-300">銀行振込・現金・クレジットカード・PayPay（カードとPayPayは工事当日または工事期間中の支払い）</td>
                     </tr>
                   </tbody>
                 </table>
@@ -951,7 +951,7 @@ export default function AraigumaPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td className="bg-white text-black border border-gray-300">22,000円〜</td>
+                      <td className="bg-white text-black border border-gray-300">要見積もり</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>

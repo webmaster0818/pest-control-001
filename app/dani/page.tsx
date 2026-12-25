@@ -287,7 +287,7 @@ export default function DaniPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td>公式サイトに記載なし</td>
+                      <td>ダニ防除の保証は見積もり時に確認</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
@@ -295,7 +295,7 @@ export default function DaniPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
-                      <td>公式サイトに記載なし</td>
+                      <td>銀行振込・現金・クレジットカード・PayPay（公式の料金表のページ、2026年12月25日確認）</td>
                     </tr>
                   </tbody>
                 </table>
