@@ -267,7 +267,7 @@ export default function KoumoriPage() {
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
                   <td className="text-sm border border-gray-300">最長5年保証</td>
-                  <td className="text-sm border border-gray-300">最長5年保証</td>
+                  <td className="text-sm border border-gray-300">シロアリ5年（ネズミ・ハクビシンは最長5年）</td>
                   <td className="text-sm border border-gray-300">最長10年保証</td>
                   <td className="text-sm border border-gray-300">最長10年保証</td>
                   <td className="text-sm border border-gray-300">施工業者による</td>
@@ -381,7 +381,7 @@ export default function KoumoriPage() {
               <h4 className="font-bold text-lg text-black mb-3">害獣駆除のROYの特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
                 <li>一級建築士事務所として建物構造を踏まえた施工</li>
-                <li>最短即日対応</li>
+                <li>駆除から修繕まで自社で対応</li>
               </ul>
             </div>
 
@@ -415,7 +415,7 @@ export default function KoumoriPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td className="bg-white text-black border border-gray-300">最長5年保証</td>
+                      <td className="bg-white text-black border border-gray-300">シロアリは5年。ネズミ・ハクビシンは最低3か月、作業内容により最長5年（公式サイト、2026年12月28日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>

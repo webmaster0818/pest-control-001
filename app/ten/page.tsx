@@ -397,7 +397,7 @@ export default function TenPage() {
                   <td className="text-center border border-gray-300">関東・関西・東海・中国・四国</td>
                   <td className="text-center border border-gray-300">全国</td>
                   <td className="text-center border border-gray-300">関東・東北・関西・東海・北陸・中国・九州</td>
-                  <td className="text-center border border-gray-300">関東・東海・関西・中国・九州</td>
+                  <td className="text-center border border-gray-300">東京・神奈川・埼玉・千葉（一部の市区を除く）</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
@@ -408,7 +408,7 @@ export default function TenPage() {
                   <td className="text-center border border-gray-300">24時間365日</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
-                  <td className="text-center border border-gray-300">要確認</td>
+                  <td className="text-center border border-gray-300">9:00〜21:00（不定休）</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">料金目安</th>
@@ -419,18 +419,18 @@ export default function TenPage() {
                   <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
                   <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
                   <td className="text-center text-primary font-bold border border-gray-300">状況により変動</td>
-                  <td className="text-center text-primary font-bold border border-gray-300">10,000円〜</td>
+                  <td className="text-center text-primary font-bold border border-gray-300">作業例 4,980円〜</td>
                 </tr>
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
                   <td className="text-sm border border-gray-300">最長5年保証</td>
-                  <td className="text-sm border border-gray-300">最長5年保証</td>
+                  <td className="text-sm border border-gray-300">シロアリ5年（ネズミ・ハクビシンは最長5年）</td>
                   <td className="text-sm border border-gray-300">最長10年保証</td>
                   <td className="text-sm border border-gray-300">見積もり時に確認</td>
                   <td className="text-sm border border-gray-300">最長10年保証</td>
                   <td className="text-sm border border-gray-300">施工業者による</td>
                   <td className="text-sm border border-gray-300">最長10年保証</td>
-                  <td className="text-sm border border-gray-300">最長5年保証</td>
+                  <td className="text-sm border border-gray-300">最長5年（無料アフターフォロー）</td>
                 </tr>
               </tbody>
             </table>
@@ -538,7 +538,7 @@ export default function TenPage() {
               <h4 className="font-bold text-lg text-black mb-3">害獣駆除のROYの特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
                 <li>24時間365日受付</li>
-                <li>最長5年保証</li>
+                <li>作業内容により最長5年のアフターメンテナンス（ネズミ・ハクビシン）</li>
               </ul>
             </div>
 
@@ -572,7 +572,7 @@ export default function TenPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td className="bg-white text-black border border-gray-300">最長5年保証</td>
+                      <td className="bg-white text-black border border-gray-300">シロアリは5年。ネズミ・ハクビシンは最低3か月、作業内容により最長5年（公式サイト、2026年12月28日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
@@ -1039,7 +1039,7 @@ export default function TenPage() {
             <div className="mb-6">
               <h4 className="font-bold text-lg text-black mb-3">ラッターの特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
-                <li>累計3万件以上の実績</li>
+                <li>ネズミ駆除の専門業者</li>
                 <li>最短10分で対応</li>
                 <li>経験のあるスタッフによる施工</li>
               </ul>
@@ -1047,7 +1047,7 @@ export default function TenPage() {
 
             <div className="text-center mb-6">
               <a href="#" className="btn btn-primary btn-lg">
-                年中無休・通話無料<br />
+                9:00〜21:00受付・不定休<br />
                 無料相談はこちら
               </a>
             </div>
@@ -1059,23 +1059,23 @@ export default function TenPage() {
                   <tbody>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応エリア</th>
-                      <td className="bg-white text-black border border-gray-300">関東・東海・関西・中国・九州</td>
+                      <td className="bg-white text-black border border-gray-300">東京・神奈川・埼玉・千葉（埼玉県のほかは、対応する市区の指定あり）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
-                      <td className="bg-white text-black border border-gray-300">要確認</td>
+                      <td className="bg-white text-black border border-gray-300">9:00〜21:00（不定休）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応可能な害獣</th>
-                      <td className="bg-white text-black border border-gray-300">ネズミ・コウモリ・イタチなど害獣全般</td>
+                      <td className="bg-white text-black border border-gray-300">ネズミ（ほかの害獣も相談可。害虫の駆除は公式サイトに記載なし）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td className="bg-white text-black border border-gray-300">10,000円〜</td>
+                      <td className="bg-white text-black border border-gray-300">基本料金なし。作業例は4,980円〜18,000円（公式サイト、2026年12月28日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
-                      <td className="bg-white text-black border border-gray-300">最長5年保証</td>
+                      <td className="bg-white text-black border border-gray-300">最長5年の無料アフターフォロー（年2回の無料点検つき）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
@@ -1083,7 +1083,7 @@ export default function TenPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
-                      <td className="bg-white text-black border border-gray-300">現金・銀行振込・クレジットカード</td>
+                      <td className="bg-white text-black border border-gray-300">公式サイトに記載なし</td>
                     </tr>
                   </tbody>
                 </table>
