@@ -183,7 +183,7 @@ export default function TermiteOsakaPage() {
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
                   <td className="text-center border border-gray-300">24時間365日</td>
-                  <td className="text-center border border-gray-300">24時間365日</td>
+                  <td className="text-center border border-gray-300">24時間</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
                   <td className="text-center border border-gray-300">24時間365日</td>
@@ -195,7 +195,7 @@ export default function TermiteOsakaPage() {
                 <tr>
                   <th className="bg-gray-800 text-white border border-gray-300">料金目安</th>
                   <td className="text-center text-primary font-bold border border-gray-300">シロアリ 1,980円/㎡〜（税込）</td>
-                  <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
+                  <td className="text-center text-primary font-bold border border-gray-300">約1,320円/㎡〜（概算）</td>
                   <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
                   <td className="text-center text-primary font-bold border border-gray-300">要見積もり</td>
                   <td className="text-center text-primary font-bold border border-gray-300">1,320円〜/㎡</td>
@@ -322,7 +322,7 @@ export default function TermiteOsakaPage() {
 
             <div className="text-center mb-6">
               <a href="#" className="btn btn-primary btn-lg">
-                24時間365日・通話無料<br />
+                24時間受付・通話無料<br />
                 無料相談はこちら
               </a>
             </div>
@@ -338,7 +338,7 @@ export default function TermiteOsakaPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">電話受付時間</th>
-                      <td className="bg-white text-black border border-gray-300">24時間365日</td>
+                      <td className="bg-white text-black border border-gray-300">24時間</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">対応可能な害虫・害獣</th>
@@ -346,7 +346,7 @@ export default function TermiteOsakaPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">駆除最低料金</th>
-                      <td className="bg-white text-black border border-gray-300">要見積もり（公式サイトに金額の記載なし。2026年12月25日確認）</td>
+                      <td className="bg-white text-black border border-gray-300">約1,320円/㎡〜（税込・概算。公式サイト、2026年12月29日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">保証期間</th>
@@ -354,11 +354,11 @@ export default function TermiteOsakaPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">無料診断の有無</th>
-                      <td className="bg-white text-black border border-gray-300">要確認（公式サイトに無料の記載なし。2026年12月25日確認）</td>
+                      <td className="bg-white text-black border border-gray-300">調査は無料（公式サイト、2026年12月29日確認）</td>
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
-                      <td className="bg-white text-black border border-gray-300">現金・銀行振込・クレジットカード</td>
+                      <td className="bg-white text-black border border-gray-300">駆除のページに記載なし（水まわりの工事は現金・クレジットカード・銀行振込。公式サイト、2026年12月29日確認）</td>
                     </tr>
                   </tbody>
                 </table>
@@ -376,7 +376,7 @@ export default function TermiteOsakaPage() {
 
             <div className="text-center">
               <a href="#" className="btn btn-primary btn-lg">
-                24時間365日・通話無料<br />
+                24時間受付・通話無料<br />
                 無料相談はこちら
               </a>
             </div>
@@ -872,14 +872,12 @@ export default function TermiteOsakaPage() {
               <h4 className="font-bold text-lg text-black mb-3">ダスキンの特徴</h4>
               <ul className="list-disc list-inside space-y-2 text-gray-900">
                 <li>東証上場企業のFC加盟店</li>
-                <li>社内ライセンスを取得したスタッフが施工</li>
                 <li>大手ブランドによるサービス</li>
               </ul>
             </div>
 
             <div className="text-center mb-6">
               <a href="#" className="btn btn-primary btn-lg">
-                年中無休・通話無料<br />
                 無料相談はこちら
               </a>
             </div>
@@ -915,7 +913,7 @@ export default function TermiteOsakaPage() {
                     </tr>
                     <tr>
                       <th className="bg-gray-800 text-white border border-gray-300">支払い方法</th>
-                      <td className="bg-white text-black border border-gray-300">現金・銀行振込・クレジットカード</td>
+                      <td className="bg-white text-black border border-gray-300">要確認（依頼先の店舗に確認）</td>
                     </tr>
                   </tbody>
                 </table>
@@ -933,7 +931,6 @@ export default function TermiteOsakaPage() {
 
             <div className="text-center">
               <a href="#" className="btn btn-primary btn-lg">
-                年中無休・通話無料<br />
                 無料相談はこちら
               </a>
             </div>
