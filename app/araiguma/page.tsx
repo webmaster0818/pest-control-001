@@ -48,7 +48,7 @@ const SOURCES = {
 
 type SourceKey = keyof typeof SOURCES;
 
-function Cite({ ids }: { ids: SourceKey[] }) {
+function Cite({ ids, checked = "2026年10月17日" }: { ids: SourceKey[]; checked?: string }) {
   return (
     <p className="text-xs text-gray-500 mt-3">
       出典：
@@ -60,7 +60,7 @@ function Cite({ ids }: { ids: SourceKey[] }) {
           </a>
         </span>
       ))}
-      （2026年10月17日確認）
+      （{checked}確認）
     </p>
   );
 }
@@ -1305,6 +1305,7 @@ export default function AraigumaPage() {
                   <li key={idx}>
                     <h3 className="font-bold text-lg">{idx + 1}. {item.title}</h3>
                     <p className="text-gray-700 mt-1">{item.description}</p>
+                    {idx === 0 && <Cite ids={["env_tebiki"]} checked="2026年12月29日" />}
                   </li>
                 ))}
               </ol>
