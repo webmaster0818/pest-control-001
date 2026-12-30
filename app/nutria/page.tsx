@@ -22,7 +22,7 @@ export default function NutriaPage() {
         { label: g.parent.label, href: g.parent.href },
         { label: g.h1 },
       ]}
-      sourceNote="次の公的機関・自治体の公式ページと資料"
+      sourceNote="次の公的機関・自治体の公式ページと資料（環境省の分布の資料は2026年12月30日）"
     />
   );
 }

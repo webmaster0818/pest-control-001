@@ -12,6 +12,7 @@ const D3 = "2026-12-15";
 const D4 = "2026-12-16";
 const D5 = "2026-12-17";
 const D6 = "2026-12-22";
+const D7 = "2026-12-30";
 
 export const pestHubs: GuideArticle[] = [
   // ───────────────────────────── チャタテムシ
@@ -1177,8 +1178,8 @@ export const pestHubs: GuideArticle[] = [
         heading: "本・壁紙・衣類を守るための確認点",
         items: [
           "本や書類は、押入れなどの暗く湿った場所に置いたままにしないようにします。札幌市は、シミが書籍や壁紙のノリを食べると説明しています。",
-          "衣類・絵画・乾燥食品も食べることがあります（札幌市）。しまい込んだ物は、ときどき出して状態を確かめます。",
-          "東京都によると、糊づけされた壁紙や布などを食害することがあります。壁紙の継ぎ目やはがれかけた部分の周りで見かけた場合は、その周辺の湿気を確かめます。",
+          "衣類・絵画・乾燥食品も食べることがあります（札幌市）。",
+          "東京都によると、糊づけされた壁紙や布などを食害することがあります。",
         ],
         sourceIds: ["sapporo", "tokyo"],
       },
@@ -1186,8 +1187,7 @@ export const pestHubs: GuideArticle[] = [
         id: "consult",
         heading: "相談先",
         paras: [
-          "札幌市は、保健所や各区保健センターで虫やネズミの対処方法や駆除方法などの助言を行っていると案内しています（2026年12月15日確認）。ほかの自治体でも、保健所の環境衛生の担当が相談を受け付けている場合があります。",
-          "虫の種類が分からない場合は、見つけた虫の写真を撮っておくと相談の際に役立ちます。チャタテムシなど、同じ場所に出やすいほかの小さな虫と区別するためです。",
+          "札幌市は、保健所や各区保健センターで虫やネズミの対処方法や駆除方法などの助言を行っていると案内しています（2026年12月15日確認）。",
         ],
         sourceIds: ["sapporoTaisho"],
       },
@@ -2832,7 +2832,7 @@ export const pestHubs: GuideArticle[] = [
           ],
         },
         after: [
-          "国立環境研究所の侵入生物データベースでは、定着した地域として福島県・埼玉県と、福井県・岐阜県・静岡県以西の17府県が挙げられています。水辺がない場所では生息しにくい動物です（農林水産省）。屋根裏の物音や糞で困っている場合は、ネズミ、ハクビシン、アライグマなど別の動物の可能性が高くなります。",
+          "国立環境研究所の侵入生物データベースでは、定着した地域として福島県・埼玉県と、福井県・岐阜県・静岡県以西の17府県が挙げられています。水辺がない場所では生息しにくい動物です（農林水産省）。",
         ],
         sourceIds: ["maff", "nies", "tottori"],
       },
@@ -2862,6 +2862,8 @@ export const pestHubs: GuideArticle[] = [
           rows: [
             ["必要な申請", "捕獲許可の申請と、捕獲箱の貸出しの申請の2つ"],
             ["申請できる人", "町内会長など地域団体の代表者、近隣3世帯以上で同意した人、農作物の被害を受けている農業者など。自宅の庭など第三者が自由に入れない場所に置く場合、近隣の同意は不要"],
+            ["貸出しの条件", "申請者の住所と捕獲する場所の両方が名古屋市内にあること。捕獲箱の運搬、管理、餌の入れ替えは申請者が行う"],
+            ["申請の方法", "窓口と郵送のほか、2026年4月1日からオンラインでも申請できる。許可証と捕獲箱は窓口で受け取る"],
             ["貸出しの期間", "貸出しの日から2か月"],
             ["捕獲した後", "貸し出した捕獲箱で捕獲された場合は、市が回収する"],
             ["業者に頼む場合", "愛知県ペストコントロール協会の加盟業者が申請と捕獲を行う。有料"],
@@ -2886,25 +2888,28 @@ export const pestHubs: GuideArticle[] = [
           ],
         },
         after: [
-          "水路からの上がり口に近い場所ほど、苗の被害が出やすくなります。田植え直後は特に注意が必要です。捕獲だけで長期間減らすことは難しく、岡山県で2年間に約5,000頭を捕獲した例でも、半年もたたずに効果が薄れた地域が大半でした（農林水産省）。",
+          "水田では、田植え直後の苗と出穂の時期の稲が食べられます。苗は、侵入経路に近い位置から食べられることが多いとされています。大規模に捕獲しても効果は長続きしにくく、岡山県で2年間に約5,000頭を捕獲した例では、効果が半年もたない地域が大半でした。一方、植えたばかりの苗を守るといった期間を限った目的であれば、捕獲の効果を見込めるとされています（農林水産省）。",
           "あわせて、水辺の草を刈り、収穫しない野菜や生ごみを畑に残さないようにします（鳥取県）。ピーマンやネギ類など、においの強い作物は被害に遭いにくいとされています（農林水産省）。",
         ],
         sourceIds: ["maff", "tottori"],
       },
     ],
     faqs: [
-      { q: "ヌートリアを見かけたら通報が必要ですか。", a: "名古屋市は、目撃だけであればそのまま見守るよう案内しています。畑や庭の被害がある場合は、都市農業課への相談が案内されています。お住まいの自治体の案内もご確認ください（2026年12月16日確認）。", sourceId: "nagoyaqa" },
-      { q: "捕まえたヌートリアを遠くの川に放してもよいですか。", a: "できません。特定外来生物は、生きたままの運搬と、野外に放すことが原則として禁止されています（2026年12月16日確認）。", sourceId: "envgairai" },
-      { q: "ヌートリアは家の中に入りますか。", a: "農林水産省のマニュアルでは、国内の被害はほぼ農業被害に限られるとされています。近年は、用水路やため池の堤に穴を開ける被害も出ています（2026年12月16日確認）。", sourceId: "maff" },
+      { q: "ヌートリアを見かけたら通報が必要ですか。", a: "名古屋市は、目撃だけであればそのまま見守るよう案内しています。畑や庭の被害がある場合は、都市農業課への相談が案内されています。お住まいの自治体の案内もご確認ください（2026年12月30日確認）。", sourceId: "nagoyaqa" },
+      { q: "捕まえたヌートリアを遠くの川に放してもよいですか。", a: "できません。特定外来生物は、生きたままの運搬と、野外に放すことが原則として禁止されています（2026年12月30日確認）。", sourceId: "envgairai" },
+      { q: "ヌートリアは人に危険ですか。", a: "農林水産省のマニュアルは、ヌートリアの性質を温和と説明しています。被害として挙げているのは農業被害と、用水路やため池の堤に穴を開けられる被害で、人への被害には触れていません。危険がないと示した資料ではないため、見かけた場合は、名古屋市の案内のとおり、そのまま見守ってください（2026年12月30日確認）。", sourceId: "maff" },
+      { q: "ヌートリアはどのような害を出しますか。", a: "環境省は、農作物の被害のほか、堤防の強度が下がるといった治水上の問題を挙げています。兵庫県のため池では、水生植物を食べ、在来のベッコウトンボがすむ環境を壊滅させた例もあるとしています（2026年12月30日確認）。", sourceId: "envbunpu" },
+      { q: "ヌートリアは家の中に入りますか。", a: "農林水産省のマニュアルでは、国内の被害はほぼ農業被害に限られるとされています。近年は、用水路やため池の堤に穴を開ける被害も出ています（2026年12月30日確認）。", sourceId: "maff" },
     ],
     sources: [
-      { id: "maff", org: "農林水産省", title: "野生鳥獣被害防止マニュアル【中型獣類編】2-5 ヌートリア（PDF）", url: "https://www.maff.go.jp/j/seisan/tyozyu/higai/manyuaru/R5_tyuugata/r5_tyuugata_2_5.pdf", confirmedDate: D4 },
+      { id: "maff", org: "農林水産省", title: "野生鳥獣被害防止マニュアル【中型獣類編】2-5 ヌートリア（PDF）", url: "https://www.maff.go.jp/j/seisan/tyozyu/higai/manyuaru/R5_tyuugata/r5_tyuugata_2_5.pdf", confirmedDate: D7 },
       { id: "nies", org: "国立環境研究所", title: "侵入生物データベース：ヌートリア", url: "https://www.nies.go.jp/biodiversity/invasive/DB/detail/10140.html", confirmedDate: D4 },
-      { id: "env", org: "環境省", title: "捕獲許可制度の概要", url: "https://www.env.go.jp/nature/choju/capture/capture1.html", confirmedDate: D4 },
-      { id: "envgairai", org: "環境省", title: "外来生物法：何が禁止されているの？", url: "https://www.env.go.jp/nature/intro/1law/regulation.html", confirmedDate: D4 },
-      { id: "nagoya", org: "名古屋市", title: "有害鳥獣の駆除", url: "https://www.city.nagoya.jp/kurashi/pet/1015610/1015621.html", updated: "2026年11月13日", confirmedDate: D4 },
-      { id: "nagoyabox", org: "名古屋市", title: "アライグマ、ハクビシン、ヌートリア用の捕獲箱の貸出し", url: "https://www.city.nagoya.jp/kurashi/pet/1015610/1011617.html", updated: "2026年10月20日", confirmedDate: D4 },
-      { id: "nagoyaqa", org: "名古屋市", title: "野生鳥獣等に関する相談Q＆A集（PDF）", url: "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/015/618/qa0804.pdf", confirmedDate: D4 },
+      { id: "env", org: "環境省", title: "捕獲許可制度の概要", url: "https://www.env.go.jp/nature/choju/capture/capture1.html", confirmedDate: D7 },
+      { id: "envgairai", org: "環境省", title: "外来生物法：何が禁止されているの？", url: "https://www.env.go.jp/nature/intro/1law/regulation.html", confirmedDate: D7 },
+      { id: "envbunpu", org: "環境省", title: "分布を拡大する外来哺乳類 アライグマ・ハクビシン・ヌートリア（PDF）", url: "https://www.env.go.jp/press/files/jp/109906.pdf", updated: "平成30年3月", confirmedDate: D7 },
+      { id: "nagoya", org: "名古屋市", title: "有害鳥獣の駆除", url: "https://www.city.nagoya.jp/kurashi/pet/1015610/1015621.html", updated: "2026年11月13日", confirmedDate: D7 },
+      { id: "nagoyabox", org: "名古屋市", title: "アライグマ、ハクビシン、ヌートリア用の捕獲箱の貸出し", url: "https://www.city.nagoya.jp/kurashi/pet/1015610/1011617.html", updated: "2026年10月20日", confirmedDate: D7 },
+      { id: "nagoyaqa", org: "名古屋市", title: "野生鳥獣等に関する相談Q＆A集（PDF）", url: "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/015/618/qa0804.pdf", confirmedDate: D7 },
       { id: "tottori", org: "鳥取県", title: "鳥取県ヌートリア・アライグマ防除の指針（平成20年3月・PDF）", url: "https://www.pref.tottori.lg.jp/secure/253861/boujyo_shishin_all.pdf", confirmedDate: D4 },
     ],
     cautions: [

@@ -6,7 +6,7 @@ import Breadcrumb from "@/app/components/Breadcrumb";
 export const metadata: Metadata = {
   alternates: { canonical: "/price" },
   title: "害虫駆除の料金相場",
-  description: "害虫駆除の料金の調べ方をご説明します。シロアリ、ハチ、ゴキブリ、ネズミ、コウモリの各社の公式料金の確認先、追加料金が発生するケース、見積もりの確かめ方をご紹介します。",
+  description: "害虫駆除の料金の調べ方をご説明します。シロアリ、ハチ、ゴキブリ、ネズミ、コウモリの各社の公式料金の確認先、追加料金を請求された事例、見積もりの確かめ方、高額な請求を受けたときの相談先をご紹介します。",
 };
 
 export default function PricePage() {
@@ -21,55 +21,47 @@ export default function PricePage() {
 
   const additionalCases = [
     {
-      case: "高所作業（2階以上、屋根裏）",
-      reason: "特殊機材や安全装備が必要",
+      case: "表示と大きく違う金額を示された",
+      reason: "「追加料金一切なし」「税込550円～」という表示を見て依頼したところ、訪問した作業員から薬剤散布などを提案され、料金は十数万円から二十数万円と説明されました。",
     },
     {
-      case: "深夜・早朝作業",
-      reason: "割増料金が発生",
+      case: "受付の時点で料金の説明がなかった",
+      reason: "コールセンターなどから具体的な料金の説明がなく、尋ねて初めて「基本料金は6,600円」と説明された例があります。",
     },
     {
-      case: "被害範囲が広い",
-      reason: "作業量・薬剤量が増加",
+      case: "説明のない作業が契約書に載っていた",
+      reason: "作業が終わった後に渡された契約書に、事前に説明のなかった駆除作業の料金が計上されていた例があります。",
     },
     {
-      case: "侵入口が多数",
-      reason: "封鎖作業が増加",
-    },
-    {
-      case: "清掃・消毒追加",
-      reason: "糞尿処理や消毒作業",
+      case: "その場で現金での支払いを求められた",
+      reason: "手元に現金がない場合に、深夜でもコンビニなどのATMで引き出すよう指示された例があります。",
     },
   ];
 
-  const savingTips = [
+  const checkPoints = [
     {
-      tip: "複数業者の相見積もり",
-      description: "3社以上から見積もりを取り、料金とサービス内容を比較してください。",
+      tip: "極端に安い表示に注意する",
+      description: "極端に安い料金を表示しているウェブサイトでは、追加作業が必要と説明され、高額な料金を請求されることがあります。",
     },
     {
-      tip: "閑散期に依頼",
-      description: "冬季（12月〜2月）は害虫の活動が少なく、業者の予約も取りやすいため、料金の相談がしやすい時期です。",
+      tip: "会社の情報を確かめる",
+      description: "会社概要、所在地、駆除作業の実績などを見て、信頼できる業者かどうかを確かめてから選びます。",
     },
     {
-      tip: "定期契約の検討",
-      description: "飲食店や複数物件の場合、年間契約で割引が適用されることがあります。",
+      tip: "作業の前に見積書を受け取る",
+      description: "請求金額を曖昧にされないように、作業前に必ず見積書を作成してもらい、作業内容と料金を確認します。",
     },
     {
-      tip: "早期発見・早期対応",
-      description: "被害が軽いうちに駆除すれば、作業範囲が小さく済みます。",
+      tip: "市販の駆除剤を用意しておく",
+      description: "ゴキブリについては、万が一に備えて市販の駆除剤や殺虫剤を準備しておくことも検討するよう呼びかけています。",
     },
   ];
 
-  const warningSignspests = [
-    "見積もりを出さずに作業を開始しようとする",
-    "電話だけで確定料金を提示する（現地調査なし）",
-    "不安を煽って即日契約を迫る",
-    "作業後に多額の追加料金を請求する",
-    "保証内容が曖昧・書面がない",
-    "会社情報が不明確（住所・電話番号が不明）",
-  ];
-
+  const caaSource = (
+    <p className="text-xs text-base-content/60 mt-6">
+      出典：<a href="https://www.caa.go.jp/notice/assets/consumer_policy_cms103_240930_01.pdf" target="_blank" rel="nofollow noopener" className="underline">消費者庁「ウェブサイト上では適正かつ低額な料金で駆除作業を行うかのように表示しているが、実際には高額な料金を請求するゴキブリ駆除業者に関する注意喚起」（2024年9月30日公表・PDF）</a>をもとに要約（2026年12月30日確認）
+    </p>
+  );
 
   return (
     <div className="min-h-screen bg-base-200">
@@ -113,7 +105,7 @@ export default function PricePage() {
               害虫駆除の料金相場
             </h1>
             <p className="text-xl mb-8">
-              害虫・害獣ごとの各社の公式料金の確認先と、見積もりで料金を確かめる方法をご説明します。
+              害虫・害獣ごとの各社の公式料金の確認先と、駆除の費用を見積もりで確かめる方法をご説明します。
             </p>
           </div>
         </div>
@@ -159,10 +151,13 @@ export default function PricePage() {
         </div>
       </section>
 
-      {/* 追加料金が発生するケース */}
+      {/* 追加料金の事例（旧「追加料金が発生するケース」は出典がないため差し替え 2026-12-30） */}
       <section className="py-16 px-4">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-3xl font-bold mb-8 text-center">追加料金が発生するケース</h2>
+          <h2 className="text-3xl font-bold mb-4 text-center">追加料金を請求された事例</h2>
+          <p className="text-base-content/80 mb-8">
+            消費者庁は2024年9月、ゴキブリ駆除業者1社について、低額な料金の表示と実際の請求が異なるとして注意を呼びかけました。公表された事例は次のとおりです。
+          </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {additionalCases.map((item, idx) => (
               <div key={idx} className="card bg-white shadow-xl">
@@ -173,6 +168,7 @@ export default function PricePage() {
               </div>
             ))}
           </div>
+          {caaSource}
         </div>
       </section>
 
@@ -194,12 +190,15 @@ export default function PricePage() {
         </div>
       </section>
 
-      {/* 料金を抑える方法 */}
+      {/* 依頼の前に確かめること（旧「料金を抑える方法」は出典がないため差し替え 2026-12-30） */}
       <section className="py-16 px-4">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-3xl font-bold mb-8 text-center">料金を抑える方法</h2>
+          <h2 className="text-3xl font-bold mb-4 text-center">依頼の前に確かめること</h2>
+          <p className="text-base-content/80 mb-8">
+            消費者庁は、ゴキブリ駆除業者への注意喚起の中で、次の点を助言しています。
+          </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {savingTips.map((item, idx) => (
+            {checkPoints.map((item, idx) => (
               <div key={idx} className="card bg-white shadow-xl">
                 <div className="card-body">
                   <h3 className="card-title text-xl">{item.tip}</h3>
@@ -208,39 +207,25 @@ export default function PricePage() {
               </div>
             ))}
           </div>
+          {caaSource}
         </div>
       </section>
 
-      {/* 悪徳業者の見分け方 */}
+      {/* 相談先と解約（旧「悪質な業者の見分け方」は出典がないため差し替え 2026-12-30） */}
       <section className="py-16 px-4 bg-error/10">
         <div className="max-w-5xl mx-auto">
           <h2 className="text-3xl font-bold mb-8 text-center text-error">
-            高額請求への注意と悪質な業者の見分け方
+            高額な請求を受けたときの相談先と解約
           </h2>
           <div className="card bg-white shadow-xl">
             <div className="card-body">
-              <h3 className="card-title text-xl mb-4">注意が必要な業者の例</h3>
-              <ul className="space-y-3">
-                {warningSignspests.map((sign, idx) => (
-                  <li key={idx} className="flex items-start gap-3">
-                    <span className="mark mark-warn" aria-hidden="true"></span>
-                    <span className="text-lg">{sign}</span>
-                  </li>
-                ))}
+              <ul className="space-y-3 list-disc pl-5 text-base-content/80">
+                <li>最寄りの消費生活センターなどは、消費者ホットライン「188」で案内を受けられます。</li>
+                <li>見積書を見て断ったのに、契約するまで帰らないなどのトラブルになった場合は、一人で対応せず、警察や家族などに連絡します。警察の相談専用電話は「#9110」です。</li>
+                <li>特定商取引法の訪問販売にあたる場合は、契約（申込み）のための書面を受け取った日から数えて8日以内であれば、クーリング・オフ（無条件での契約解除）ができます。</li>
+                <li>自分から訪問を頼んだ場合でも、ウェブサイトの表示額と請求額が大きく異なるときは、クーリング・オフができる可能性があります。</li>
               </ul>
-              <div className="divider"></div>
-              <div className="alert alert-error">
-                <svg xmlns="http://www.w3.org/2000/svg" className="stroke-current shrink-0 h-6 w-6" fill="none" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
-                <div>
-                  <h4 className="font-bold">トラブル回避のために</h4>
-                  <p className="text-sm">
-                    必ず書面で見積もりを取り、作業内容・料金・保証内容を確認してから契約してください。
-                    口頭での約束は、トラブルの際に内容を確認することが難しいためです。
-                  </p>
-                </div>
-              </div>
+              {caaSource}
             </div>
           </div>
         </div>
@@ -258,8 +243,8 @@ export default function PricePage() {
             各社の料金と見積もりの確かめ方をご確認のうえ、業者選びにお役立てください。
           </p>
           <div className="flex gap-4 justify-center flex-wrap">
-            <Link href="/price" className="btn btn-lg btn-neutral">
-              料金相場を見る
+            <Link href="/price-index" className="btn btn-lg btn-neutral">
+              料金インデックスを見る
             </Link>
             <Link href="/guide" className="btn btn-lg btn-outline" style={{backgroundColor: "#2F4F4F", borderColor: "orange", color: "white"}}>
               業者選びガイド
