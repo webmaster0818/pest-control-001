@@ -159,7 +159,7 @@ export default function GuideArticleView({
                       </a>
                     </span>
                   ))}
-                （確認日：{confirmed}）
+                （確認日：{s.confirmedDate ? formatDate(s.confirmedDate) : confirmed}）
               </p>
             </section>
           ))}

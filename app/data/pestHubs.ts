@@ -13,6 +13,7 @@ const D4 = "2026-12-16";
 const D5 = "2026-12-17";
 const D6 = "2026-12-22";
 const D7 = "2026-12-30";
+const D8 = "2026-12-31";
 
 export const pestHubs: GuideArticle[] = [
   // ───────────────────────────── チャタテムシ
@@ -3442,25 +3443,45 @@ export const pestHubs: GuideArticle[] = [
           ],
         },
         after: [
-          "クリハラリスのうち、台湾固有のものを通称でタイワンリスと呼びます（神奈川県）。夜に天井裏で物音がする場合は、昼行性のタイワンリスではなく、ネズミ、ハクビシン、アライグマなどの可能性を先に確かめます。",
+          "クリハラリスのうち、台湾固有のものを通称でタイワンリスと呼びます（神奈川県）。",
         ],
         sourceIds: ["yokohama", "kamakura", "kanagawa", "kanaplan"],
+      },
+      {
+        id: "nihonrisu",
+        heading: "在来のニホンリスとの見分け方",
+        table: {
+          caption: "タイワンリスとニホンリスの違い（環境省・農林水産省の資料をもとに作成）",
+          head: ["見る所", "タイワンリス（クリハラリス）", "ニホンリス"],
+          rows: [
+            ["体の色", "背中は黒と黄土色の霜降りで、全体に黒っぽい。夏と冬の毛にはっきりした違いは見えない", "夏毛は赤褐色、冬毛は灰褐色"],
+            ["腹の色", "淡い灰褐色、または赤褐色", "夏毛も冬毛も白い"],
+            ["耳", "短く丸い", "冬毛になると耳先に毛が生え、先がとがって見える"],
+            ["体重", "360g前後。ニホンリスの1.5倍ほど", "タイワンリスより軽い"],
+          ],
+        },
+        after: [
+          "タイワンリスは高い声で鳴き（環境省）、よく鳴くことも見分ける手がかりに挙げられています（農林水産省）。",
+          "ニホンリスは、本州・四国・九州に分布する在来のリスです（環境省）。野生の鳥獣の捕獲は、狩猟による場合を除いて原則として禁止されており、被害を防ぐために捕獲する場合は、環境大臣または都道府県知事の許可が必要です。許可の権限の一部は、多くの都道府県で市町村長に移されています（環境省）。",
+        ],
+        sourceIds: ["envmanual", "maffmanual", "envhokaku"],
+        confirmedDate: D8,
       },
       {
         id: "damage",
         heading: "家と庭で起きている被害",
         table: {
-          caption: "神奈川県の計画書に挙げられた生活被害と、住まいでの点検箇所",
-          head: ["場所", "報告されている被害", "点検する箇所"],
+          caption: "神奈川県の計画書に挙げられた生活被害",
+          head: ["場所", "報告されている被害"],
           rows: [
-            ["庭", "果実がかじられる。庭木の樹皮が剥がされて枯れる", "幹や枝の剥がれ、食べ残しの果実"],
-            ["雨戸・戸袋", "かじられる。戸袋の中に繁殖用の巣を作られる", "長く動かしていない雨戸の戸袋"],
-            ["電線・電話線", "かじられて電話が不通になる", "引き込み線の近くまで伸びた枝"],
-            ["物干し", "竿の上を歩かれて洗濯物が汚れる", "竿に届く枝や塀"],
+            ["庭", "果実がかじられる。庭木の樹皮が剥がされて枯れる"],
+            ["雨戸・戸袋", "かじられる。戸袋の中に繁殖用の巣を作られる"],
+            ["電線・電話線", "かじられて電話が不通になる"],
+            ["物干し", "竿の上を歩かれて洗濯物が汚れる"],
           ],
         },
         after: [
-          "神奈川県内の生活被害の件数は、平成24年度の1,713件が最も多く、令和3年度は366件でした。一方、鎌倉市の令和6年度の捕獲数は2,202匹で、市は全体として徐々に増えてきているとしています。電話線などの切断が疑われる場合は、自分で触れず、契約している通信会社や電力会社に連絡します。",
+          "神奈川県内の生活被害の件数は、平成24年度の1,713件が最も多く、令和3年度は366件でした。一方、鎌倉市の令和6年度の捕獲数は2,202匹で、市は全体として徐々に増えてきているとしています。",
         ],
         sourceIds: ["kanaplan", "kamakura"],
       },
@@ -3491,10 +3512,11 @@ export const pestHubs: GuideArticle[] = [
         items: [
           "屋根に届く枝を切ります。枝から枝へ移動する動物のため、移動経路となる樹木の剪定が対策になります（横浜市）。",
           "庭の果実は残さず収穫し、生ごみやペットフードを屋外に置いたままにしません（神奈川県・横浜市）。",
-          "戸袋、軒下、換気口などのすき間をふさぎます。ふさぐ前に、中に動物がいないことを確かめます。",
+          "戸袋、軒下、換気口などのすき間をふさぎます。",
           "餌付けは行いません。人馴れによる生息域の拡大や、個体数の増加につながるとされています（神奈川県）。",
+          "柵だけで長く防ぐことは困難です。農林水産省が平成21年度に作成したマニュアルは、樹上で活動して体が小さいため、有効な侵入防止技術は今のところないとしています。上部にかえしの付いた柵も、倒木や落ちた枝が掛かると侵入されることがあります。",
         ],
-        sourceIds: ["yokopdf", "yokohama", "kanaplan"],
+        sourceIds: ["yokopdf", "yokohama", "kanaplan", "maffmanual"],
       },
       {
         id: "office",
@@ -3515,19 +3537,23 @@ export const pestHubs: GuideArticle[] = [
       },
     ],
     faqs: [
-      { q: "捕まえたタイワンリスを山に放してもよいですか。", a: "できません。特定外来生物は、生きたままの運搬と、野外に放つことが原則として禁止されています。わなを置く前に、捕獲した後の引き取り先を自治体に確かめます（2026年12月16日確認）。", sourceId: "envgairai" },
-      { q: "被害がなくても捕獲できますか。", a: "横浜市は、タイワンリスは特定外来生物のため、被害がなくても申請を行うことが可能としています。捕獲の前に届出が必要です（2026年12月16日確認）。", sourceId: "yokohama" },
+      { q: "捕まえたタイワンリスを山に放してもよいですか。", a: "できません。特定外来生物は、生きたままの運搬と、野外に放つことが原則として禁止されています。環境省は、捕まえたものを持ち帰ることも運搬にあたり禁止としています。一方、捕まえたその場ですぐに放すことは規制の対象になりません（2026年12月31日確認）。", sourceId: "envgairai" },
+      { q: "被害がなくても捕獲できますか。", a: "横浜市は、タイワンリスは特定外来生物のため、被害がなくても申請を行うことが可能としています。捕獲の前に届出が必要です（2026年12月31日確認）。", sourceId: "yokohama" },
       { q: "タイワンリスは屋根裏に入りますか。", a: "鎌倉市は、樹上に球形の巣を作るほか、樹洞や人家の屋根裏を利用することもあると説明しています（2026年12月16日確認）。", sourceId: "kamakura" },
+      { q: "タイワンリスは神奈川県以外にもいますか。", a: "農林水産省が平成21年度に作成したマニュアルは、定着している地域として、東京都（伊豆大島）、神奈川県、静岡県、岐阜県、大阪府、兵庫県、和歌山県、長崎県（壱岐・福江島）、熊本県、大分県を挙げています。作成後の変化は含まれていません（2026年12月31日確認）。", sourceId: "maffmanual" },
     ],
     sources: [
-      { id: "yokohama", org: "横浜市", title: "アライグマ・ハクビシン・クリハラリス（タイワンリス）による生活被害について", url: "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/kankyohozen/katudo/yasei/yaseidoubutuhigai.html", updated: "2026年11月18日", confirmedDate: D4 },
+      { id: "yokohama", org: "横浜市", title: "アライグマ・ハクビシン・クリハラリス（タイワンリス）による生活被害について", url: "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/kankyohozen/katudo/yasei/yaseidoubutuhigai.html", updated: "2026年11月18日", confirmedDate: D8 },
       { id: "yokopdf", org: "横浜市", title: "アライグマ・ハクビシン・クリハラリスによる被害にお困りの方へ（PDF）", url: "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/kankyohozen/katudo/yasei/yaseidoubutuhigai.files/0034_20261022.pdf", confirmedDate: D4 },
       { id: "yokokyoka", org: "横浜市", title: "捕獲等の許可", url: "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/kankyohozen/katudo/yasei/hokakutoukyoka.html", updated: "2026年11月18日", confirmedDate: D4 },
       { id: "yokokaishu", org: "横浜市", title: "捕獲動物の回収", url: "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/kankyohozen/katudo/yasei/hokakudoubutu.html", updated: "2026年11月17日", confirmedDate: D4 },
       { id: "kanaplan", org: "神奈川県", title: "神奈川県クリハラリス（タイワンリス）防除実施計画（PDF）", url: "https://www.pref.kanagawa.jp/documents/108156/kurihararisu_bojo_plan.pdf", updated: "令和6年3月", confirmedDate: D4 },
       { id: "kanagawa", org: "神奈川県横須賀三浦地域県政総合センター", title: "外来生物対策", url: "https://www.pref.kanagawa.jp/docs/d2t/kankyo/p8685.html", updated: "2026年2月25日", confirmedDate: D4 },
       { id: "kamakura", org: "鎌倉市", title: "鎌倉市タイワンリスニュース 第1号（PDF）", url: "https://www.city.kamakura.kanagawa.jp/kan-hozen/documents/risunews01.pdf", updated: "2025年7月", confirmedDate: D4 },
-      { id: "envgairai", org: "環境省", title: "外来生物法：何が禁止されているの？", url: "https://www.env.go.jp/nature/intro/1law/regulation.html", confirmedDate: D4 },
+      { id: "envgairai", org: "環境省", title: "外来生物法：何が禁止されているの？", url: "https://www.env.go.jp/nature/intro/1law/regulation.html", confirmedDate: D8 },
+      { id: "envmanual", org: "環境省", title: "特定外来生物の見分け方（同定マニュアル）哺乳類（PDF）", url: "https://www.env.go.jp/nature/intro/2outline/manual/1hp_honyurui.pdf", confirmedDate: D8 },
+      { id: "envhokaku", org: "環境省", title: "捕獲許可制度の概要", url: "https://www.env.go.jp/nature/choju/capture/capture1.html", confirmedDate: D8 },
+      { id: "maffmanual", org: "農林水産省", title: "野生鳥獣被害防止マニュアル 特定外来生物編（平成21年度作成・PDF）", url: "https://www.maff.go.jp/j/seisan/tyozyu/higai/manyuaru/attach/pdf/8_old_manual-2.pdf", confirmedDate: D8 },
     ],
     cautions: [
       "手続きは神奈川県内の案内をもとにしています。ほかの都道府県では、鳥獣保護管理法の許可が必要になるなど扱いが異なるため、お住まいの市町村にご確認ください。",
@@ -4130,7 +4156,6 @@ export const pestHubs: GuideArticle[] = [
     lead: [
       "体長2〜3mmで、光沢のある赤褐色の丸い虫が歩いていたら、ニセセマルヒョウホンムシの可能性があります。長い触角と脚があるためクモに間違われることがありますが、甲虫の仲間です（板橋区）。",
       "駆除は、発生源を見つけて取り除くことが中心です。板橋区は、乾燥食品、昆虫の標本、動物の剥製、床下や天井裏の動物の死骸、鳥の巣を確認するよう案内しています。",
-      "飛ばない種類のため、見つけた場所の近くに発生源があると考えて探します。",
     ],
     sections: [
       {
@@ -4163,9 +4188,6 @@ export const pestHubs: GuideArticle[] = [
             ["竹かご・竹製品の周り", "竹の加工品の穴や粉", "農研機構は、幼虫が屋内の竹加工品の中に入り、大きな害を与えることがしばしばあるとしている"],
           ],
         },
-        after: [
-          "食品をすべて調べても見つからないのに虫が続く場合は、天井裏と床下が候補になります。ネズミの死骸や糞がある場所の作業は、手袋とマスクを使い、自分で確認できない場合は業者に調査を依頼します。",
-        ],
         sourceIds: ["itabashi", "nagoya", "naro23", "tobun"],
       },
       {
@@ -4181,7 +4203,7 @@ export const pestHubs: GuideArticle[] = [
       },
     ],
     faqs: [
-      { q: "ヒョウホンムシは飛びますか。", a: "板橋区は、ニセセマルヒョウホンムシには後翅がなく、飛ぶことはないと説明しています。歩いて移動するため、発生源は近くにあることが多いと考えられます（2026年12月17日確認）。", sourceId: "itabashi" },
+      { q: "ヒョウホンムシは飛びますか。", a: "板橋区は、ニセセマルヒョウホンムシには後翅がなく、飛ぶことはないと説明しています（2026年12月17日確認）。", sourceId: "itabashi" },
       { q: "クモやダニとはどう見分けますか。", a: "ヒョウホンムシは昆虫の甲虫類で、脚は6本です。クモとダニの成虫の脚は8本です。光沢のある丸い背中も手がかりになります。板橋区も、クモに間違われることがあるとしています（2026年12月17日確認）。", sourceId: "itabashi" },
       { q: "名前の「ヒョウホン」は何ですか。", a: "標本のことです。農研機構は、ニセセマルヒョウホンムシの別名を「偽背丸標本虫」と記載しています。動植物の標本を食べる虫として知られています（2026年12月17日確認）。", sourceId: "naro23" },
     ],

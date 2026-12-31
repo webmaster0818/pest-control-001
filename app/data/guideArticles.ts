@@ -36,6 +36,8 @@ export interface GuideSection {
   after?: string[];
   /** この節の根拠にした sources の id */
   sourceIds: string[];
+  /** この節だけ確認日が違うとき（無ければ記事の confirmedDate） */
+  confirmedDate?: string;
 }
 
 export interface GuideFaq {
