@@ -50,7 +50,7 @@ export default function GuidePage() {
           <div className="rounded-2xl border-2 border-primary bg-base-100 p-6">
             <h2 className="text-xl font-bold mb-3">害虫駆除の業者は、この6項目を同じ条件でそろえて比較します</h2>
             <ol className="list-decimal pl-6 space-y-2 text-gray-800">
-              <li><strong>業態</strong>：自社で施工する会社か、加盟店・提携業者を紹介する窓口か。紹介型では、現場に来るのは加盟店のスタッフです。</li>
+              <li><strong>業態</strong>：自社で施工する会社か、加盟店・提携業者を紹介する窓口か。紹介する窓口の場合は、施工する業者の名前も確かめます。</li>
               <li><strong>対応する害虫・害獣</strong>：依頼したい害虫・害獣を対象にしているか。</li>
               <li><strong>見積もりの総額</strong>：広告の「○円〜」ではなく、現地調査のうえで出た見積もりの総額で比べます。国民生活センターは、作業後に広告等と異なる高額な請求を受けた事例が多いとして、複数社から見積もりを取って比較・検討するよう呼びかけています。</li>
               <li><strong>保証</strong>：保証の期間だけでなく、対象（害虫の種類・場所）と再発時の対応。</li>
@@ -91,7 +91,7 @@ export default function GuidePage() {
               {
                 number: '01',
                 title: '実績と信頼性',
-                description: '施工実績数、創業年数、口コミ評価などを確認してください。'
+                description: '会社概要、所在地、駆除作業の実績を確認してください。消費者庁も、依頼する前に確かめるよう呼びかけています。'
               },
               {
                 number: '02',
@@ -106,7 +106,7 @@ export default function GuidePage() {
               {
                 number: '04',
                 title: '対応スピード',
-                description: '緊急時の対応や、見積もりから施工までの期間も重要な判断材料です。'
+                description: '見積もりから施工までの日数を確認してください。'
               },
               {
                 number: '05',
@@ -155,7 +155,7 @@ export default function GuidePage() {
               <div className="card-body">
                 <h3 className="card-title text-xl">建築物ねずみ昆虫等防除業</h3>
                 <p className="text-base-content/70">
-                  建築物衛生法にもとづき、営業所ごとに都道府県知事の登録を受けた事業者です。登録は任意で、登録を受けていない事業者は登録業者である旨やこれに類似する表示ができません（厚生労働省）。
+                  建築物衛生法にもとづき、営業所ごとに都道府県知事の登録を受けた事業者です。登録がなくても駆除の業務は行えますが、登録を受けていない事業者は登録業者である旨やこれに類似する表示ができません。登録の有効期間は6年です（厚生労働省）。
                 </p>
               </div>
             </div>
@@ -227,40 +227,34 @@ export default function GuidePage() {
               <svg xmlns="http://www.w3.org/2000/svg" className="stroke-current flex-shrink-0 h-6 w-6" fill="none" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
               </svg>
-              <span>以下のような業者には特にご注意ください。</span>
+              <span>1〜4は消費者庁が2024年9月30日に公表したゴキブリ駆除業者の注意喚起、5と6は特定商取引法の訪問販売の決まりをもとにしています。</span>
             </div>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {[
               {
-                title: '飛び込み営業',
-                description: '事前の連絡なく訪問し、「今すぐ駆除が必要」と不安を煽る業者です。',
-                icon: ''
+                title: '1. 極端に安い料金を表示している',
+                description: '消費者庁は、極端に安い料金を表示しているウェブサイトでは、追加作業が必要と説明するなどして、高額な料金を請求することがあると注意を呼びかけています。'
               },
               {
-                title: '即決を迫る',
-                description: '「今日契約すれば特別割引」などと、検討する時間を与えない業者です。複数の業者を比較検討することが基本です。',
-                icon: ''
+                title: '2. 不安をあおって追加の作業を勧める',
+                description: '公表された事例では、作業員が「ゴキブリの卵があった」などと不安をあおる説明をし、十数万円から二十数万円の追加作業を勧めていました。'
               },
               {
-                title: '見積もりを出さない',
-                description: '「作業してみないとわからない」として、明確な見積もりを出さない業者です。後から高額な請求を受けるおそれがあります。',
-                icon: ''
+                title: '3. 依頼の電話で料金を説明しない',
+                description: '同じ事例には、コールセンター等から具体的な料金の説明がなかったものがあります。消費者庁は、作業前に必ず見積書を作成してもらい、作業内容と料金を確認するよう呼びかけています。'
               },
               {
-                title: '極端に安い料金',
-                description: '広告で極端に安い料金を示す業者です。国民生活センターは、作業後に広告等で示された料金と異なる高額な請求を受けた事例が多くみられるとして注意を呼びかけています。',
-                icon: ''
+                title: '4. 作業の後に契約書を渡して請求する',
+                description: '同じ事例では、作業が終わってから契約書を渡して料金を請求していました。事前に説明のなかった作業の料金が含まれていたこともあります。'
               },
               {
-                title: '連絡先が不明確',
-                description: '固定電話がない、住所が不明など、連絡先が明確でない業者です。トラブルの際に連絡が取れないおそれがあります。',
-                icon: ''
+                title: '5. 社名や勧誘の目的を告げない',
+                description: '訪問販売の事業者は、勧誘の前に、事業者の名称、契約の勧誘が目的であること、商品やサービスの種類を告げなければなりません（特定商取引法第3条）。'
               },
               {
-                title: '契約を急かす',
-                description: '「害虫が増える前に」「被害が広がる前に」と契約を急がせる業者です。冷静な判断が難しくなるため注意が必要です。',
-                icon: ''
+                title: '6. 断っても勧誘を続ける',
+                description: '訪問販売では、契約する意思がないと示した人に、その場で勧誘を続けることも、後日あらためて勧誘することも禁止されています（特定商取引法第3条の2）。'
               }
             ].map((warning, index) => (
               <div key={index} className="card bg-red-50 border-2 border-red-200 shadow-lg">
@@ -290,9 +284,9 @@ export default function GuidePage() {
                     </div>
                   </div>
                   <div>
-                    <h3 className="font-bold text-xl mb-2">3社以上から見積もりを取る</h3>
+                    <h3 className="font-bold text-xl mb-2">複数の業者から見積もりを取る</h3>
                     <p className="text-base-content/70">
-                      3社以上から見積もりを取り、料金とサービス内容を比較してください。料金の相場を把握できます。
+                      複数の業者から見積もりを取り、料金とサービス内容を比較してください。
                     </p>
                   </div>
                 </div>
@@ -320,7 +314,7 @@ export default function GuidePage() {
                   <div>
                     <h3 className="font-bold text-xl mb-2">総合的に判断する</h3>
                     <p className="text-base-content/70">
-                      料金だけでなく、実績、保証、対応の丁寧さなどを総合的に判断することが重要です。料金の安さだけで選ぶと、後から不満が生じることがあります。
+                      料金の総額に加えて、作業の内容、保証、会社の情報を合わせて判断してください。
                     </p>
                   </div>
                 </div>
@@ -334,7 +328,7 @@ export default function GuidePage() {
                   <div>
                     <h3 className="font-bold text-xl mb-2">疑問点は事前に質問する</h3>
                     <p className="text-base-content/70">
-                      疑問点や不安な点は、事前に業者へ質問してください。丁寧に説明する業者であるかどうかも、判断の材料になります。
+                      疑問点や不安な点は、契約の前に業者へ質問してください。
                     </p>
                   </div>
                 </div>
@@ -351,9 +345,14 @@ export default function GuidePage() {
           <p className="text-base-content/80 mb-3">
             国民生活センターは、料金や作業内容に納得できない場合はその場での支払いを避けること、広告の金額と大きく異なる場合などは特定商取引法の訪問販売としてクーリング・オフができる場合があることを案内しています。少しでもおかしいと思ったら、最寄りの消費生活センター（消費者ホットライン188）に相談できます。
           </p>
+          <p className="text-base-content/80 mb-3">
+            消費者庁によると、訪問販売に該当する場合は、法律で決められた書面を受け取った日から数えて8日以内であれば、クーリング・オフができます。自分から訪問を頼んだ場合でも、ウェブサイトの表示額と請求額が大きく異なるときは、対象になる可能性があります。
+          </p>
           <h2 className="text-xl font-bold mt-8 mb-3">出典と確認日</h2>
           <ul className="space-y-2 text-xs text-slate-600 break-all">
-            <li>厚生労働省「建築物における衛生的環境の確保に関する事業の登録について」：<a href="https://www.mhlw.go.jp/bunya/kenkou/seikatsu-eisei11/03.html" target="_blank" rel="nofollow noopener" className="underline">https://www.mhlw.go.jp/bunya/kenkou/seikatsu-eisei11/03.html</a>（確認日：2026年12月1日）</li>
+            <li>厚生労働省「建築物における衛生的環境の確保に関する事業の登録について」：<a href="https://www.mhlw.go.jp/bunya/kenkou/seikatsu-eisei11/03.html" target="_blank" rel="nofollow noopener" className="underline">https://www.mhlw.go.jp/bunya/kenkou/seikatsu-eisei11/03.html</a>（確認日：2027年1月1日）</li>
+            <li>消費者庁「ウェブサイト上では適正かつ低額な料金で駆除作業を行うかのように表示しているが、実際には高額な料金を請求するゴキブリ駆除業者に関する注意喚起」（2024年9月30日公表・PDF）をもとに要約：<a href="https://www.caa.go.jp/notice/assets/consumer_policy_cms103_240930_01.pdf" target="_blank" rel="nofollow noopener" className="underline">https://www.caa.go.jp/notice/assets/consumer_policy_cms103_240930_01.pdf</a>（確認日：2027年1月1日）</li>
+            <li>消費者庁 特定商取引法ガイド「訪問販売」をもとに要約：<a href="https://www.no-trouble.caa.go.jp/what/doortodoorsales/" target="_blank" rel="nofollow noopener" className="underline">https://www.no-trouble.caa.go.jp/what/doortodoorsales/</a>（確認日：2027年1月1日）</li>
             <li>国民生活センター「【広告の格安料金に要注意！】作業後に高額請求する害虫駆除トラブル」（2025年3月4日公表）：<a href="https://www.kokusen.go.jp/news/data/n-20250304_1.html" target="_blank" rel="nofollow noopener" className="underline">https://www.kokusen.go.jp/news/data/n-20250304_1.html</a>（確認日：2026年12月1日）</li>
             <li>公益社団法人日本ペストコントロール協会：<a href="https://www.pestcontrol.or.jp/" target="_blank" rel="nofollow noopener" className="underline">https://www.pestcontrol.or.jp/</a>（確認日：2026年12月1日）</li>
             <li>公益社団法人日本しろあり対策協会「しろあり防除施工士」：<a href="https://www.hakutaikyo.or.jp/jigyou/sekoushi" target="_blank" rel="nofollow noopener" className="underline">https://www.hakutaikyo.or.jp/jigyou/sekoushi</a>・会員名簿：<a href="https://www.hakutaikyo.or.jp/meibo" target="_blank" rel="nofollow noopener" className="underline">https://www.hakutaikyo.or.jp/meibo</a>（確認日：2026年12月1日）</li>
